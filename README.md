@@ -31,7 +31,7 @@ I enjoy building, understanding systems, and improving them step by step.
  ---
 
 📝 **Daily thought**
-> I came for the code and stayed for the production incidents.
+> Building the future, one error message at a time.
 
 ---
 
