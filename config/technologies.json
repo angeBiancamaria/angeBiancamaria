@@ -1,0 +1,16 @@
+{
+  "learning": [
+    {"name":"Symfony","icon":"symfony","description":"Web framework"},
+    {"name":"React","icon":"react","description":"User interfaces"},
+    {"name":"Rust","icon":"rust","description":"Systems programming"},
+    {"name":"Tauri","icon":"tauri","description":"Desktop applications"},
+    {"name":"Arduino","icon":"arduino","description":"Embedded systems"},
+    {"name":"Ruby","icon":"ruby","description":"Programming language"}
+  ],
+  "skills": [
+    {"category":"Frontend","items":[{"name":"HTML","icon":"html5"},{"name":"CSS","icon":"css3"},{"name":"JavaScript","icon":"javascript"},{"name":"TypeScript","icon":"typescript"}]},
+    {"category":"Backend & databases","items":[{"name":"Java","icon":"openjdk"},{"name":"Python","icon":"python"},{"name":"PHP","icon":"php"},{"name":"MySQL","icon":"mysql"}]},
+    {"category":"Frameworks & libraries","items":[{"name":"Tailwind","icon":"tailwindcss"},{"name":"Bootstrap","icon":"bootstrap"},{"name":"React","icon":"react"},{"name":"Symfony","icon":"symfony"}]},
+    {"category":"DevOps & tools","items":[{"name":"Git","icon":"git"},{"name":"GitHub","icon":"github"},{"name":"GitHub Actions","icon":"githubactions"},{"name":"Figma","icon":"figma"}]}
+  ]
+}

@@ -255,6 +255,9 @@ def update_readme_sections(readme,theme):
         note=f'<!-- SEASONAL_SECTION_NOTE:{i} -->\n*{SECTION_NOTES[theme][j]}*\n<!-- /SEASONAL_SECTION_NOTE -->'
         readme=readme.replace(heading+'\n',heading+'\n\n'+note+'\n',1)
     # Replace only four literal labels that sit outside the HTML table rows.
+    # PROFILE_CARDS: skip legacy technology labels after migration
+    if "<!-- PROFILE_CARDS_START:technology_arsenal -->" in readme:
+        return readme
     for index,base in enumerate(['Frontend:','Backend:','framework/librairie:','Tools:']):
         variants=[base]+[SUB_LABELS[t][index]+':' for t in SUB_LABELS]
         pattern=r'(<div align="center">)(?:'+'|'.join(re.escape(v) for v in variants)+r')(</div>)'
@@ -289,6 +292,9 @@ def main():
     accent=PALETTES[theme][0].lstrip('#')
     s=re.sub(r'(&color=)(?:gradient|[0-9a-fA-F]{6})(?=&section=header)',lambda m:m.group(1)+accent,s,count=1)
     s=re.sub(r'(pause=1000&color=)[0-9A-Fa-f]{6}',lambda m:m.group(1)+accent.upper(),s,count=1)
+    # PROFILE_CARDS: render using the actual selected theme
+    from profile_cards import refresh
+    s = refresh(ROOT, s, theme)
     readme.write_text(s,encoding='utf-8')
     print(f'{day} -> {theme}; README points to dedicated SVG files')
 

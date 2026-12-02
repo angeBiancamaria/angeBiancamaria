@@ -25,8 +25,11 @@
   <img src="./img/seasonal/corsica_card_winter.svg" alt="Based in Corsica" width="900"/>
 </a>
 
-I'm passionate about **creating things** — web applications, games, useful tools, and  experimental projects.
-I enjoy building, understanding systems, and improving them step by step.
+<!-- PROFILE_CARDS_START:behind_the_code -->
+## 🧩 Behind the Code
+
+![Behind the Code](./img/behind_the_code.svg)
+<!-- PROFILE_CARDS_END:behind_the_code -->
 
  ---
 
@@ -48,24 +51,10 @@ I enjoy building, understanding systems, and improving them step by step.
 ---
 
 ## 🧠 Developer profile · Frost mode
-          const developer = {
-            name: "Ange",
-            role: "Full Stack Web Developer",
+<!-- PROFILE_CARDS_START:developer_profile -->
+![Animated developer profile](./img/developer_profile.svg)
+<!-- PROFILE_CARDS_END:developer_profile -->
 
-            profile: {
-                specialization: "Backend",
-                frontend: "Currently improving",
-                certification: "Web Developer (Fullstack)"
-            },
-
-            interests: [
-                "Web development",
-                "Game development & modding",
-                "Creative tools",
-                "Useful applications",
-                "AI-powered projects"
-            ]
-          ;
 ---
 
 ## ⭐ Featured project · Winter build
@@ -85,16 +74,11 @@ I enjoy building, understanding systems, and improving them step by step.
 <!-- SEASONAL_SECTION_NOTE:3 -->
 *Experimenting with technologies during the colder days.*
 <!-- /SEASONAL_SECTION_NOTE -->
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=symfony"/><br/>symfony</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=react"/><br/>react</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=rust"/><br/>rust</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=tauri"/><br/>tauri</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=arduino"/><br/>arduino</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=ruby"/><br/>ruby</td>
-  </tr>
-</table>
+<!-- PROFILE_CARDS_START:learning_lab -->
+![Currently learning](./img/learning_lab.svg)
+<!-- PROFILE_CARDS_END:learning_lab -->
+
+
 ---
 
 ## 🧰 Languages, Frameworks & Tools · Frost edition
@@ -102,48 +86,11 @@ I enjoy building, understanding systems, and improving them step by step.
 <!-- SEASONAL_SECTION_NOTE:4 -->
 *Keeping the stack sharp.*
 <!-- /SEASONAL_SECTION_NOTE -->
-***Skills :***
-
-<table align="center">
-  <div align="center">❄️ Frontend:</div>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html"/><br/>html</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=css"/><br/>css</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=js"/><br/>js</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=ts"/><br/>ts</td>
-  </tr>
-</table>
+<!-- PROFILE_CARDS_START:technology_arsenal -->
+![Languages, frameworks and tools](./img/technology_arsenal.svg)
+<!-- PROFILE_CARDS_END:technology_arsenal -->
 
 
-<table align="center">
-  <div align="center">🧊 Backend:</div>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=java"/><br/>java</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=python"/><br/>python</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=php"/><br/>php</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mysql"/><br/>mysql</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=githubactions"/><br/>githubactions</td>
-  </tr>
-</table>
-
-<table align="center">
- <div align="center">🔧 Frameworks & Libraries:</div>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=tailwind"/><br/>tailwind</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=bootstrap"/><br/>bootstrap</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=react"/><br/>react</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=symfony"/><br/>symfony</td>
-  </tr>
-</table>
-
-<table align="center">
-  <div align="center">🛠️ Tools:</div>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=figma"/><br/>figma</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git"/><br/>git</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=github"/><br/>github</td>
-  </tr>
-</table>
 
 ---
 
@@ -202,8 +149,6 @@ I enjoy building, understanding systems, and improving them step by step.
 <!-- CONTACT_CARD_END -->
 
 ---
-
-> *Creating, learning, and building things that matter.*
 
 ### 🐍 My contribution snake
 

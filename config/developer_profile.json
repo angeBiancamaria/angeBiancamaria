@@ -1,0 +1,20 @@
+{
+  "name": "Ange",
+  "role": "Full Stack Web Developer",
+  "profile": {
+    "specialization": "Backend",
+    "frontend": "Currently improving",
+    "certification": "Web Developer (Fullstack)"
+  },
+  "interests": ["Web development", "Game development & modding", "Creative tools", "Useful applications", "AI-powered projects"],
+  "about": {
+    "intro": "I like building useful things, learning by doing, and improving projects step by step.",
+    "pillars": [
+      {"title": "Build", "lines": ["Web applications", "Useful tools"]},
+      {"title": "Create", "lines": ["Games & modding", "Experimental ideas"]},
+      {"title": "Learn", "lines": ["Understanding systems", "Learning by doing"]},
+      {"title": "Explore", "lines": ["AI & automation", "New technologies"]}
+    ],
+    "footer": "Creating, learning, and building things that matter."
+  }
+}
