@@ -31,7 +31,7 @@ I enjoy building, understanding systems, and improving them step by step.
  ---
 
 📝 **Daily thought**
-> Writing code today that future me will pretend not to recognize.
+> My favorite programming language is whatever pays the bills.
 
 ---
 
