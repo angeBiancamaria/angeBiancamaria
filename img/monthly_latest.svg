@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="248" viewBox="0 0 820 248" role="img" aria-labelledby="title desc">
 <title id="title">MONTHLY SUMMARY</title><desc id="desc">MONTHLY SUMMARY</desc>
-<rect x="1" y="1" width="818" height="246" rx="17" fill="#0d1117" stroke="#ff9a42"/>
-<rect x="12" y="12" width="796" height="224" rx="12" fill="#241529" opacity=".23"/>
+<rect x="1" y="1" width="818" height="246" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
+<rect x="12" y="12" width="796" height="224" rx="12" fill="#18283c" opacity=".23"/>
 <g font-family="Arial,sans-serif">
-<text x="28" y="33" font-size="14" fill="#ff9a42" font-weight="700" text-anchor="start">MONTHLY SUMMARY</text>
+<text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">MONTHLY SUMMARY</text>
 <text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">Latest report</text>
 <path d="M28 48 H792" stroke="#30363d"/>
 <text x="28" y="82" font-size="23" fill="#e6edf3" font-weight="700" text-anchor="start">November 2026</text>
 <rect x="28" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="40" y="130" font-size="23" fill="#ff9a42" font-weight="700" text-anchor="start">28/30</text>
+<text x="40" y="130" font-size="23" fill="#8bd9ff" font-weight="700" text-anchor="start">28/30</text>
 <text x="40" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Days covered</text>
 <rect x="222" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="234" y="130" font-size="23" fill="#ff9a42" font-weight="700" text-anchor="start">28</text>
+<text x="234" y="130" font-size="23" fill="#8bd9ff" font-weight="700" text-anchor="start">28</text>
 <text x="234" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Unique quotes</text>
 <rect x="416" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="428" y="130" font-size="23" fill="#ff9a42" font-weight="700" text-anchor="start">93.3%</text>
+<text x="428" y="130" font-size="23" fill="#8bd9ff" font-weight="700" text-anchor="start">93.3%</text>
 <text x="428" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Consistency</text>
 <rect x="610" y="98" width="182" height="76" rx="8" fill="#161e29"/>
 <text x="622" y="130" font-size="23" fill="#d2995f" font-weight="700" text-anchor="start">12h 17m</text>
@@ -22,5 +22,5 @@
 <text x="28" y="195" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">28 quotes published · 27 delay records</text>
 <path d="M28 208 H792" stroke="#30363d"/>
 <text x="28" y="230" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Open the card to view the complete report</text>
-<text x="792" y="230" font-size="11" fill="#ff9a42" font-weight="400" text-anchor="end">Monthly archives ↗</text>
+<text x="792" y="230" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Monthly archives ↗</text>
 </g></svg>

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=ff9a42&section=header&reversal=false&text=hello+i%27m+ange+%F0%9F%91%8B&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=scaleIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=8bd9ff&section=header&reversal=false&text=hello+i%27m+ange+%F0%9F%91%8B&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=scaleIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9A42&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+💻;mySQL+%7C+symphony+%7C+react;Creating+learning+and+building+things+that+matter;+Always+Creating+📖)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8BD9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+💻;mySQL+%7C+symphony+%7C+react;Creating+learning+and+building+things+that+matter;+Always+Creating+📖)](https://git.io/typing-svg)
 
 </div>
 
@@ -11,10 +11,10 @@
 <!-- SEASONAL_TEXT_START -->
 <div align="center">
 
-### 🎃 HALLOWEEN NIGHT
+### ❄️ WINTER MODE
 
-**Trick or commit?**  
-*No bugs allowed to haunt this repository.*
+**Cold outside, ideas in motion.**  
+*Building projects one commit at a time.*
 
 </div>
 <!-- SEASONAL_TEXT_END -->
@@ -22,7 +22,7 @@
 <!-- Corsica location card -->
 
 <a href="#" title="Viva Corsica">
-  <img src="./img/seasonal/corsica_card_halloween.svg" alt="Based in Corsica" width="900"/>
+  <img src="./img/seasonal/corsica_card_winter.svg" alt="Based in Corsica" width="900"/>
 </a>
 
 <!-- PROFILE_CARDS_START:behind_the_code -->
@@ -39,28 +39,28 @@
 
 ---
 
-## 🎯 Spooky objectives
+## ❄️ Winter objectives
 
 <!-- SEASONAL_SECTION_NOTE:0 -->
-*No goal is too frightening to tackle.*
+*Quiet season, ambitious plans.*
 <!-- /SEASONAL_SECTION_NOTE -->
-<div align="center"> <img src="./img/seasonal/my_goals_halloween.svg" alt="My Goals" width="90%"/></div>
+<div align="center"> <img src="./img/seasonal/my_goals_winter.svg" alt="My Goals" width="90%"/></div>
 
 > I’m also open to a **full-time position** if no alternance opportunity is available.
 
 ---
 
-## 🧪 Developer profile · Secret laboratory
+## 🧠 Developer profile · Frost mode
 <!-- PROFILE_CARDS_START:developer_profile -->
 ![Animated developer profile](./img/developer_profile.svg)
 <!-- PROFILE_CARDS_END:developer_profile -->
 
 ---
 
-## 🦇 Featured project · Haunted build
+## ⭐ Featured project · Winter build
 
 <!-- SEASONAL_SECTION_NOTE:2 -->
-*Enter the developer’s workshop.*
+*Building steadily, one feature at a time.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- FEATURED_PROJECT_START -->
 [![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/Astranomical)
@@ -68,10 +68,10 @@
 
 ---
 
-## 🎃 Currently Learning · Haunted lab
+## 📖 Currently Learning · Winter workshop
 
 <!-- SEASONAL_SECTION_NOTE:3 -->
-*Experimenting in the haunted laboratory.*
+*Experimenting with technologies during the colder days.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- PROFILE_CARDS_START:learning_lab -->
 ![Currently learning](./img/learning_lab.svg)
@@ -80,10 +80,10 @@
 
 ---
 
-## 🧰 Languages, Frameworks & Tools · Dark arts of code
+## 🧰 Languages, Frameworks & Tools · Frost edition
 
 <!-- SEASONAL_SECTION_NOTE:4 -->
-*No dark magic required — just code.*
+*Keeping the stack sharp.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- PROFILE_CARDS_START:technology_arsenal -->
 ![Languages, frameworks and tools](./img/technology_arsenal.svg)
@@ -93,10 +93,10 @@
 
 ---
 
-## 📊 GitHub Stats · Spooky streak
+## 📊 GitHub Stats · Winter streak
 
 <!-- SEASONAL_SECTION_NOTE:5 -->
-*Hunting bugs, not ghosts.*
+*Every contribution counts.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <div align="center">
   <img width="90%" src="./img/developer/streak.svg" alt="GitHub streak with mini Chaty" />
