@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="279" viewBox="0 0 820 279" role="img" aria-labelledby="title desc">
 <title id="title">LEARNING LAB</title><desc id="desc">Symfony, React, Rust, Tauri, Arduino, Ruby</desc>
-<rect x="1" y="1" width="818" height="277" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
-<rect x="12" y="12" width="796" height="255" rx="12" fill="#18283c" opacity=".23"/>
+<rect x="1" y="1" width="818" height="277" rx="17" fill="#0d1117" stroke="#ff9a42"/>
+<rect x="12" y="12" width="796" height="255" rx="12" fill="#241529" opacity=".23"/>
 <g font-family="Arial,sans-serif">
-<text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">LEARNING LAB</text>
+<text x="28" y="33" font-size="14" fill="#ff9a42" font-weight="700" text-anchor="start">LEARNING LAB</text>
 <text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">Currently exploring</text>
 <path d="M28 48 H792" stroke="#30363d"/>
 <rect x="28" y="65" width="244" height="71" rx="8" fill="#161e29"/>
@@ -38,5 +38,5 @@
 <text x="613" y="191" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Programming language</text>
 <path d="M28 239 H792" stroke="#30363d"/>
 <text x="28" y="261" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">6 technologies currently being explored</text>
-<text x="792" y="261" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Winter Edition</text>
+<text x="792" y="261" font-size="11" fill="#ff9a42" font-weight="400" text-anchor="end">Halloween Edition</text>
 </g></svg>
