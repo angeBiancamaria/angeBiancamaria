@@ -175,19 +175,35 @@ I enjoy building, understanding systems, and improving them step by step.
 
 ---
 
+<!-- QUOTE_OBSERVATORY_START -->
+## 💬 Quote Observatory
+
+*One thought a day, a little history along the way.*
+
+![All-time quote leaderboard](./img/top_quotes.svg)
+
+[![Latest monthly summary](./img/monthly_latest.svg)](./img/monthly/2026-11.svg)
+
+<details>
+<summary>Monthly report archives</summary>
+
+- [November 2026](./img/monthly/2026-11.svg)
+
+</details>
+
+---
+<!-- QUOTE_OBSERVATORY_END -->
+
 ## 📫 Contact
-- 📧 Email: ange.biancamaria09@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/ange-biancamaria/
+<!-- CONTACT_CARD_START -->
+![Contact and Mini-Chaty](./img/contact.svg)
+
+[Email](mailto:ange.biancamaria09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ange-biancamaria/)
+<!-- CONTACT_CARD_END -->
 
 ---
 
 > *Creating, learning, and building things that matter.*
-
-<!-- TOP_QUOTES_START -->
-### 🏆 Top 3 Daily Quotes
-
-![Top 3 Daily Quotes](./img/top_quotes.svg)
-<!-- TOP_QUOTES_END -->
 
 ### 🐍 My contribution snake
 

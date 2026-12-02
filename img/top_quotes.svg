@@ -1,30 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
-<rect width="900" height="470" rx="18" fill="#0d1117"/>
-<rect x="1" y="1" width="898" height="468" rx="18" fill="none" stroke="#30363d"/>
-<text x="42" y="52" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="25" font-weight="700">🏆 Top 3 Daily Quotes</text>
-<text x="42" y="78" fill="#8b949e" font-family="Arial, sans-serif" font-size="14">The quotes that appeared most often in the daily rotation</text>
-<rect x="36" y="112" width="828" height="100" rx="14" fill="#161b22" stroke="#30363d"/>
-<circle cx="72" cy="162" r="23" fill="#f2cc60"/>
-<text x="72" y="169" text-anchor="middle" fill="#0d1117" font-family="Arial, sans-serif" font-size="17" font-weight="700">1</text>
-<text x="112" y="151" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="15" font-weight="600">I would love to change the world, but they won’t give me the</text>
-<text x="112" y="173" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="15" font-weight="600">source code.</text>
-<rect x="610" y="148" width="225" height="10" rx="5" fill="#21262d"/>
-<rect x="610" y="148" width="225" height="10" rx="5" fill="#f2cc60"/>
-<text x="610" y="180" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">28 use(s)</text>
-<rect x="36" y="224" width="828" height="100" rx="14" fill="#161b22" stroke="#30363d"/>
-<circle cx="72" cy="274" r="23" fill="#c9d1d9"/>
-<text x="72" y="281" text-anchor="middle" fill="#0d1117" font-family="Arial, sans-serif" font-size="17" font-weight="700">2</text>
-<text x="112" y="263" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="15" font-weight="600">There are 10 types of people in the world: those who</text>
-<text x="112" y="285" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="15" font-weight="600">understand binary and those who don’t.</text>
-<rect x="610" y="260" width="225" height="10" rx="5" fill="#21262d"/>
-<rect x="610" y="260" width="176" height="10" rx="5" fill="#c9d1d9"/>
-<text x="610" y="292" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">22 use(s)</text>
-<rect x="36" y="336" width="828" height="100" rx="14" fill="#161b22" stroke="#30363d"/>
-<circle cx="72" cy="386" r="23" fill="#d2995f"/>
-<text x="72" y="393" text-anchor="middle" fill="#0d1117" font-family="Arial, sans-serif" font-size="17" font-weight="700">3</text>
-<text x="112" y="375" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="15" font-weight="600">I’m not lazy, I’m just in energy-saving mode.</text>
-<rect x="610" y="372" width="225" height="10" rx="5" fill="#21262d"/>
-<rect x="610" y="372" width="144" height="10" rx="5" fill="#d2995f"/>
-<text x="610" y="404" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">18 use(s)</text>
-<text x="42" y="452" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">Updated automatically by GitHub Actions</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="338" viewBox="0 0 820 338" role="img" aria-labelledby="title desc">
+<title id="title">ALL-TIME QUOTE LEADERBOARD</title><desc id="desc">ALL-TIME QUOTE LEADERBOARD</desc>
+<rect x="1" y="1" width="818" height="336" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
+<rect x="12" y="12" width="796" height="314" rx="12" fill="#18283c" opacity=".23"/>
+<g font-family="Arial,sans-serif">
+<text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">ALL-TIME QUOTE LEADERBOARD</text>
+<text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">Hall of Fame</text>
+<path d="M28 48 H792" stroke="#30363d"/>
+<rect x="28" y="65" width="764" height="74" rx="8" fill="#161e29"/>
+<circle cx="52" cy="87" r="13" fill="#f2cc60"/>
+<text x="48" y="92" font-size="13" fill="#0d1117" font-weight="700" text-anchor="start">1</text>
+<text x="76" y="85" font-size="14" fill="#e6edf3" font-weight="700" text-anchor="start">I would love to change the world, but they won’t give me the source</text>
+<text x="76" y="103" font-size="14" fill="#e6edf3" font-weight="700" text-anchor="start">code.</text>
+<text x="775" y="87" font-size="15" fill="#f2cc60" font-weight="700" text-anchor="end">28×</text>
+<rect x="76" y="126" width="690" height="5" rx="2" fill="#263241"/>
+<rect x="76" y="126" width="690" height="5" rx="2" fill="#f2cc60"/>
+<rect x="28" y="147" width="764" height="74" rx="8" fill="#161e29"/>
+<circle cx="52" cy="169" r="13" fill="#c9d1d9"/>
+<text x="48" y="174" font-size="13" fill="#0d1117" font-weight="700" text-anchor="start">2</text>
+<text x="76" y="167" font-size="14" fill="#e6edf3" font-weight="700" text-anchor="start">There are 10 types of people in the world: those who understand</text>
+<text x="76" y="185" font-size="14" fill="#e6edf3" font-weight="700" text-anchor="start">binary and those who don’t.</text>
+<text x="775" y="169" font-size="15" fill="#c9d1d9" font-weight="700" text-anchor="end">22×</text>
+<rect x="76" y="208" width="690" height="5" rx="2" fill="#263241"/>
+<rect x="76" y="208" width="542" height="5" rx="2" fill="#c9d1d9"/>
+<rect x="28" y="229" width="764" height="56" rx="8" fill="#161e29"/>
+<circle cx="52" cy="251" r="13" fill="#d2995f"/>
+<text x="48" y="256" font-size="13" fill="#0d1117" font-weight="700" text-anchor="start">3</text>
+<text x="76" y="249" font-size="14" fill="#e6edf3" font-weight="700" text-anchor="start">It works on my machine.</text>
+<text x="775" y="251" font-size="15" fill="#d2995f" font-weight="700" text-anchor="end">18×</text>
+<rect x="76" y="272" width="690" height="5" rx="2" fill="#263241"/>
+<rect x="76" y="272" width="444" height="5" rx="2" fill="#d2995f"/>
+<path d="M28 298 H792" stroke="#30363d"/>
+<text x="28" y="320" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Lifetime quote statistics · ties share a rank</text>
+<text x="792" y="320" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Winter Edition</text>
+</g></svg>
