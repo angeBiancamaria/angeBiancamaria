@@ -13,12 +13,12 @@ for attempt in 1 2 3; do
   case "$mode" in
     quote)
       python3 scripts/publish_daily_quote.py
-      git add -- README.md stats/quotes_history.txt stats/quotes_stats.txt stats/top_quotes.txt stats/delay_log.txt img/daily_quote.svg img/quote_leaderboard.svg img/contact.svg
+      git add -- README.md stats/quotes_history.txt stats/quotes_stats.txt stats/top_quotes.txt stats/delay_log.txt img/daily_quote.svg img/quote_leaderboard.svg img/contact.svg img/contact_email.svg img/contact_linkedin.svg
       [[ ! -f img/monthly_latest.svg ]] || git add -- img/monthly_latest.svg
       message='chore: update daily quote';;
     monthly)
       python3 scripts/quote_observatory.py --monthly
-      git add -- README.md img/quote_leaderboard.svg img/contact.svg
+      git add -- README.md img/quote_leaderboard.svg img/contact.svg img/contact_email.svg img/contact_linkedin.svg
       [[ ! -d img/monthly ]] || git add -- img/monthly
       [[ ! -f img/monthly_latest.svg ]] || git add -- img/monthly_latest.svg
       message='chore: archive monthly summary';;
@@ -26,7 +26,7 @@ for attempt in 1 2 3; do
       if [[ ${PREVIEW:-auto} == auto ]]; then python3 scripts/seasonal.py; else python3 scripts/seasonal.py --theme "$PREVIEW"; fi
       python3 scripts/recolor_profile.py
       python3 scripts/developer_cards.py --cached-only
-      git add -- README.md img/seasonal img/behind_the_code.svg img/developer_profile.svg img/learning_lab.svg img/technology_arsenal.svg img/daily_quote.svg img/quote_leaderboard.svg img/contact.svg img/featured_project.svg img/developer/*.svg img/developer/data.json
+      git add -- README.md img/seasonal img/behind_the_code.svg img/developer_profile.svg img/learning_lab.svg img/technology_arsenal.svg img/daily_quote.svg img/quote_leaderboard.svg img/contact.svg img/contact_email.svg img/contact_linkedin.svg img/featured_project.svg img/developer/*.svg img/developer/data.json
       [[ ! -f img/monthly_latest.svg ]] || git add -- img/monthly_latest.svg
       message='chore: apply seasonal profile skin';;
     developer)

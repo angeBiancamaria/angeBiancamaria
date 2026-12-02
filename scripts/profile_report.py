@@ -26,7 +26,7 @@ def items(data):
     days=calendar.monthrange(year,month)[1]
     q=data['quotes']; d=data['developer']; c=data['chaty']; f=data['featured_projects']; a=data['workflow_runs']; s=data['seasonal']
     return [('Quote coverage',f"{q['days']}/{days}" if q['published'] else 'N/A'),
-            ('Contributions',value_or_missing(d['contributions_on_verified_days'])),
+            (f"Contributions ({d['calendar_days_verified']}/{days} days)",value_or_missing(d['contributions_on_verified_days'])),
             ('Chaty hourly samples',value_or_missing(c['observed_slots'] or None)),
             ('Completed run samples',value_or_missing(a['sampled_completed_runs'] or None)),
             ('Project hourly samples',value_or_missing(f['observed_slots'] or None)),
@@ -45,29 +45,100 @@ def latest(data,theme):
 
 
 def full(data,theme,previous=None):
-    d=data['developer'];q=data['quotes']; a=data['workflow_runs']; c=data['chaty']; f=data['featured_projects']; s=data['seasonal'];delay=data['quote_delays']; snapshot=d['latest_snapshot'] or {}
-    groups=[('Developer activity', [f"Verified completed days: {d['calendar_days_verified']}",f"Contributions on those days: {value_or_missing(d['contributions_on_verified_days'])}", f"Repository snapshot days: {d['sampled_days']}",f"Latest observed repositories / stars / XP: {value_or_missing(snapshot.get('public_repositories'))} / {value_or_missing(snapshot.get('stars'))} / {value_or_missing(snapshot.get('xp'))}",f"Latest observed current streak: {value_or_missing(snapshot.get('current_streak'))}"]),
-    ('Daily quotes',[f"Publications: {q['published']} · recorded days: {q['days']}",f"Worst usable delay: {duration(delay['worst_minutes'])} · negative legacy values excluded: {delay['legacy_negative_excluded']}"]+[f'{n}×  {quote}' for quote,n in list(q['top'].items())[:3]]),
-    ('Chaty & Cheapy',[f"Observed hourly slots: {c['observed_slots']} (not visitors)"]+[f'{v}: {n}' for v,n in c['variants'].items()]+[f'{n}×  {quote}' for quote,n in list(c['quotes'].items())[:3]]),
-    ('Featured projects',[f"Observed hourly slots: {f['observed_slots']}"]+[f'{repo}: {n}' for repo,n in f['repositories'].items()]),
-    ('Automation',[f"Completed attempts sampled: {a['sampled_completed_runs']}",f"Average elapsed time (sample): {value_or_missing(a.get('average_elapsed_seconds'))} s"]+[f'{k}: {v}' for k,v in a['conclusions'].items()]+[name+': '+', '.join(f'{k} {v}' for k,v in counts.items()) for name,counts in a['by_workflow'].items()]),
-    ('Seasonal',[f"Observed days: {s['observed_days']}"]+[f'{k}: {v}' for k,v in s['themes'].items()])]
+    """Compact visual report. Unknown data is never displayed as zero activity."""
+    d=data['developer'];q=data['quotes'];a=data['workflow_runs'];c=data['chaty'];f=data['featured_projects'];s=data['seasonal'];delay=data['quote_delays'];snapshot=d['latest_snapshot'] or {}
+    year,month=map(int,data['month'].split('-')); days=calendar.monthrange(year,month)[1]
+    sections=[]
+    def metrics(title, values): sections.append(('metrics',title,values))
+    def bars(title, values, note=''):
+        sections.append(('bars',title,(values,note)))
+    def notes(title, lines): sections.append(('notes',title,lines))
+    end_streak=value_or_missing(d.get('month_end_streak'))
+    if d.get('month_end_streak_lower_bound'):end_streak='≥ '+end_streak
+    metrics('Developer activity',[(value_or_missing(d['contributions_on_verified_days']),'Contributions on verified days'),(f"{d['calendar_days_verified']}/{days}",'Calendar days verified'),(end_streak,'Verified month-end streak')])
+    daily=d.get('daily_contributions',{})
+    if daily: sections.append(('calendar','Daily contributions',daily))
+    if snapshot:
+        metrics('Latest repository snapshot',[(value_or_missing(snapshot.get('public_repositories')),'Repositories'),(value_or_missing(snapshot.get('stars')),'Stars'),(value_or_missing(snapshot.get('xp')),'XP')])
+    metrics('Daily quotes',[(f"{q['days']}/{days}" if q['published'] else 'N/A','Publication days'),(str(len(q['top'])) if q['published'] else 'N/A','Unique quotes'),(duration(delay['worst_minutes']),'Worst recorded delay')])
+    bars('Most used quotes',list(q['top'].items())[:3], 'Counts in recorded history · ties are possible')
+    bars('Top 5 recorded quote delays',[(r['recorded_local'].replace('T',' '),r['minutes']) for r in delay.get('top_delays',[])], 'Minutes · publication target used at the time')
+    bars('Chaty & Cheapy',list(c['variants'].items()),f"{c['observed_slots']} observed hourly slots · not visitor views")
+    bars('Chaty quotes',list(c['quotes'].items())[:3])
+    bars('Featured projects',list(f['repositories'].items())[:8],f"{f['observed_slots']} observed hourly slots · top 8")
+    total=a['sampled_completed_runs']; success=a['conclusions'].get('success',0)
+    metrics('Automation health',[(str(total) if total else 'N/A','Completed attempts sampled'),(f'{100*success/total:.1f}%' if total else 'N/A','Observed success rate'),(f"{a['average_elapsed_seconds']} s" if a.get('average_elapsed_seconds') is not None else 'N/A','Average elapsed time')])
+    sections.append(('workflows','Workflow outcomes',a['by_workflow']))
+    bars('Seasonal themes',list(s['themes'].items()),f"{s['observed_days']} observed days")
     if previous:
-        groups.append(('Previous month comparison (recorded samples only)',[f"Quotes published: {previous['quotes']['published']} → {q['published']}",f"Chaty slots: {previous['chaty']['observed_slots']} → {c['observed_slots']}",f"Featured slots: {previous['featured_projects']['observed_slots']} → {f['observed_slots']}", 'Coverage can differ between months; these are not growth rates.']))
-    wrapped=[(name,[line for value in values for line in wrap(value,86)]) for name,values in groups]
-    h=105+sum(45+19*len(lines) for _,lines in wrapped)+45
+        prior=previous['developer']; py,pm=map(int,previous['month'].split('-')); pd=calendar.monthrange(py,pm)[1]
+        comp=[f"Quote publication days: {previous['quotes']['days']}/{pd} → {q['days']}/{days}" if previous['quotes']['published'] and q['published'] else 'Quote comparison unavailable: no recorded publications for one month.']
+        if prior['calendar_days_verified']==pd and d['calendar_days_verified']==days:
+            comp.append(f"Contributions: {prior['contributions_on_verified_days']} → {d['contributions_on_verified_days']}")
+        else: comp.append('Contribution comparison unavailable: incomplete calendar coverage.')
+        for name,key in [('Chaty','chaty'),('Featured projects','featured_projects')]:
+            v=previous[key]['observed_slots']; w=data[key]['observed_slots']
+            comp.append(f'{name} samples: {v if v else "N/A"} → {w if w else "N/A"}')
+        comp.append('Sample coverage may differ; sample counts are not growth rates.')
+        notes('Previous month comparison',comp)
+    def height(kind, payload):
+        if kind=='metrics':return 104
+        if kind=='calendar':return 132
+        if kind=='bars':
+            vals,note=payload;return 34+(19 if note else 0)+sum(24+16*len(wrap(str(k),82)) for k,v in vals) if vals else 78+(19 if note else 0)
+        if kind=='workflows':return 43+max(1,len(payload))*55
+        return 40+19*sum(len(wrap(v,90)) for v in payload)
+    h=78+sum(height(kind,payload)+12 for kind,_,payload in sections)+49
     card=Card(h,theme,'PROFILE MONTHLY REPORT',label(data['month']))
-    card.text(28,78,'Recorded observations · zero samples does not mean zero activity',13,MUTED)
-    y=98
-    for name,lines in wrapped:
-        height=35+19*len(lines)
-        card.rect(28,y,764,height)
-        card.text(42,y+23,name,15,card.accent,True)
-        for i,line in enumerate(lines):card.text(42,y+43+i*19,line,13,WHITE)
-        y+=height+10
-    card.footer('See structured JSON summaries for complete data','Historical coverage varies')
+    y=65
+    for kind,title,payload in sections:
+        sh=height(kind,payload);card.rect(28,y,764,sh)
+        card.text(42,y+23,title,15,card.accent,True)
+        if kind=='metrics':
+            for i,(v,l) in enumerate(payload):
+                x=42+i*248;card.rect(x,y+36,239,58,'#202b39');card.text(x+10,y+61,v,20,WHITE,True);card.text(x+10,y+80,l,11,MUTED)
+        elif kind=='calendar':
+            maximum=max(daily.values(),default=1) or 1
+            for i in range(days):
+                k=f'{data["month"]}-{i+1:02d}'; v=daily.get(k); x=43+i*23.6
+                card.rect(x,y+40,19,55,'#263241' if v is not None else '#10161e',2)
+                if v is not None:
+                    bar=0 if v==0 else max(3,round(55*v/maximum))
+                    if bar:card.rect(x,y+95-bar,19,bar,card.accent,2)
+                    else:card.rect(x,y+92,19,3,'#566779',2)
+                if i%5==0 or i==days-1:card.text(x,y+110,i+1,9,MUTED)
+            card.text(42,y+126,'Daily counts · gray tick = verified zero · dark column = unavailable',10,MUTED)
+        elif kind=='bars':
+            vals,note=payload; yy=y+40
+            if note:card.text(42,yy,note,11,MUTED);yy+=19
+            if not vals:card.text(42,yy,'No recorded samples (N/A).',13,MUTED)
+            maximum=max((v for _,v in vals),default=1) or 1
+            for k,v in vals:
+                lines=wrap(str(k),82)
+                for j,line in enumerate(lines):card.text(42,yy+j*16,line,12,WHITE)
+                card.text(778,yy,str(v),12,card.accent,True,True)
+                by=yy+len(lines)*16-5;card.rect(42,by,736,5,'#263241',2)
+                if v:card.rect(42,by,max(2,round(736*v/maximum)),5,card.accent,2)
+                yy+=24+16*len(lines)
+        elif kind=='workflows':
+            yy=y+43
+            if not payload:card.text(42,yy,'No recorded samples (N/A).',13,MUTED)
+            for name,counts in sorted(payload.items(),key=lambda item:(-sum(item[1].values()),item[0])):
+                n=sum(counts.values());good=counts.get('success',0);bad=counts.get('failure',0);other=n-good-bad
+                card.text(42,yy,str(name)[:80],12,WHITE,True)
+                card.text(778,yy,f'{n} attempts',12,MUTED,False,True)
+                x=42
+                for count,color in [(good,'#61c69a'),(bad,'#df8080'),(other,'#d5b36c')]:
+                    if count and n:
+                        w=736*count/n;card.rect(x,yy+7,w,6,color,0);x+=w
+                card.text(42,yy+30,f'{good} success · {bad} failure · {other} other',11,MUTED);yy+=55
+        else:
+            yy=y+42
+            for line in payload:
+                for part in wrap(line,90):card.text(42,yy,part,12,MUTED);yy+=19
+        y+=sh+12
+    card.footer('Recorded observations only · N/A means unavailable','Profile Observatory')
     return card.finish()
-
 
 def run(root=ROOT, today=None, monthly=False):
     today=today or datetime.now(ZoneInfo('Europe/Paris')).date()

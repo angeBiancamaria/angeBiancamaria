@@ -46,7 +46,7 @@ class QuoteObservatoryTests(unittest.TestCase):
         self.assertIn('Keep Developer Observatory', once)
         self.assertIn('Keep snake', once)
         self.assertIn('Keep closing note.', once)
-        self.assertIn('[Email](mailto:example@example.org)', once)
+        self.assertIn('[![Email](./img/contact_email.svg)](mailto:example@example.org)', once)
         self.assertIn('](./img/monthly/2026-11.svg)', once)
 
     def test_month_filter_and_ties(self):

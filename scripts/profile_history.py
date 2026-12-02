@@ -58,8 +58,18 @@ def put(root, module, records):
             old = by_id.get(row['id'])
             if old and module in ('chaty','featured_projects','seasonal'):
                 continue
-            if old and module == 'contributions' and all(old.get(k)==row.get(k) for k in ('count','complete_day')):
-                continue
+            if old and module == 'contributions':
+                if old.get('complete_day') and not row.get('complete_day'):
+                    continue
+                # Never let an older cached observation replace newer evidence.
+                try:
+                    if observed_time(row['verified_at']) < observed_time(old['verified_at']):
+                        continue
+                except (KeyError, ValueError, TypeError):
+                    if old.get('complete_day') and not row.get('complete_day'):
+                        continue
+                if all(old.get(k)==row.get(k) for k in ('count','complete_day')):
+                    continue
             by_id[row['id']] = row
         atomic(month_path(root,module,month), {'schema':1,'module':module,'month':month,'events':sorted(by_id.values(),key=lambda r:(r['date'],r.get('recorded_local') or r.get('observed_at') or r.get('created_at') or '',r['id']))})
 
@@ -93,17 +103,32 @@ def observed_time(stamp):
     return value.astimezone(PARIS)
 
 
+def import_calendar(root, now):
+    """Recover actual daily counts, including historical days, from verified cache."""
+    cache=read_json(root/'stats/developer_cards_cache.json')
+    stamp=cache.get('last_fresh_calendar_at')
+    if not stamp or not isinstance(cache.get('calendar'),dict): return 0
+    try: checked=observed_time(stamp)
+    except (ValueError,TypeError): return 0
+    if checked>now: return 0
+    records=[]
+    for day,count in cache['calendar'].items():
+        try: d=date.fromisoformat(day)
+        except (ValueError,TypeError): continue
+        if d.isoformat()!=day or d>checked.date() or type(count) is not int or count<0: continue
+        records.append({'id':day,'date':day,'count':count,'verified_at':stamp,
+                        'complete_day':d<checked.date(),'source':'github_contribution_calendar'})
+    put(root,'contributions',records)
+    return len(records)
+
+
 def collect_developer(root, now, scheduled):
     from developer_cards import streak_stats
     from seasonal import theme_for
     cache=read_json(root/'stats/developer_cards_cache.json')
     meta=read_json(root/'img/developer/data.json')
     stamp=cache.get('last_fresh_calendar_at')
-    if stamp and cache.get('calendar'):
-        checked=observed_time(stamp)
-        # Yesterday and older are completed dates, today is provisional. Store zeros only if supplied by API.
-        put(root,'contributions',[{'id':day,'date':day,'count':count,'verified_at':stamp,'complete_day':day<checked.date().isoformat()}
-            for day,count in cache['calendar'].items() if day<=checked.date().isoformat() and isinstance(count,int) and count>=0])
+    import_calendar(root,now)
     repo_stamp=cache.get('last_fresh_repos_at')
     if repo_stamp and observed_time(repo_stamp).date()==now.date() and cache.get('repos'):
         # One latest observed repository snapshot per day, with independent calendar freshness.
@@ -128,6 +153,7 @@ def collect_developer(root, now, scheduled):
 def collect(root, mode, now=None, scheduled=False, preview=False):
     now=(now or datetime.now(timezone.utc)).astimezone(PARIS)
     if mode in ('quote','monthly'): import_legacy(root)
+    if mode=='monthly': print(f'Calendar cache: {import_calendar(root,now)} dated observations available')
     if mode=='developer': collect_developer(root,now,scheduled and not preview)
     if mode=='featured' and scheduled and not preview:
         from seasonal import active_theme, theme_for
@@ -177,11 +203,31 @@ def workflow_records(root, fetch=None, now=None):
 def histogram(items):return dict(sorted(Counter(items).items(),key=lambda pair:(-pair[1],pair[0])))
 
 
+def month_end_streak(root, month):
+    """Reconstruct consecutive verified active days at month end, not a past snapshot."""
+    year, m=map(int,month.split('-'))
+    next_month=date(year+1,1,1) if m==12 else date(year,m+1,1)
+    cursor=next_month-timedelta(days=1)
+    cache={}
+    streak=0
+    while True:
+        key=cursor.strftime('%Y-%m')
+        if key not in cache:
+            cache[key]={r['date']:r['count'] for r in rows(root,'contributions',key) if r.get('complete_day')}
+        count=cache[key].get(cursor.isoformat())
+        if count is None:
+            return (streak,True) if streak else (None,False)
+        if count==0:return streak,False
+        streak+=1
+        cursor-=timedelta(days=1)
+
+
 def summary(root, month):
     data={m:rows(root,m,month) for m in MODULES}
     q=data['daily_quotes']; delays=data['quote_delays']; good=[r['delay_minutes'] for r in delays if r['usable']]
     dev=data['developer']; cal=data['contributions']; completed=[r for r in cal if r['complete_day']]; chaty=data['chaty']; featured=data['featured_projects']; season=data['seasonal']; runs=data['workflow_runs']
-    return {'month':month,'quotes':{'published':len(q),'days':len({r['date'] for r in q}),'top':histogram(r['quote'] for r in q)},'quote_delays':{'recorded':len(good),'legacy_negative_excluded':len(delays)-len(good),'worst_minutes':max(good,default=None)},'chaty':{'observed_slots':len(chaty),'variants':histogram(r['variant'] for r in chaty),'quotes':histogram(r['quote'] for r in chaty)},'featured_projects':{'observed_slots':len(featured),'repositories':histogram(r['repository'] for r in featured)},'seasonal':{'observed_days':len(season),'themes':histogram(r['theme'] for r in season)},'developer':{'sampled_days':len(dev),'latest_snapshot':dev[-1] if dev else None,'calendar_days_verified':len(completed),'contributions_on_verified_days':sum(r['count'] for r in completed) if completed else None},'workflow_runs':{'sampled_completed_runs':len(runs),'average_elapsed_seconds':round(sum(r['elapsed_seconds'] for r in runs if r['elapsed_seconds'] is not None)/sum(r['elapsed_seconds'] is not None for r in runs),1) if any(r['elapsed_seconds'] is not None for r in runs) else None,'conclusions':histogram(r['conclusion'] for r in runs),'by_workflow':{name:histogram(r['conclusion'] for r in runs if r['workflow']==name) for name in sorted({r['workflow'] for r in runs})}}}
+    end_streak, lower_bound=month_end_streak(root,month)
+    return {'month':month,'quotes':{'published':len(q),'days':len({r['date'] for r in q}),'top':histogram(r['quote'] for r in q)},'quote_delays':{'recorded':len(good),'legacy_negative_excluded':len(delays)-len(good),'worst_minutes':max(good,default=None),'average_minutes':round(sum(good)/len(good),1) if good else None,'top_delays':[{'date':r['date'],'recorded_local':r.get('recorded_local',r['date']),'minutes':r['delay_minutes']} for r in sorted((r for r in delays if r['usable']),key=lambda r:(-r['delay_minutes'],r['date']))[:5]]},'chaty':{'observed_slots':len(chaty),'variants':histogram(r['variant'] for r in chaty),'quotes':histogram(r['quote'] for r in chaty)},'featured_projects':{'observed_slots':len(featured),'repositories':histogram(r['repository'] for r in featured)},'seasonal':{'observed_days':len(season),'themes':histogram(r['theme'] for r in season)},'developer':{'sampled_days':len(dev),'month_end_streak':end_streak,'month_end_streak_lower_bound':lower_bound,'latest_snapshot':dev[-1] if dev else None,'calendar_days_verified':len(completed),'daily_contributions':{r['date']:r['count'] for r in completed},'contributions_on_verified_days':sum(r['count'] for r in completed) if completed else None},'workflow_runs':{'sampled_completed_runs':len(runs),'average_elapsed_seconds':round(sum(r['elapsed_seconds'] for r in runs if r['elapsed_seconds'] is not None)/sum(r['elapsed_seconds'] is not None for r in runs),1) if any(r['elapsed_seconds'] is not None for r in runs) else None,'conclusions':histogram(r['conclusion'] for r in runs),'by_workflow':{name:histogram(r['conclusion'] for r in runs if r['workflow']==name) for name in sorted({r['workflow'] for r in runs})}}}
 
 
 def summaries(root):
@@ -201,8 +247,25 @@ def summaries(root):
     return result
 
 
+def audit(root):
+    """Read-only inventory of journals: event counts, duplicate IDs and sizes."""
+    result=[]
+    for module in MODULES:
+        for path in sorted((root/'stats/history'/module).glob('*.json')):
+            if not MONTH.fullmatch(path.stem): continue
+            events=rows(root,module,path.stem)
+            ids=[event['id'] for event in events]
+            result.append({'module':module,'month':path.stem,'events':len(ids),
+                           'duplicates':len(ids)-len(set(ids)), 'bytes':path.stat().st_size})
+    return result
+
+
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=('quote','monthly','developer','featured','seasonal','migrate'));args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=('quote','monthly','developer','featured','seasonal','migrate','audit'));args=p.parse_args()
+    if args.mode=='audit':
+        report=audit(ROOT)
+        print(json.dumps({'journals':len(report),'events':sum(r['events'] for r in report),'bytes':sum(r['bytes'] for r in report),'details':report},indent=2))
+        raise SystemExit(1 if any(r['duplicates'] for r in report) else 0)
     if args.mode=='migrate': import_legacy(ROOT)
     else:
         collect(ROOT,args.mode,scheduled=os.environ.get('GITHUB_EVENT_NAME')=='schedule',preview=os.environ.get('PREVIEW','auto')!='auto')

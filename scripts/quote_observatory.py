@@ -184,26 +184,36 @@ def full_report(stats, theme):
 
 
 def contact_card(email, linkedin, theme, root):
-    c = Card(242, theme, 'CONTACT', 'Let’s connect')
-    c.text(28, 79, 'Email', 12, MUTED, True)
-    # Fit arbitrary addresses without clipping the mascot area.
-    c.text(28, 102, email, min(18, max(9, 490//max(1,len(email)))), WHITE, True)
-    c.text(28, 134, 'LinkedIn', 12, MUTED, True)
-    label = linkedin.removeprefix('https://www.').removeprefix('https://').rstrip('/')
-    c.text(28, 157, label, min(16, max(9, 485//max(1,len(label)))), c.accent)
-    c.text(28, 186, 'Feel free to reach out.', 14, WHITE)
-    c.p.append('<path d="M557 61 V193" stroke="#30363d"/>')
+    c = Card(205, theme, 'CONTACT', 'Let’s connect')
+    c.text(28, 93, 'Feel free to reach out.', 23, WHITE, True)
+    c.text(28, 122, 'Open to work-study opportunities', 15, MUTED)
+    c.text(28, 144, 'and technical projects.', 15, MUTED)
+    c.p.append('<path d="M557 61 V154" stroke="#30363d"/>')
     assets = [root/'img/developer/chaty'/f'{theme}.png', root/'img/developer/chaty.png']
     asset = next((p for p in assets if p.is_file()), None)
     if asset:
         uri = base64.b64encode(asset.read_bytes()).decode('ascii')
-        c.p.append(f'<image x="611" y="53" width="126" height="108" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,{uri}"/>')
-        c.text(578, 178, 'I usually answer faster', 12, WHITE)
-        c.text(578, 193, 'than my bugs. — Chaty', 12, MUTED)
-    else:
-        c.text(578, 122, 'Messages welcome.', 13, MUTED)
-    c.footer('Email and LinkedIn links below', theme.title()+' Edition')
+        c.p.append(f'<image x="625" y="50" width="105" height="84" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,{uri}"/>')
+        c.text(579, 145, 'I usually answer faster', 12, WHITE)
+        c.text(579, 159, 'than my bugs. — Chaty', 12, MUTED)
+    c.footer('Choose a contact method below', theme.title()+' Edition')
     return c.finish()
+
+
+def contact_button(kind, value, theme):
+    accent, _, tint, _ = PALETTES[theme]
+    title = 'Send an email' if kind=='email' else 'Connect on LinkedIn'
+    icon = ('<rect x="20" y="23" width="28" height="21" rx="3"/><path d="M20 24 L34 35 L48 24"/>'
+            if kind=='email' else '<rect x="20" y="19" width="28" height="28" rx="5"/><path d="M27 29 V40 M27 25 V25.5 M34 40 V29 M34 33 Q42 25 42 34 V40"/>')
+    label = value.removeprefix('https://www.').removeprefix('https://').rstrip('/')
+    font_size = min(13, 480//max(1,len(label)))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="66" viewBox="0 0 400 66" role="img" aria-labelledby="title">
+<title id="title">{escape(title)}: {escape(value)}</title>
+<rect x="1" y="1" width="398" height="64" rx="11" fill="#0d1117" stroke="{accent}"/>
+<rect x="6" y="6" width="388" height="54" rx="8" fill="{tint}" opacity=".35"/>
+<g stroke="{accent}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">{icon}<path d="M367 37 L378 26 M369 26 H378 V35"/></g>
+<g font-family="Arial,sans-serif"><text x="62" y="27" font-size="15" font-weight="700" fill="{WHITE}">{title}</text><text x="62" y="47" font-size="{font_size}" fill="{MUTED}">{escape(label)}</text></g>
+</svg>'''
 
 
 def marker_span(text, start, end):
@@ -227,8 +237,8 @@ def get_contacts(text):
     existing = marker_span(section, CS, CE)
     if existing:
         s = section[existing[0]:existing[1]]
-        em = re.search(r'\[Email\]\(mailto:([^\s()]+)\)', s)
-        li = re.search(r'\[LinkedIn\]\((https://(?:www\.)?linkedin\.com/in/[^\s()]+)\)', s)
+        em = re.search(r'\[(?:!\[Email\]\(\./img/contact_email\.svg\)|Email)\]\(mailto:([^\s()]+)\)', s)
+        li = re.search(r'\[(?:!\[LinkedIn\]\(\./img/contact_linkedin\.svg\)|LinkedIn)\]\((https://(?:www\.)?linkedin\.com/in/[^\s()]+)\)', s)
     else:
         em = re.search(r'(?m)^- .*?Email:\s*([^\s<>]+@[^\s<>]+)\s*$', section)
         li = re.search(r'(?m)^- .*?LinkedIn:\s*(https://(?:www\.)?linkedin\.com/in/[^\s()]+)\s*$', section)
@@ -252,7 +262,7 @@ def update_readme(text, email, linkedin, keys):
         if span:
             text = text[:span[0]]+text[span[1]:].lstrip('\n')
     h = contact_heading(text)
-    contact = f'{CS}\n![Contact and Mini-Chaty](./img/contact.svg)\n\n[Email](mailto:{email}) · [LinkedIn]({linkedin})\n{CE}'
+    contact = f'{CS}\n![Contact and Mini-Chaty](./img/contact.svg)\n\n[![Email](./img/contact_email.svg)](mailto:{email}) [![LinkedIn](./img/contact_linkedin.svg)]({linkedin})\n{CE}'
     span = marker_span(text, CS, CE)
     if span:
         if span[0]<h.end() or re.search(r'(?m)^## ', text[h.end():span[0]]):
@@ -309,6 +319,8 @@ def run(root=ROOT, today=None, monthly=False, theme=None):
     new_text = update_readme(text, email, linkedin, keys)
     write(root/'img/quote_leaderboard.svg', leaderboard(entries, theme))
     write(root/'img/contact.svg', contact_card(email, linkedin, theme, root))
+    write(root/'img/contact_email.svg', contact_button('email', email, theme))
+    write(root/'img/contact_linkedin.svg', contact_button('linkedin', linkedin, theme))
     if keys:
         write(root/'img/monthly_latest.svg', latest_card(stats_for(keys[0],entries,delays), theme))
     write(readme, new_text)
