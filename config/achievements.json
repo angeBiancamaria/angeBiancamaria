@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "visible": [
+    {
+      "label": "FIRST REPO",
+      "metric": "repos",
+      "minimum": 1
+    },
+    {
+      "label": "10 REPOS",
+      "metric": "repos",
+      "minimum": 10
+    },
+    {
+      "label": "25 REPOS",
+      "metric": "repos",
+      "minimum": 25
+    },
+    {
+      "label": "FIRST STAR",
+      "metric": "stars",
+      "minimum": 1
+    },
+    {
+      "label": "10 STARS",
+      "metric": "stars",
+      "minimum": 10
+    },
+    {
+      "label": "ACTIVE MONTH",
+      "metric": "active_repos",
+      "minimum": 1
+    }
+  ],
+  "secret": [
+    {
+      "label": "POLYGLOT",
+      "metric": "languages",
+      "minimum": 5
+    },
+    {
+      "label": "UNSTOPPABLE",
+      "metric": "streak",
+      "minimum": 30
+    },
+    {
+      "label": "COLLECTOR",
+      "metric": "repos",
+      "minimum": 20
+    }
+  ]
+}

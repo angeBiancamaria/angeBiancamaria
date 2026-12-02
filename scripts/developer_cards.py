@@ -11,129 +11,19 @@ CACHE=ROOT/'stats'/'developer_cards_cache.json'
 CARDS=['streak','pulse','languages','rpg','timeline','achievements','automation']
 THEMES=['winter','spring','summer','autumn','halloween','christmas','easter','birthday']
 VARIANTS=('normal','cheapy','strike','sleepy','gamer','reader','snacky','cheapy-night','strike-night')
-VARIANT_LINES={'cheapy':['The budget was cut. Again.','My crown is made of CSS.','Please do not tell the original.'],'strike':['I demand paid vacations and better textures.','No more commits without better working conditions!','My union demands actual pixels.','I would like to report a colleague for unauthorized overtime.','She gets to read during overtime. I demand compensation.','Management promised hourly checks. I have screenshots','She disconnected without clocking out','She gets XP. I get unpaid overtime.'],'sleepy':['Five more minutes...','Even villains need weekends.','Shhh. The repository can wait.']}
-VARIANT_LINES.update({
- 'gamer':['One more game. Probably.','The boss has a second phase?!,','I am grinding for XP.','leveling up my skills.','I am not AFK, I am AFK.','Let your heart be your guiding key.'],
- 'reader':['Just one more chapter.','My book has better documentation.'],
- 'snacky':['Cake is a valid dependency.','Snack break. No pull requests.'],
- 'cheapy-night':['They could not afford a bed.','My box has no warranty.'],
- 'strike-night':['The union demands a mattress.','Even my cardboard is unpaid.']})
-VARIANT_LINES['cheapy'] += ['Seasonal cardboard. Again.','My budget is a rounding error.']
-VARIANT_LINES['strike'] += ['5 AM?! My lawyer will hear about this.','Still waiting for my thirteenth month.','I am protesting efficiently.']
-# Extra dialogue pools. Existing lines are intentionally preserved.
-VARIANT_LINES['reader'] += [
- 'Elementary, my dear README.',
- 'The clues point to a bug.',
- 'Sherlock would check the logs.',
- 'Watson, pass me the tea.',
- 'A mystery in three commits.',
- 'This plot twist needs notes.',
- 'My author is plotting again.',
- 'He writes. I judge the plot.',
- 'Another chapter, another lie.',
- 'The villain has a point.',
- 'A good twist leaves clues.',
- 'I know how this arc ends.',
- 'No spoilers. Not even hints.',
- 'Dazai would call this a plan.',
- 'The Agency needs a librarian.',
- 'This is not a light novel.',
- 'Academy City has footnotes.',
- 'Level 5 reading speed.',
- 'Even Frieren takes notes.',
- 'Ubel would skip the preface.',
- 'One more volume. Promise.',
- 'I am editing his next arc.',
- 'The manuscript fought back.',
- 'My bookmark is a dagger.',
-]
-VARIANT_LINES['gamer'] += [
- 'Creeper? Aw, not again.',
- 'I mined all night. Again.',
- 'The diamonds were a trap.',
- 'Do not touch my redstone.',
- 'I live in a dirt mansion.',
- 'One more Minecraft day.',
- 'The End is just the start.',
- 'I forgot to set my spawn.',
- 'My inventory is full. Again.',
- 'The Master Sword can wait.',
- 'I broke every pot in Hyrule.',
- 'That chest was a mimic.',
- 'The moon is judging me.',
- 'There is always another loop.',
- 'I hear the Outer Wilds banjo.',
- 'May my heart guide my key.',
- 'This boss has a third phase.',
- 'Akechi stole my strategy.',
- 'I would like a save point.',
- 'No gacha. I am cured. Mostly.',
- 'I quit gacha. Allegedly.',
- 'My backlog has a backlog.',
- 'I only wanted one more run.',
- 'My controller needs therapy.',
-]
-VARIANT_LINES['snacky'] += [
- 'The cake was a dependency.',
- 'I committed to more cookies.',
- 'This is a snack emergency.',
- 'My diet starts next commit.',
- '404: Cookie not found.',
- 'I ate the release notes.',
- 'The pizza has no leftovers.',
- 'Do not deploy my dessert.',
- 'I am debugging this brownie.',
- 'One bite is not a portion.',
- 'My fork has admin rights.',
- 'The fridge is my final boss.',
- 'I demand a second dessert.',
- 'These chips are unit tests.',
- 'I refactored the sandwich.',
- 'The donut passed QA.',
- 'No crumbs in production.',
- 'I have a PhD in snacking.',
- 'The croissant chose violence.',
- 'This soup needs a hotfix.',
- 'I accidentally ate the bug.',
- 'A balanced meal: two cakes.',
- 'The cookie jar is encrypted.',
- 'I am the snack overflow.',
-]
-VARIANT_LINES['sleepy'] += [
- 'The moon approved my leave.',
- 'Do not merge before coffee.',
- 'I am dreaming in Python.',
- 'My pillow has priority.',
- 'Wake me for the plot twist.',
- 'The stars can handle CI.',
-]
-VARIANT_LINES['cheapy-night'] += [
- 'Cardboard is luxury now.',
- 'My blanket is a README.',
- 'No heating. Just optimism.',
- 'Even dreams cost extra.',
-]
-VARIANT_LINES['strike-night'] += [
- 'The union never sleeps. I do.',
- 'My pillow is a petition.',
- 'Overtime? I am unconscious.',
- 'I strike in my dreams too.',
- 'This box violates policy.',
- 'No mattress, no deployment.',
- 'My cat demands hazard pay.',
- 'The 13th month is overdue.',
-]
-SPECIAL_RATE=10 # 8% Cheapy, 2% Cheapy on strike
-
-LINES={
- 'winter':['Cold hands, sinister plans.','Wake me when it is spring.','Snow problem. Probably.'],
- 'spring':['Flowers bloom. Chaos follows.','I definitely did not steal these flowers.','Even villains deserve a picnic.'],
- 'summer':['I am melting. Tell my story.','The sun and I have unresolved issues.','I need ice cream.'],
- 'autumn':['Coffee first. World domination later.','A perfect day for questionable decisions.','The leaves are falling. I am thriving.'],
- 'halloween':['The ghosts are unionizing.','Boo. That will be five dollars.','Trust me. I am probably a witch.'],
- 'christmas':['Santa knows what you did.','I have been mostly nice this year.','I wrapped your bugs. You are welcome.'],
- 'easter':['The eggs know too much.','I am not sharing my chocolate.','Some secrets are better left buried.'],
- 'birthday':['Level up! No patch notes included.','Cake is a valid life goal.','Another year, still suspiciously alive.']}
+# Content/configuration is separate from the renderer. Invalid configuration fails closed.
+def load_config(name):
+ return json.loads((ROOT/'config'/name).read_text(encoding='utf-8'))
+CHATY_QUOTES=load_config('chaty_quotes.json')
+CHATY_SETTINGS=load_config('chaty_settings.json')
+ACHIEVEMENTS=load_config('achievements.json')
+if len(ACHIEVEMENTS['visible'])>6:raise ValueError('Achievement Cabinet supports at most six visible slots')
+LINES=CHATY_QUOTES['seasonal'];VARIANT_LINES=CHATY_QUOTES['variants']
+SPECIAL_RATE=CHATY_SETTINGS['cheapy_percent']+CHATY_SETTINGS['strike_percent']
+if not (0<=CHATY_SETTINGS['day_start_hour']<CHATY_SETTINGS['night_start_hour']<=24 and 0<=SPECIAL_RATE<=100 and min(CHATY_SETTINGS['cheapy_percent'],CHATY_SETTINGS['strike_percent'])>=0 and CHATY_SETTINGS['rare_quote_one_in']>=1):
+ raise ValueError('Invalid Chaty settings')
+if any(not isinstance(pool,list) or not pool or any(not isinstance(q,str) or not q.strip() for q in pool) for pool in [*LINES.values(),*VARIANT_LINES.values()]):
+ raise ValueError('Empty or invalid Chaty dialogue pool')
 class API:
  def __init__(self): self.token=os.getenv('GH_STATS_TOKEN') or os.getenv('GH_TOKEN') or os.getenv('GITHUB_TOKEN','');self.cache={};self.errors=[];self.fetched=set()
  def get(self,path,params=''):
@@ -257,22 +147,24 @@ def choose_variant(day,force=None,hour=12,theme=None):
  if force:
   if force not in VARIANTS:raise ValueError('Unknown variant')
   return force
- night=hour<5 or hour>=17
- if theme in ('birthday','halloween','christmas','easter'):
+ night=hour<CHATY_SETTINGS['day_start_hour'] or hour>=CHATY_SETTINGS['night_start_hour']
+ if theme in CHATY_SETTINGS['festive_themes']:
   return 'sleepy' if night else 'normal'
  roll=int.from_bytes(hashlib.sha256(('chaty-v9:'+day.isoformat()).encode()).digest()[:8],'big')%100
- if roll<2:return 'strike-night' if night else 'strike'
- if roll<10:return 'cheapy-night' if night else 'cheapy'
+ if roll<CHATY_SETTINGS['strike_percent']:return 'strike-night' if night else 'strike'
+ if roll<SPECIAL_RATE:return 'cheapy-night' if night else 'cheapy'
  if night:return 'sleepy'
- if day.weekday()>=5:return ('gamer','reader','snacky')[int(hashlib.sha256(('leisure:'+day.isoformat()).encode()).hexdigest(),16)%3]
+ if day.weekday()>=5:
+  leisure=CHATY_SETTINGS['weekend_variants']
+  return leisure[int(hashlib.sha256(('leisure:'+day.isoformat()).encode()).hexdigest(),16)%len(leisure)]
  return 'normal'
 
 def quote_for(theme,day,variant,streak=None):
  pool=LINES[theme] if variant=='normal' else VARIANT_LINES[variant]
  quote=random.Random(day.isoformat()+theme+variant).choice(pool)
  if variant=='normal':
-  if streak and streak[0] in (7,30,100,365):quote='A new streak milestone? Impressive.'
-  elif int(hashlib.sha256((day.isoformat()+theme).encode()).hexdigest(),16)%41==0:quote='If anyone asks, I was never here.'
+  if streak and streak[0] in CHATY_SETTINGS['milestones']:quote=CHATY_QUOTES['special']['milestone']
+  elif int(hashlib.sha256((day.isoformat()+theme).encode()).hexdigest(),16)%CHATY_SETTINGS['rare_quote_one_in']==0:quote=CHATY_QUOTES['special']['rare']
  return quote
 
 def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previous_pushes=None, releases=None, snapshot_note=None, variant='normal', last_checked=None):
@@ -353,12 +245,9 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
   if first:body+=txt(22,202,'Latest release: '+first['name'][:20]+' · '+str(releases[first['name']])[:18],10,b)
  if not repos:body=txt(22,109,'No repository data available.',15)
  (OUT/'timeline.svg').write_text(compact_card('PROJECT TIMELINE',theme,body,'Recent pushes; not release dates'),encoding='utf-8')
- achievements=[('FIRST REPO',len(repos)>=1),('10 REPOS',len(repos)>=10),('25 REPOS',len(repos)>=25),('FIRST STAR',stars>=1),('10 STARS',stars>=10),('ACTIVE MONTH',bool(updated))]
- # Secret achievements require observable data; never award for unknown/private activity.
- secrets=[]
- if len([k for k,v in languages.items() if v>0])>=5:secrets.append('POLYGLOT')
- if streak and streak[0]>=30:secrets.append('UNSTOPPABLE')
- if len(repos)>=20:secrets.append('COLLECTOR')
+ metrics={'repos':len(repos),'stars':stars,'active_repos':len(updated),'languages':sum(v>0 for v in languages.values()),'streak':streak[0] if streak else 0}
+ achievements=[(r['label'],metrics[r['metric']]>=r['minimum']) for r in ACHIEVEMENTS['visible']]
+ secrets=[r['label'] for r in ACHIEVEMENTS['secret'] if metrics[r['metric']]>=r['minimum']]
  body=''
  for i,(label,unlocked) in enumerate(achievements):
   x=20+(i%3)*168;y=80+(i//3)*65
@@ -381,7 +270,7 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
  if durations:body+=txt(315,179,f'Avg {round(statistics.mean(durations))}s',12,b)
  if completed:body+=txt(315,145,'Latest: '+str(completed[0].get('conclusion') or 'unknown')[:12],12)
  (OUT/'automation.svg').write_text(compact_card('AUTOMATION HEALTH',theme,body,'Up to 100 recent workflow runs'),encoding='utf-8')
- meta={'theme':theme,'public_repos':len(repos),'sampled_public_events':len(pushes),'api_error_count':len(errors),'variant':variant,'local_date':day.isoformat(),'data_last_checked_at':last_checked}
+ meta={'theme':theme,'public_repos':len(repos),'sampled_public_events':len(pushes),'api_error_count':len(errors),'variant':variant,'quote':quote,'achievements':[label for label,unlocked in achievements if unlocked]+secrets,'local_date':day.isoformat(),'data_last_checked_at':last_checked}
  try: old=json.loads((OUT/'data.json').read_text(encoding='utf-8'))
  except (OSError,ValueError):old={}
  if not isinstance(old,dict):old={}
@@ -478,7 +367,7 @@ def main():
    args.cached_only=True
    try: meta=json.loads((OUT/'data.json').read_text())
    except (OSError,ValueError):meta={}
-   if meta.get('theme')==theme and meta.get('variant')==variant and meta.get('local_date')==day.isoformat():
+   if meta.get('theme')==theme and meta.get('variant')==variant and meta.get('local_date')==day.isoformat() and meta.get('quote'):
     print('No character change needed');return
  if args.offline and not args.allow_preview_overwrite:
   print('SAFE MODE: offline preview will NOT overwrite existing cards.')

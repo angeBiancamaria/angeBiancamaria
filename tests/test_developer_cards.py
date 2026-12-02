@@ -17,6 +17,7 @@ class CardTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as td:
    root=pathlib.Path(td)
    shutil.copytree(ROOT/'scripts',root/'scripts')
+   shutil.copytree(ROOT/'config',root/'config')
    (root/'img'/'developer').mkdir(parents=True)
    sentinel=root/'img'/'developer'/'streak.svg'
    sentinel.write_text('<svg xmlns="http://www.w3.org/2000/svg"/>')
@@ -26,6 +27,7 @@ class CardTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as td:
    root=pathlib.Path(td)
    shutil.copytree(ROOT/'scripts',root/'scripts')
+   shutil.copytree(ROOT/'config',root/'config')
    target=root/'img'/'developer'
    target.mkdir(parents=True)
    # These assets are deliberately optional in the generator.

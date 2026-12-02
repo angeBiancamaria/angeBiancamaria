@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: monthly-summary-main
@@ -20,4 +21,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Generate, validate and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: bash scripts/publish_profile.sh monthly

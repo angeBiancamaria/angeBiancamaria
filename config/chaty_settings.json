@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "day_start_hour": 5,
+  "night_start_hour": 17,
+  "cheapy_percent": 8,
+  "strike_percent": 2,
+  "rare_quote_one_in": 41,
+  "milestones": [
+    7,
+    30,
+    100,
+    365
+  ],
+  "festive_themes": [
+    "birthday",
+    "halloween",
+    "christmas",
+    "easter"
+  ],
+  "weekend_variants": [
+    "gamer",
+    "reader",
+    "snacky"
+  ]
+}

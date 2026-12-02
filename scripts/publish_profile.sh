@@ -39,6 +39,16 @@ for attempt in 1 2 3; do
       message='chore: rotate featured project';;
     *) echo "Unknown mode: $mode" >&2; exit 2;;
   esac
+  python3 scripts/profile_history.py "$mode"
+  if [[ "$mode" == monthly ]]; then
+    python3 scripts/profile_report.py --monthly
+  elif [[ "$mode" == seasonal || "$mode" == quote ]]; then
+    python3 scripts/profile_report.py
+  fi
+  for path in stats/history stats/summaries img/profile_monthly img/profile_monthly_latest.svg; do
+    [[ ! -e "$path" ]] || git add -- "$path"
+  done
+  if [[ "$mode" == monthly || "$mode" == seasonal || "$mode" == quote ]]; then git add -- README.md; fi
   # Validate staged generated files before publication. No secret or unrelated files are staged.
   python3 - <<'PY'
 import json, subprocess
