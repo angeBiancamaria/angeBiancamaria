@@ -10,8 +10,8 @@
 <text x="40" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">28/30</text>
 <text x="40" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Quote coverage</text>
 <rect x="286" y="62" width="248" height="73" rx="8" fill="#161e29"/>
-<text x="298" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">N/A</text>
-<text x="298" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Contributions</text>
+<text x="298" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">85</text>
+<text x="298" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Contributions (30/30 days)</text>
 <rect x="544" y="62" width="248" height="73" rx="8" fill="#161e29"/>
 <text x="556" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">N/A</text>
 <text x="556" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Chaty hourly samples</text>

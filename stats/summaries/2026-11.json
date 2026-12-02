@@ -38,7 +38,35 @@
   "quote_delays": {
     "recorded": 27,
     "legacy_negative_excluded": 0,
-    "worst_minutes": 737
+    "worst_minutes": 737,
+    "average_minutes": 509.8,
+    "top_delays": [
+      {
+        "date": "2026-11-30",
+        "recorded_local": "2026-11-30T19:17",
+        "minutes": 737
+      },
+      {
+        "date": "2026-11-23",
+        "recorded_local": "2026-11-23T18:18",
+        "minutes": 678
+      },
+      {
+        "date": "2026-11-24",
+        "recorded_local": "2026-11-24T17:55",
+        "minutes": 655
+      },
+      {
+        "date": "2026-11-25",
+        "recorded_local": "2026-11-25T17:44",
+        "minutes": 644
+      },
+      {
+        "date": "2026-11-26",
+        "recorded_local": "2026-11-26T17:20",
+        "minutes": 620
+      }
+    ]
   },
   "chaty": {
     "observed_slots": 0,
@@ -55,9 +83,43 @@
   },
   "developer": {
     "sampled_days": 0,
+    "month_end_streak": 239,
+    "month_end_streak_lower_bound": false,
     "latest_snapshot": null,
-    "calendar_days_verified": 0,
-    "contributions_on_verified_days": null
+    "calendar_days_verified": 30,
+    "daily_contributions": {
+      "2026-11-01": 1,
+      "2026-11-02": 7,
+      "2026-11-03": 25,
+      "2026-11-04": 1,
+      "2026-11-05": 4,
+      "2026-11-06": 1,
+      "2026-11-07": 1,
+      "2026-11-08": 1,
+      "2026-11-09": 6,
+      "2026-11-10": 1,
+      "2026-11-11": 1,
+      "2026-11-12": 1,
+      "2026-11-13": 1,
+      "2026-11-14": 3,
+      "2026-11-15": 7,
+      "2026-11-16": 6,
+      "2026-11-17": 3,
+      "2026-11-18": 3,
+      "2026-11-19": 1,
+      "2026-11-20": 1,
+      "2026-11-21": 1,
+      "2026-11-22": 1,
+      "2026-11-23": 1,
+      "2026-11-24": 1,
+      "2026-11-25": 1,
+      "2026-11-26": 1,
+      "2026-11-27": 1,
+      "2026-11-28": 1,
+      "2026-11-29": 1,
+      "2026-11-30": 1
+    },
+    "contributions_on_verified_days": 85
   },
   "workflow_runs": {
     "sampled_completed_runs": 194,

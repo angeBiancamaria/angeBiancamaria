@@ -11,7 +11,15 @@
   "quote_delays": {
     "recorded": 1,
     "legacy_negative_excluded": 0,
-    "worst_minutes": 0
+    "worst_minutes": 0,
+    "average_minutes": 0.0,
+    "top_delays": [
+      {
+        "date": "2026-12-02",
+        "recorded_local": "2026-12-02T02:07",
+        "minutes": 0
+      }
+    ]
   },
   "chaty": {
     "observed_slots": 0,
@@ -28,15 +36,20 @@
   },
   "developer": {
     "sampled_days": 0,
+    "month_end_streak": null,
+    "month_end_streak_lower_bound": false,
     "latest_snapshot": null,
-    "calendar_days_verified": 0,
-    "contributions_on_verified_days": null
+    "calendar_days_verified": 1,
+    "daily_contributions": {
+      "2026-12-01": 1
+    },
+    "contributions_on_verified_days": 1
   },
   "workflow_runs": {
-    "sampled_completed_runs": 19,
-    "average_elapsed_seconds": 13.7,
+    "sampled_completed_runs": 21,
+    "average_elapsed_seconds": 14.0,
     "conclusions": {
-      "success": 19
+      "success": 21
     },
     "by_workflow": {
       "Daily Quote Update": {
@@ -52,10 +65,10 @@
         "success": 1
       },
       "Monthly Summary": {
-        "success": 3
+        "success": 4
       },
       "Profile tests": {
-        "success": 3
+        "success": 4
       },
       "Random Quote": {
         "success": 1

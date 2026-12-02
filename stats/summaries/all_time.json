@@ -1,6 +1,10 @@
 {
   "schema": 1,
   "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
     "2026-04",
     "2026-05",
     "2026-06",
@@ -16,7 +20,7 @@
     "chaty": 0,
     "featured_projects": 0,
     "seasonal": 0,
-    "workflow_runs": 217
+    "workflow_runs": 219
   },
   "distributions": {
     "quotes": {
@@ -105,7 +109,7 @@
     },
     "workflow_runs": {
       "conclusions": {
-        "success": 211,
+        "success": 213,
         "failure": 6
       }
     }

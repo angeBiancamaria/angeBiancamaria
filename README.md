@@ -159,7 +159,7 @@
 <!-- CONTACT_CARD_START -->
 ![Contact and Mini-Chaty](./img/contact.svg)
 
-[Email](mailto:ange.biancamaria09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ange-biancamaria/)
+[![Email](./img/contact_email.svg)](mailto:ange.biancamaria09@gmail.com) [![LinkedIn](./img/contact_linkedin.svg)](https://www.linkedin.com/in/ange-biancamaria/)
 <!-- CONTACT_CARD_END -->
 
 ---

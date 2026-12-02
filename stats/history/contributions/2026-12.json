@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "module": "contributions",
+  "month": "2026-12",
+  "events": [
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "count": 1,
+      "verified_at": "2026-12-02T09:07:39.158405+00:00",
+      "complete_day": true,
+      "source": "github_contribution_calendar"
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "count": 3,
+      "verified_at": "2026-12-02T09:07:39.158405+00:00",
+      "complete_day": false,
+      "source": "github_contribution_calendar"
+    }
+  ]
+}

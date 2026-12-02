@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "month": "2025-12",
+  "quotes": {
+    "published": 0,
+    "days": 0,
+    "top": {}
+  },
+  "quote_delays": {
+    "recorded": 0,
+    "legacy_negative_excluded": 0,
+    "worst_minutes": null,
+    "average_minutes": null,
+    "top_delays": []
+  },
+  "chaty": {
+    "observed_slots": 0,
+    "variants": {},
+    "quotes": {}
+  },
+  "featured_projects": {
+    "observed_slots": 0,
+    "repositories": {}
+  },
+  "seasonal": {
+    "observed_days": 0,
+    "themes": {}
+  },
+  "developer": {
+    "sampled_days": 0,
+    "month_end_streak": 0,
+    "month_end_streak_lower_bound": false,
+    "latest_snapshot": null,
+    "calendar_days_verified": 30,
+    "daily_contributions": {
+      "2025-12-02": 0,
+      "2025-12-03": 0,
+      "2025-12-04": 0,
+      "2025-12-05": 0,
+      "2025-12-06": 0,
+      "2025-12-07": 0,
+      "2025-12-08": 0,
+      "2025-12-09": 0,
+      "2025-12-10": 0,
+      "2025-12-11": 0,
+      "2025-12-12": 0,
+      "2025-12-13": 0,
+      "2025-12-14": 0,
+      "2025-12-15": 0,
+      "2025-12-16": 0,
+      "2025-12-17": 0,
+      "2025-12-18": 0,
+      "2025-12-19": 0,
+      "2025-12-20": 0,
+      "2025-12-21": 0,
+      "2025-12-22": 0,
+      "2025-12-23": 0,
+      "2025-12-24": 0,
+      "2025-12-25": 0,
+      "2025-12-26": 0,
+      "2025-12-27": 0,
+      "2025-12-28": 0,
+      "2025-12-29": 0,
+      "2025-12-30": 0,
+      "2025-12-31": 0
+    },
+    "contributions_on_verified_days": 0
+  },
+  "workflow_runs": {
+    "sampled_completed_runs": 0,
+    "average_elapsed_seconds": null,
+    "conclusions": {},
+    "by_workflow": {}
+  }
+}
