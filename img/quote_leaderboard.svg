@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="338" viewBox="0 0 820 338" role="img" aria-labelledby="title desc">
 <title id="title">ALL-TIME QUOTE LEADERBOARD</title><desc id="desc">ALL-TIME QUOTE LEADERBOARD</desc>
-<rect x="1" y="1" width="818" height="336" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
-<rect x="12" y="12" width="796" height="314" rx="12" fill="#18283c" opacity=".23"/>
+<rect x="1" y="1" width="818" height="336" rx="17" fill="#0d1117" stroke="#ff9a42"/>
+<rect x="12" y="12" width="796" height="314" rx="12" fill="#241529" opacity=".23"/>
 <g font-family="Arial,sans-serif">
-<text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">ALL-TIME QUOTE LEADERBOARD</text>
+<text x="28" y="33" font-size="14" fill="#ff9a42" font-weight="700" text-anchor="start">ALL-TIME QUOTE LEADERBOARD</text>
 <text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">Hall of Fame</text>
 <path d="M28 48 H792" stroke="#30363d"/>
 <rect x="28" y="65" width="764" height="74" rx="8" fill="#161e29"/>
@@ -31,5 +31,5 @@
 <rect x="76" y="272" width="444" height="5" rx="2" fill="#d2995f"/>
 <path d="M28 298 H792" stroke="#30363d"/>
 <text x="28" y="320" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Lifetime quote statistics · ties share a rank</text>
-<text x="792" y="320" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Winter Edition</text>
+<text x="792" y="320" font-size="11" fill="#ff9a42" font-weight="400" text-anchor="end">Halloween Edition</text>
 </g></svg>

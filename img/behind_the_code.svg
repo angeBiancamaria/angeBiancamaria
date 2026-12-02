@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="351" viewBox="0 0 820 351" role="img" aria-labelledby="title desc">
 <title id="title">BEHIND THE CODE</title><desc id="desc">I like building useful things, learning by doing, and improving projects step by step. Creating, learning, and building things that matter.</desc>
-<rect x="1" y="1" width="818" height="349" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
-<rect x="12" y="12" width="796" height="327" rx="12" fill="#18283c" opacity=".23"/>
+<rect x="1" y="1" width="818" height="349" rx="17" fill="#0d1117" stroke="#ff9a42"/>
+<rect x="12" y="12" width="796" height="327" rx="12" fill="#241529" opacity=".23"/>
 <g font-family="Arial,sans-serif">
-<text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">BEHIND THE CODE</text>
+<text x="28" y="33" font-size="14" fill="#ff9a42" font-weight="700" text-anchor="start">BEHIND THE CODE</text>
 <text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">A little about me</text>
 <path d="M28 48 H792" stroke="#30363d"/>
 <text x="28" y="76" font-size="15" fill="#e6edf3" font-weight="400" text-anchor="start">I like building useful things, learning by doing, and improving projects step by</text>
 <text x="28" y="96" font-size="15" fill="#e6edf3" font-weight="400" text-anchor="start">step.</text>
 <rect x="28" y="118" width="376" height="80" rx="8" fill="#161e29"/>
-<g transform="translate(55 148)" stroke="#8bd9ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -7 L-15 0 L-8 7 M8 -7 L15 0 L8 7 M4 -11 L-4 11"/></g>
-<text x="82" y="145" font-size="16" fill="#8bd9ff" font-weight="700" text-anchor="start">Build</text>
+<g transform="translate(55 148)" stroke="#ff9a42" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -7 L-15 0 L-8 7 M8 -7 L15 0 L8 7 M4 -11 L-4 11"/></g>
+<text x="82" y="145" font-size="16" fill="#ff9a42" font-weight="700" text-anchor="start">Build</text>
 <text x="82" y="165" font-size="13" fill="#aab6c5" font-weight="400" text-anchor="start">Web applications · Useful tools</text>
 <rect x="416" y="118" width="376" height="80" rx="8" fill="#161e29"/>
-<g transform="translate(443 148)" stroke="#8bd9ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 -8 H9 Q14 -8 16 6 Q16 12 10 8 L5 3 H-5 L-10 8 Q-16 12 -16 6 Q-14 -8 -9 -8 M-11 -1 H-3 M-7 -5 V3 M7 -2 H8 M11 2 H12"/></g>
-<text x="470" y="145" font-size="16" fill="#8bd9ff" font-weight="700" text-anchor="start">Create</text>
+<g transform="translate(443 148)" stroke="#ff9a42" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 -8 H9 Q14 -8 16 6 Q16 12 10 8 L5 3 H-5 L-10 8 Q-16 12 -16 6 Q-14 -8 -9 -8 M-11 -1 H-3 M-7 -5 V3 M7 -2 H8 M11 2 H12"/></g>
+<text x="470" y="145" font-size="16" fill="#ff9a42" font-weight="700" text-anchor="start">Create</text>
 <text x="470" y="165" font-size="13" fill="#aab6c5" font-weight="400" text-anchor="start">Games &amp; modding · Experimental ideas</text>
 <rect x="28" y="207" width="376" height="80" rx="8" fill="#161e29"/>
-<g transform="translate(55 237)" stroke="#8bd9ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 -8 L0 -13 L13 -8 V8 L0 13 L-13 8 Z M-13 -8 L0 -2 L13 -8 M0 -2 V13"/></g>
-<text x="82" y="234" font-size="16" fill="#8bd9ff" font-weight="700" text-anchor="start">Learn</text>
+<g transform="translate(55 237)" stroke="#ff9a42" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 -8 L0 -13 L13 -8 V8 L0 13 L-13 8 Z M-13 -8 L0 -2 L13 -8 M0 -2 V13"/></g>
+<text x="82" y="234" font-size="16" fill="#ff9a42" font-weight="700" text-anchor="start">Learn</text>
 <text x="82" y="254" font-size="13" fill="#aab6c5" font-weight="400" text-anchor="start">Understanding systems · Learning by doing</text>
 <rect x="416" y="207" width="376" height="80" rx="8" fill="#161e29"/>
-<g transform="translate(443 237)" stroke="#8bd9ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 -10 H10 V10 H-10 Z M-5 -15 V-10 M5 -15 V-10 M-5 10 V15 M5 10 V15 M-15 -5 H-10 M-15 5 H-10 M10 -5 H15 M10 5 H15 M-4 -4 H4 V-4 Z"/></g>
-<text x="470" y="234" font-size="16" fill="#8bd9ff" font-weight="700" text-anchor="start">Explore</text>
+<g transform="translate(443 237)" stroke="#ff9a42" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 -10 H10 V10 H-10 Z M-5 -15 V-10 M5 -15 V-10 M-5 10 V15 M5 10 V15 M-15 -5 H-10 M-15 5 H-10 M10 -5 H15 M10 5 H15 M-4 -4 H4 V-4 Z"/></g>
+<text x="470" y="234" font-size="16" fill="#ff9a42" font-weight="700" text-anchor="start">Explore</text>
 <text x="470" y="254" font-size="13" fill="#aab6c5" font-weight="400" text-anchor="start">AI &amp; automation · New technologies</text>
 <path d="M28 311 H792" stroke="#30363d"/>
 <text x="28" y="333" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Creating, learning, and building things that matter.</text>
-<text x="792" y="333" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Winter Edition</text>
+<text x="792" y="333" font-size="11" fill="#ff9a42" font-weight="400" text-anchor="end">Halloween Edition</text>
 </g></svg>
