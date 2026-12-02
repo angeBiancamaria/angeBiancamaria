@@ -163,7 +163,7 @@ jobs:
           git add README.md
           git add stats/quotes_history.txt stats/quotes_stats.txt
           git add stats/delay_log.txt stats/top_quotes.txt
-          git add img/top_quotes.svg img/daily_quote.svg img/contact.svg
+          git add img/quote_leaderboard.svg img/daily_quote.svg img/contact.svg
           if [ -f img/monthly_latest.svg ]; then git add img/monthly_latest.svg; fi
 
       

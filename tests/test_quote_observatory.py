@@ -41,6 +41,8 @@ class QuoteObservatoryTests(unittest.TestCase):
         self.assertEqual(once, q.update_readme(once, *q.get_contacts(once), ['2026-11','2026-10']))
         self.assertLess(once.index(q.QS), once.index('## 📫 Contact'))
         self.assertNotIn(q.OS, once)
+        self.assertIn('./img/quote_leaderboard.svg', once)
+        self.assertNotIn('./img/top_quotes.svg', once)
         self.assertIn('Keep Developer Observatory', once)
         self.assertIn('Keep snake', once)
         self.assertIn('Keep closing note.', once)
@@ -69,6 +71,7 @@ class QuoteObservatoryTests(unittest.TestCase):
             (root/'img/monthly').mkdir(parents=True); old=root/'img/monthly/2026-10.svg'; old.write_text('old',encoding='utf-8')
             q.run(root,date(2026,12,2),True)
             self.assertTrue((root/'img/monthly/2026-11.svg').exists())
+            self.assertIn('ALL-TIME QUOTE LEADERBOARD', (root/'img/quote_leaderboard.svg').read_text())
             self.assertEqual(old.read_text(),'old')
             before={p:p.read_bytes() for p in root.rglob('*') if p.is_file()}
             q.run(root,date(2026,12,2),True)

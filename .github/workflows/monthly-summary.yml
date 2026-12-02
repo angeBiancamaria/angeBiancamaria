@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "angeBiancamaria"
           git config user.email "129753970+angeBiancamaria@users.noreply.github.com"
-          git add img/monthly/ img/top_quotes.svg img/contact.svg README.md
+          git add img/monthly/ img/quote_leaderboard.svg img/contact.svg README.md
           if [ -f img/monthly_latest.svg ]; then git add img/monthly_latest.svg; fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: archive monthly summary"

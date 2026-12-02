@@ -267,7 +267,7 @@ def update_readme(text, email, linkedin, keys):
         text = text[:h.end()]+tail
     h = contact_heading(text)
     block = [QS, '## 💬 Quote Observatory', '', '*One thought a day, a little history along the way.*', '',
-             '![All-time quote leaderboard](./img/top_quotes.svg)']
+             '![All-time quote leaderboard](./img/quote_leaderboard.svg)']
     if keys:
         block += ['', f'[![Latest monthly summary](./img/monthly_latest.svg)](./img/monthly/{keys[0]}.svg)', '',
                   '<details>', '<summary>Monthly report archives</summary>', '']
@@ -303,7 +303,7 @@ def run(root=ROOT, today=None, monthly=False):
             write(path, full_report(stats, theme_for(previous)))
     keys = [k for k in archive_keys(root) if k < today.strftime('%Y-%m')]
     new_text = update_readme(text, email, linkedin, keys)
-    write(root/'img/top_quotes.svg', leaderboard(entries, theme))
+    write(root/'img/quote_leaderboard.svg', leaderboard(entries, theme))
     write(root/'img/contact.svg', contact_card(email, linkedin, theme, root))
     if keys:
         write(root/'img/monthly_latest.svg', latest_card(stats_for(keys[0],entries,delays), theme))
