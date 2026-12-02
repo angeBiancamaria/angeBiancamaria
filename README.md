@@ -90,6 +90,7 @@ I enjoy building, understanding systems, and improving them step by step.
     <td align="center"><img src="https://skillicons.dev/icons?i=rust"/><br/>rust</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=tauri"/><br/>tauri</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=arduino"/><br/>arduino</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ruby"/><br/>ruby</td>
   </tr>
 </table>
 ---
