@@ -1,0 +1,21 @@
+name: Profile tests
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'tests/**', 'config/**', '.github/workflows/**']
+  pull_request:
+    paths: ['scripts/**', 'tests/**', 'config/**', '.github/workflows/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: bash -n scripts/publish_profile.sh

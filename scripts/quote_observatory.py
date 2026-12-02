@@ -10,7 +10,7 @@ import re
 import textwrap
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
-from seasonal import PALETTES, SECTION_THEMES, theme_for
+from seasonal import PALETTES, SECTION_THEMES, theme_for, active_theme
 
 ROOT = Path(__file__).resolve().parents[1]
 QS, QE = '<!-- QUOTE_OBSERVATORY_START -->', '<!-- QUOTE_OBSERVATORY_END -->'
@@ -282,12 +282,12 @@ def update_readme(text, email, linkedin, keys):
     return text
 
 
-def run(root=ROOT, today=None, monthly=False):
+def run(root=ROOT, today=None, monthly=False, theme=None):
     today = today or datetime.now(ZoneInfo('Europe/Paris')).date()
     readme = root/'README.md'
     text = readme.read_text(encoding='utf-8')
     email, linkedin = get_contacts(text)
-    theme = next((t for t, headings in SECTION_THEMES.items() if re.search(r'(?m)^## '+re.escape(headings[2])+r'\s*$', text)), theme_for(today))
+    theme = theme or active_theme(text, today)
     entries = read_entries(root/'stats/quotes_history.txt')
     if not entries:
         raise ValueError('No valid quote history; refusing to replace cards')
@@ -295,12 +295,16 @@ def run(root=ROOT, today=None, monthly=False):
     if monthly:
         previous = today.replace(day=1)-timedelta(days=1)
         key = previous.strftime('%Y-%m')
-        stats = stats_for(key, entries, delays)
-        # Refresh the previous archive deterministically, including the already-created November report.
-        # Never erase an existing archive when its source history is unavailable.
-        path = root/'img/monthly'/f'{key}.svg'
-        if stats['total'] or stats['delays'] or not path.exists():
-            write(path, full_report(stats, theme_for(previous)))
+        # Recover missed months with actual source data; never invent empty historical reports.
+        # Keep the user's existing archive series; don't create pre-launch archives.
+        first = min([key]+archive_keys(root))
+        months = {d.strftime('%Y-%m') for d, _ in entries + delays if first <= d.strftime('%Y-%m') <= key}
+        for month in sorted(months):
+            path = root/'img/monthly'/f'{month}.svg'
+            if path.exists() and month != key:
+                continue
+            y,m = map(int, month.split('-'))
+            write(path, full_report(stats_for(month, entries, delays), theme_for(date(y,m,calendar.monthrange(y,m)[1]))))
     keys = [k for k in archive_keys(root) if k < today.strftime('%Y-%m')]
     new_text = update_readme(text, email, linkedin, keys)
     write(root/'img/quote_leaderboard.svg', leaderboard(entries, theme))

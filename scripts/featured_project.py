@@ -14,7 +14,7 @@ from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
-from seasonal import PALETTES, SECTION_THEMES, theme_for
+from seasonal import PALETTES, SECTION_THEMES, theme_for, active_theme
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = 'angeBiancamaria'
@@ -109,7 +109,7 @@ def featured_bounds(text):
 def readme_theme(text, now):
     a, _ = featured_bounds(text)
     heading = text[:a].splitlines()[-1].removeprefix('## ').strip()
-    return next((t for t, headings in SECTION_THEMES.items() if headings[2] == heading), theme_for(now.astimezone(ZoneInfo('Europe/Paris')).date()))
+    return next((t for t, headings in SECTION_THEMES.items() if headings[2] == heading), active_theme(text, now.astimezone(ZoneInfo('Europe/Paris')).date()))
 
 
 def update_readme(text, project):
@@ -187,6 +187,28 @@ def write_changed(path, content):
     tmp.replace(path)
 
 
+def recolor(root=ROOT, theme=None):
+    """Repaint the published spotlight without selecting a new repository."""
+    from xml.etree import ElementTree as ET
+    readme = (root / 'README.md').read_text(encoding='utf-8')
+    theme = theme or active_theme(readme)
+    old = read_cache(root / CACHE)
+    if not (root / SVG).is_file():
+        return
+    if old and old['name'].casefold() not in load_blacklist(root):
+        svg = ET.parse(root / SVG).getroot()
+        ns = '{http://www.w3.org/2000/svg}'
+        if svg.findtext(ns+'title') != 'Featured project: '+old['name']:
+            raise ValueError('Spotlight cache and SVG disagree; run Featured Project')
+        description = svg.findtext(ns+'desc') or ''
+        if description == 'Public GitHub repository': description = ''
+        project = {'name': old['name'], 'description': description}
+    else:
+        project = None
+    write_changed(root / SVG, render(project, theme))
+    write_changed(root / 'README.md', update_readme(readme, project))
+
+
 def run(root=ROOT, now=None, fetch=fetch_repositories, rng=random):
     now = now or datetime.now(timezone.utc)
     hour = now.astimezone(timezone.utc).strftime('%Y-%m-%dT%H')
@@ -201,6 +223,7 @@ def run(root=ROOT, now=None, fetch=fetch_repositories, rng=random):
         # Public visibility cannot be rechecked while the API is unavailable.
         if (old and old['name'].casefold() not in blacklist and (root / SVG).is_file()
                 and update_readme(readme, old) == readme):
+            recolor(root, theme)
             print(f'API unavailable ({type(exc).__name__}); preserving last published spotlight')
             return
         print(f'API unavailable ({type(exc).__name__}); no usable previous spotlight')

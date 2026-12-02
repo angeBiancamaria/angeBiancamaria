@@ -163,6 +163,15 @@ def decorate_svg(source,theme,kind):
  w,h=map(int,m.groups())
  return s.replace('</svg>',decorations(theme,w,h,kind)+'\n</svg>')
 
+def active_theme(readme, day=None):
+    """The theme published in README is authoritative, including manual previews."""
+    day = day or dt.datetime.now(ZoneInfo('Europe/Paris')).date()
+    matches = [re.search(r'img/seasonal/'+stem+r'_(\w+)\.svg', readme) for stem in ('corsica_card','my_goals')]
+    if all(matches) and matches[0][1] == matches[1][1] and matches[0][1] in PALETTES:
+        return matches[0][1]
+    return theme_for(day)
+
+
 def update_image_refs(readme: str, theme: str) -> str:
     """Switch both cards to stable, theme-specific paths; preserve surrounding HTML."""
     for stem, old in (("corsica_card", "corsica_current"), ("my_goals", "goals_current")):

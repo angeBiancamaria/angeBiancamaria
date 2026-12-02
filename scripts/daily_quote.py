@@ -6,13 +6,13 @@ from zoneinfo import ZoneInfo
 from xml.sax.saxutils import escape
 import re
 import textwrap
-from seasonal import PALETTES, theme_for
+from seasonal import PALETTES, active_theme
 
 ROOT = Path(__file__).resolve().parents[1]
 
-def main():
+def run(root=ROOT, theme=None):
     entries = []
-    for line in (ROOT / 'stats/quotes_history.txt').read_text(encoding='utf-8').splitlines():
+    for line in (root / 'stats/quotes_history.txt').read_text(encoding='utf-8').splitlines():
         stamp, sep, quote = line.partition(' | ')
         if not sep or not quote.strip():
             continue
@@ -23,7 +23,9 @@ def main():
     if not entries:
         raise ValueError('No valid quote history')
     published, quote = max(entries, key=lambda item: item[0])
-    theme = theme_for(datetime.now(ZoneInfo('Europe/Paris')).date())
+    readme = root / 'README.md'
+    text = readme.read_text(encoding='utf-8')
+    theme = theme or active_theme(text)
     accent, secondary, tint, _ = PALETTES[theme]
     count = Counter(q for _, q in entries)[quote]
     lines = textwrap.wrap(quote, width=52)
@@ -44,16 +46,14 @@ def main():
         f'<circle cx="33" cy="{footer-4}" r="4" fill="{secondary}"/>',
         f'<text x="46" y="{footer}" font-size="12" fill="#aab6c5">Daily rotation · {count} appearance(s)</text>',
         f'<text x="792" y="{footer}" text-anchor="end" font-size="12" fill="{accent}">{escape(theme.title())} Edition</text>', '</g></svg>'])
-    readme = ROOT / 'README.md'
-    text = readme.read_text(encoding='utf-8')
     pattern = r'(?m)^(📝 \*\*Daily thought\*\*)[ \t]*\n(?:[ \t]*\n)*(?:>[^\n]*(?:\n>[^\n]*)*|!\[Daily thought\]\(\./img/daily_quote\.svg\))'
     text, n = re.subn(pattern, lambda m: m.group(1)+'\n\n![Daily thought](./img/daily_quote.svg)', text, count=1)
     if n != 1:
         raise ValueError('Daily thought section not found; README unchanged')
-    output = ROOT / 'img/daily_quote.svg'
+    output = root / 'img/daily_quote.svg'
     output.parent.mkdir(exist_ok=True)
     output.write_text('\n'.join(parts)+'\n', encoding='utf-8')
     readme.write_text(text, encoding='utf-8')
 
 if __name__ == '__main__':
-    main()
+    run()

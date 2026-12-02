@@ -3,7 +3,7 @@
 import argparse, collections, datetime as dt, html, json, os, random, urllib.request, base64, tempfile, sys, statistics, hashlib, re
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
-from seasonal import PALETTES, theme_for
+from seasonal import PALETTES, theme_for, active_theme as published_theme
 ROOT=Path(__file__).resolve().parents[1]
 USER=os.getenv('PROFILE_USER','angeBiancamaria')
 OUT=ROOT/'img'/'developer'
@@ -187,7 +187,7 @@ def contribution_calendar(api,day):
  if not api.token:
   api.errors.append('GraphQL contribution calendar: no token supplied; configure GH_STATS_TOKEN')
   return {}
- start=(day-dt.timedelta(days=365)).isoformat()+"T00:00:00Z"
+ start=(day-dt.timedelta(days=364)).isoformat()+"T00:00:00Z"
  end=(day+dt.timedelta(days=1)).isoformat()+"T00:00:00Z"
  query='query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'
  payload=json.dumps({'query':query,'variables':{'login':USER,'from':start,'to':end}}).encode()
@@ -201,22 +201,25 @@ def contribution_calendar(api,day):
   weeks=data['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
   result={d['date']:d['contributionCount'] for w in weeks for d in w['contributionDays']}
   if not result:api.errors.append('GraphQL returned empty calendar')
-  return result
+  return {d:c for d,c in result.items() if (day-dt.timedelta(days=364)).isoformat() <= d <= day.isoformat()}
  except Exception as exc:api.errors.append('GraphQL contribution calendar: '+str(exc));return {}
 
 def streak_stats(calendar,day):
  if not calendar:return None
+ calendar={d:c for d,c in calendar.items() if (day-dt.timedelta(days=364)).isoformat()<=d<=day.isoformat()}
  active={dt.date.fromisoformat(d) for d,c in calendar.items() if c>0}
  cursor=day if day in active else day-dt.timedelta(days=1)
  current=0
  while cursor in active:current+=1;cursor-=dt.timedelta(days=1)
  longest=0;run=0
+ previous=None
  for d in sorted(dt.date.fromisoformat(x) for x in calendar):
-  run=run+1 if d in active else 0;longest=max(longest,run)
+  if previous is None or d-previous!=dt.timedelta(days=1):run=0
+  run=run+1 if d in active else 0;longest=max(longest,run);previous=d
  return current,longest,sum(calendar.values())
 
 def load_data(api):
- repos=[r for r in api.pages(f'users/{USER}/repos?type=owner&sort=pushed',5) if not r.get('fork') and not r.get('archived')]
+ repos=[r for r in api.pages(f'users/{USER}/repos?type=owner&sort=pushed',5) if isinstance(r,dict) and r.get('private') is False and not r.get('fork') and not r.get('archived')]
  events=api.pages(f'users/{USER}/events/public',3) # GitHub events are a limited recent window, NOT complete history
  pushes=[]
  for e in events:
@@ -278,7 +281,11 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
  days=len({p[0] for p in recent});recent30=[p for p in pushes if p[0]>=d30.isoformat()]
  total=sum(p[1] for p in recent30);updated=[r for r in repos if (r.get('pushed_at') or '')[:10]>=d30.isoformat()]
  # Contextual reactions override the daily line only when the event is verifiable.
- streak=streak_stats(calendar or {},day)
+ calendar_day=day
+ if last_checked:
+  try: calendar_day=min(day,dt.datetime.fromisoformat(last_checked).astimezone(ZoneInfo('Europe/Paris')).date())
+  except (TypeError,ValueError,ZoneInfoNotFoundError):pass
+ streak=streak_stats(calendar or {},calendar_day)
  quote=quote_for(theme,day,variant,streak)
  # Streak banner: contribution heatmap and one seasonal Chaty with quote beneath her.
  body=''
@@ -288,14 +295,14 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
   body+=txt(26,144,f'{longest} days · longest',14,b)
   body+=txt(26,177,f'{year_total} contributions (365d)',13,'#d1d5e3')
   # GitHub calendar includes Sunday-to-Saturday weeks; 52 columns fit the middle panel.
-  first=day-dt.timedelta(days=364)
+  first=calendar_day-dt.timedelta(days=364)
   first-=dt.timedelta(days=(first.weekday()+1)%7)
   counts=[int(v) for v in (calendar or {}).values()]
   ceiling=max(1,sorted(counts)[int(.90*(len(counts)-1))]) if counts else 1
   for week in range(53):
    for weekday in range(7):
     date=first+dt.timedelta(days=week*7+weekday)
-    if date>day:continue
+    if date>calendar_day or date<calendar_day-dt.timedelta(days=364):continue
     value=(calendar or {}).get(date.isoformat(),0)
     opacity=0.16 if not value else .3+.7*min(1,value/ceiling)
     body+=f'<rect x="{214+week*7.3:.1f}" y="{75+weekday*13}" width="5.9" height="10" rx="1.5" fill="{a}" opacity="{opacity:.2f}"/>'
@@ -366,7 +373,7 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
    end=dt.datetime.fromisoformat(r['updated_at'].replace('Z','+00:00'))
    delta=(end-start).total_seconds()
    if 0<=delta<=86400:durations.append(delta)
-  except (KeyError,ValueError,TypeError):pass
+  except (KeyError,ValueError,TypeError,AttributeError):pass
  failure=sum(r.get('conclusion')=='failure' for r in completed);rate=round(100*success/len(completed)) if completed else None
  body=txt(22,99,f'{rate}%' if rate is not None else 'N/A',37,a,700)+txt(173,94,'successful runs',16)
  body+=txt(22,145,f'✓ {success} succeeded     ✕ {failure} failed',16,b)
@@ -374,7 +381,12 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
  if durations:body+=txt(315,179,f'Avg {round(statistics.mean(durations))}s',12,b)
  if completed:body+=txt(315,145,'Latest: '+str(completed[0].get('conclusion') or 'unknown')[:12],12)
  (OUT/'automation.svg').write_text(compact_card('AUTOMATION HEALTH',theme,body,'Up to 100 recent workflow runs'),encoding='utf-8')
- meta={'generated_at':dt.datetime.now(dt.timezone.utc).isoformat(),'theme':theme,'public_repos':len(repos),'sampled_public_events':len(pushes),'api_errors':errors,'variant':variant,'local_date':day.isoformat(),'data_last_checked_at':last_checked}
+ meta={'theme':theme,'public_repos':len(repos),'sampled_public_events':len(pushes),'api_error_count':len(errors),'variant':variant,'local_date':day.isoformat(),'data_last_checked_at':last_checked}
+ try: old=json.loads((OUT/'data.json').read_text(encoding='utf-8'))
+ except (OSError,ValueError):old={}
+ if not isinstance(old,dict):old={}
+ old_stamp=old.pop('generated_at',None)
+ meta['generated_at']=old_stamp if old==meta and old_stamp else dt.datetime.now(dt.timezone.utc).isoformat()
  (OUT/'data.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
 
 def sanitize_cache(data):
@@ -398,8 +410,8 @@ def sanitize_cache(data):
 def cache_read():
  try:
   data=json.loads(CACHE.read_text(encoding='utf-8'))
-  if data.get('schema')==1 and data.get('user')==USER:return sanitize_cache(data)
- except (OSError,ValueError,TypeError):pass
+  if isinstance(data,dict) and data.get('schema')==1 and data.get('user')==USER:return sanitize_cache(data)
+ except (OSError,ValueError,TypeError,AttributeError):pass
  return {}
 
 def atomic_json(path,obj):
@@ -417,14 +429,8 @@ def validate_cards():
   ET.parse(path)
 
 def active_theme(day):
- # Seasonal owns the README image references; both must agree.
- try:
-  text=(ROOT/'README.md').read_text(encoding='utf-8')
-  a=re.search(r'img/seasonal/corsica_card_(\w+)\.svg',text)
-  b=re.search(r'img/seasonal/my_goals_(\w+)\.svg',text)
-  if a and b and a[1]==b[1] and a[1] in THEMES:return a[1]
- except OSError:pass
- return theme_for(day)
+ try:return published_theme((ROOT/'README.md').read_text(encoding='utf-8'),day)
+ except OSError:return theme_for(day)
 
 def main():
  p=argparse.ArgumentParser()
@@ -456,8 +462,19 @@ def main():
   cache=cache_read()
   checked=cache.get('last_checked_at')
   try: checked_day=dt.datetime.fromisoformat(checked).astimezone(ZoneInfo('Europe/Paris')).date()
-  except (TypeError,ValueError): checked_day=None
-  if checked_day==day or hour<5:
+  except (TypeError,ValueError,ZoneInfoNotFoundError): checked_day=None
+  # Retry failed or incomplete calendar refreshes, and recheck a zero-count day
+  # after four hours. Keep the existing hourly mascot tick.
+  fresh_stamp=cache.get('last_fresh_calendar_at')
+  try:
+   fresh_time=dt.datetime.fromisoformat(fresh_stamp)
+   fresh_day=fresh_time.astimezone(ZoneInfo('Europe/Paris')).date()
+   age=(dt.datetime.now(dt.timezone.utc)-fresh_time).total_seconds()
+  except (TypeError,ValueError,ZoneInfoNotFoundError):fresh_day=None;age=float('inf')
+  calendar_ready=fresh_day==day and (cache.get('calendar',{}).get(day.isoformat(),0)>0 or age<4*3600)
+  try: repos_day=dt.datetime.fromisoformat(cache.get('last_fresh_repos_at')).astimezone(ZoneInfo('Europe/Paris')).date()
+  except (TypeError,ValueError,ZoneInfoNotFoundError):repos_day=None
+  if (checked_day==day and calendar_ready and repos_day==day) or (hour<5 and cache.get('calendar')):
    args.cached_only=True
    try: meta=json.loads((OUT/'data.json').read_text())
    except (OSError,ValueError):meta={}
@@ -503,8 +520,12 @@ def main():
    for err in errors:
     if 'GraphQL' in err: print('  '+err)
 
+  failed={'repos':not healthy_repos,'calendar':not healthy_calendar,
+          'pushes':any('users/'+USER+'/events/public' in e for e in errors),
+          'languages':not healthy_repos or any('/languages' in e for e in errors),
+          'runs':any('/actions/runs' in e for e in errors)}
   for key in ('repos','pushes','languages','runs','calendar'):
-   if not fresh[key] and cache.get(key):
+   if failed[key] and cache.get(key):
     fresh[key]=cache[key]
     print('Using cached '+key+' (last valid snapshot)')
   repos=fresh['repos'];pushes=fresh['pushes'];langs=collections.Counter(fresh['languages']);runs=fresh['runs'];calendar=fresh['calendar']
@@ -516,9 +537,9 @@ def main():
   atomic_json(CACHE,snapshot)
  snapshot_note=None
  if not args.offline and (not healthy_repos or not healthy_calendar):
-  stamp=cache.get('last_fresh_calendar_at','unknown')[:10]
+  stamp=(snapshot.get('last_fresh_calendar_at') or 'unknown')[:10]
   snapshot_note='Cached GitHub data · last verified '+stamp
- generate(theme,day,repos,pushes,langs,runs,errors,calendar,snapshot_note=snapshot_note,variant=variant,last_checked=None if args.offline else cache.get('last_fresh_calendar_at'))
+ generate(theme,day,repos,pushes,langs,runs,errors,calendar,snapshot_note=snapshot_note,variant=variant,last_checked=None if args.offline else snapshot.get('last_fresh_calendar_at'))
  validate_cards()
  print(f'Generated and validated 7 local SVG cards ({theme}, {variant}); API warnings: {len(errors)}')
  for error in errors[:8]:print('  Warning:',error)

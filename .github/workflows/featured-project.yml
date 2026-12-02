@@ -5,50 +5,17 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-# Do not share a concurrency group with Developer Cards or the daily quote:
-# GitHub can cancel pending jobs in a shared concurrency group.
 concurrency:
   group: featured-project-main
   cancel-in-progress: false
 jobs:
-  spotlight:
+  publish:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Test spotlight generator
-        run: python -m unittest discover -s tests -p test_featured_project.py
-      - name: Generate and publish spotlight
+      - name: Generate, validate and publish
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for attempt in 1 2 3; do
-            # Only on the disposable Actions checkout: rerender on the latest main.
-            git fetch origin main
-            git reset --hard origin/main
-            python scripts/featured_project.py
-            python - <<'PY'
-          import json
-          from pathlib import Path
-          from xml.etree import ElementTree as ET
-          ET.parse('img/featured_project.svg')
-          json.loads(Path('stats/featured_project_cache.json').read_text(encoding='utf-8'))
-          PY
-            git add -- README.md img/featured_project.svg stats/featured_project_cache.json
-            if git diff --cached --quiet; then
-              echo 'Spotlight already up to date'
-              exit 0
-            fi
-            git commit -m 'chore: rotate featured project'
-            if git push origin HEAD:main; then exit 0; fi
-            if [ "$attempt" -lt 3 ]; then sleep "$((attempt * 5))"; fi
-          done
-          echo 'Could not publish spotlight after three attempts' >&2
-          exit 1
+        run: bash scripts/publish_profile.sh featured

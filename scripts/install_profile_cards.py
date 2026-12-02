@@ -22,7 +22,7 @@ def patch_seasonal(source):
 
 def patch_workflow(source):
     paths=' '.join(f'img/{n}.svg' for n in NAMES)
-    if paths in source:return source
+    if paths in source or 'bash scripts/publish_profile.sh seasonal' in source:return source
     candidates=list(re.finditer(r'(?m)^([ \t]*git add [^\n]*README\.md[^\n]*)$',source))
     if len(candidates)!=1:raise ValueError('Unexpected seasonal.yml git add; no migration written')
     m=candidates[0]

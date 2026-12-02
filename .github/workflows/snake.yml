@@ -8,8 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: snake-output
+  cancel-in-progress: false
+
 jobs:
   generate:
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,10 +25,11 @@ jobs:
           python3 - <<'PYCOLORS' >> "$GITHUB_OUTPUT"
           import sys
           sys.path.insert(0,'scripts')
-          from seasonal import theme_for
+          from seasonal import active_theme
+          from pathlib import Path
           from datetime import datetime
           from zoneinfo import ZoneInfo
-          theme=theme_for(datetime.now(ZoneInfo('Europe/Paris')).date())
+          theme=active_theme(Path('README.md').read_text(encoding='utf-8'))
           colors={
             'winter':('8bd9ff','c9f2ff'), 'spring':('a7e4a2','ffc4dc'),
             'summer':('ffd17d','65d8e7'), 'autumn':('f3a866','e6ba6b'),
