@@ -180,7 +180,7 @@ I enjoy building, understanding systems, and improving them step by step.
 
 *One thought a day, a little history along the way.*
 
-![All-time quote leaderboard](./img/top_quotes.svg)
+![All-time quote leaderboard](./img/quote_leaderboard.svg)
 
 [![Latest monthly summary](./img/monthly_latest.svg)](./img/monthly/2026-11.svg)
 
