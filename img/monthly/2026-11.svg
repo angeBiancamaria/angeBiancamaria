@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850">
+<rect width="1000" height="850" rx="20" fill="#0d1117"/>
+<rect x="1" y="1" width="998" height="848" rx="20" fill="none" stroke="#30363d"/>
+<text x="42" y="52" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="29" font-weight="700">Monthly GitHub Quote Report</text>
+<text x="42" y="82" fill="#8b949e" font-family="Arial,sans-serif" font-size="17">November 2026 · Previous calendar month</text>
+<rect x="42" y="108" width="202" height="88" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="58" y="143" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Quotes published</text>
+<text x="58" y="177" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="27" font-weight="700">28</text>
+<rect x="280" y="108" width="202" height="88" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="296" y="143" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Different quotes</text>
+<text x="296" y="177" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="27" font-weight="700">28</text>
+<rect x="518" y="108" width="202" height="88" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="534" y="143" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Days recorded</text>
+<text x="534" y="177" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="27" font-weight="700">28</text>
+<rect x="756" y="108" width="202" height="88" rx="13" fill="#161b22" stroke="#30363d"/>
+<text x="772" y="143" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Delays recorded</text>
+<text x="772" y="177" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="27" font-weight="700">27</text>
+<text x="42" y="245" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="22" font-weight="700">Top 3 most-used random quotes</text>
+<rect x="42" y="265" width="916" height="86" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="76" cy="308" r="21" fill="#f2cc60"/>
+<text x="76" y="314" text-anchor="middle" fill="#0d1117" font-family="Arial,sans-serif" font-size="17" font-weight="700">1</text>
+<text x="112" y="300" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="16" font-weight="600">Engineering solutions with measurable results and immeasurable debugging sessions.</text>
+<rect x="112" y="320" width="700" height="8" rx="4" fill="#21262d"/>
+<rect x="112" y="320" width="700" height="8" rx="4" fill="#f2cc60"/>
+<text x="900" y="325" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">1 use(s)</text>
+<rect x="42" y="361" width="916" height="86" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="76" cy="404" r="21" fill="#c9d1d9"/>
+<text x="76" y="410" text-anchor="middle" fill="#0d1117" font-family="Arial,sans-serif" font-size="17" font-weight="700">2</text>
+<text x="112" y="396" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="16" font-weight="600">Making computers do things they were never explicitly asked to do.</text>
+<rect x="112" y="416" width="700" height="8" rx="4" fill="#21262d"/>
+<rect x="112" y="416" width="700" height="8" rx="4" fill="#c9d1d9"/>
+<text x="900" y="421" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">1 use(s)</text>
+<rect x="42" y="457" width="916" height="86" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="76" cy="500" r="21" fill="#d2995f"/>
+<text x="76" y="506" text-anchor="middle" fill="#0d1117" font-family="Arial,sans-serif" font-size="17" font-weight="700">3</text>
+<text x="112" y="492" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="16" font-weight="600">Creating solutions, fixing problems, and occasionally creating new ones.</text>
+<rect x="112" y="512" width="700" height="8" rx="4" fill="#21262d"/>
+<rect x="112" y="512" width="700" height="8" rx="4" fill="#d2995f"/>
+<text x="900" y="517" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">1 use(s)</text>
+<text x="42" y="585" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="22" font-weight="700">Top 5 GitHub Actions delays</text>
+<text x="42" y="610" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Largest recorded delays compared with the scheduled 06:17 UTC run</text>
+<rect x="42" y="635" width="916" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="657" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">1.</text>
+<text x="95" y="657" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">30/11/2026 19:17</text>
+<text x="930" y="657" text-anchor="end" fill="#f2cc60" font-family="Arial,sans-serif" font-size="14" font-weight="700">737 min</text>
+<rect x="42" y="674" width="916" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="696" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">2.</text>
+<text x="95" y="696" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">23/11/2026 18:18</text>
+<text x="930" y="696" text-anchor="end" fill="#f2cc60" font-family="Arial,sans-serif" font-size="14" font-weight="700">678 min</text>
+<rect x="42" y="713" width="916" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="735" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">3.</text>
+<text x="95" y="735" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">24/11/2026 17:55</text>
+<text x="930" y="735" text-anchor="end" fill="#f2cc60" font-family="Arial,sans-serif" font-size="14" font-weight="700">655 min</text>
+<rect x="42" y="752" width="916" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="774" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">4.</text>
+<text x="95" y="774" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">25/11/2026 17:44</text>
+<text x="930" y="774" text-anchor="end" fill="#f2cc60" font-family="Arial,sans-serif" font-size="14" font-weight="700">644 min</text>
+<rect x="42" y="791" width="916" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="60" y="813" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">5.</text>
+<text x="95" y="813" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="14">26/11/2026 17:20</text>
+<text x="930" y="813" text-anchor="end" fill="#f2cc60" font-family="Arial,sans-serif" font-size="14" font-weight="700">620 min</text>
+<text x="42" y="828" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">Generated automatically by GitHub Actions · Archived monthly in img/monthly/</text>
+</svg>
