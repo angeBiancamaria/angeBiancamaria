@@ -73,9 +73,10 @@ I enjoy building, understanding systems, and improving them step by step.
 <!-- SEASONAL_SECTION_NOTE:2 -->
 *Building steadily, one feature at a time.*
 <!-- /SEASONAL_SECTION_NOTE -->
-- **Time Management Web Application**
-  My main project, focused on backend logic, database design, and user management.
-  The project is actively evolving and serves as my primary technical showcase.
+
+<!-- FEATURED_PROJECT_START -->
+[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/Astranomical)
+<!-- FEATURED_PROJECT_END -->
 
 ---
 
