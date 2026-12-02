@@ -128,17 +128,32 @@
 
 ![All-time quote leaderboard](./img/quote_leaderboard.svg)
 
-[![Latest monthly summary](./img/monthly_latest.svg)](./img/monthly/2026-11.svg)
+---
+<!-- QUOTE_OBSERVATORY_END -->
+
+<!-- MONTHLY_OBSERVATORY_START -->
+## 📅 Monthly Observatory
+
+*A monthly overview of the profile, based on recorded observations.*
+
+[![Latest profile report](./img/profile_monthly_latest.svg)](./img/profile_monthly/2026-11.svg)
 
 <details>
-<summary>Monthly report archives</summary>
+<summary>Profile report archives</summary>
+
+- [November 2026](./img/profile_monthly/2026-11.svg)
+
+</details>
+
+<details>
+<summary>Original quote report archives</summary>
 
 - [November 2026](./img/monthly/2026-11.svg)
 
 </details>
 
 ---
-<!-- QUOTE_OBSERVATORY_END -->
+<!-- MONTHLY_OBSERVATORY_END -->
 
 ## 📫 Contact
 <!-- CONTACT_CARD_START -->

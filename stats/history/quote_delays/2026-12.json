@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "module": "quote_delays",
+  "month": "2026-12",
+  "events": [
+    {
+      "id": "legacy-0f7c6d7f3ecda50944246a98-1",
+      "date": "2026-12-02",
+      "recorded_local": "2026-12-02T02:07",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 0,
+      "usable": true
+    }
+  ]
+}

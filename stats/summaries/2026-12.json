@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "month": "2026-12",
+  "quotes": {
+    "published": 1,
+    "days": 1,
+    "top": {
+      "My favorite programming language is whatever pays the bills.": 1
+    }
+  },
+  "quote_delays": {
+    "recorded": 1,
+    "legacy_negative_excluded": 0,
+    "worst_minutes": 0
+  },
+  "chaty": {
+    "observed_slots": 0,
+    "variants": {},
+    "quotes": {}
+  },
+  "featured_projects": {
+    "observed_slots": 0,
+    "repositories": {}
+  },
+  "seasonal": {
+    "observed_days": 0,
+    "themes": {}
+  },
+  "developer": {
+    "sampled_days": 0,
+    "latest_snapshot": null,
+    "calendar_days_verified": 0,
+    "contributions_on_verified_days": null
+  },
+  "workflow_runs": {
+    "sampled_completed_runs": 19,
+    "average_elapsed_seconds": 13.7,
+    "conclusions": {
+      "success": 19
+    },
+    "by_workflow": {
+      "Daily Quote Update": {
+        "success": 1
+      },
+      "Developer Cards": {
+        "success": 4
+      },
+      "Featured Project": {
+        "success": 1
+      },
+      "Generate contribution snake": {
+        "success": 1
+      },
+      "Monthly Summary": {
+        "success": 3
+      },
+      "Profile tests": {
+        "success": 3
+      },
+      "Random Quote": {
+        "success": 1
+      },
+      "Seasonal profile theme": {
+        "success": 5
+      }
+    }
+  }
+}

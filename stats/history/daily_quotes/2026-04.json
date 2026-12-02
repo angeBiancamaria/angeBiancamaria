@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "module": "daily_quotes",
+  "month": "2026-04",
+  "events": [
+    {
+      "id": "legacy-72424ae5a8c3be1bd5a93177-1",
+      "date": "2026-04-15",
+      "recorded_local": "2026-04-15T08:53",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-1116cd6c3f2cefc1e5cdc2c8-1",
+      "date": "2026-04-16",
+      "recorded_local": "2026-04-16T00:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: being the detective in a crime movie where you are also the murderer."
+    },
+    {
+      "id": "legacy-5b877832e94de2779b40a6d5-1",
+      "date": "2026-04-16",
+      "recorded_local": "2026-04-16T11:07",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-1ac321c2fafcc66f4ca78fc0-1",
+      "date": "2026-04-17",
+      "recorded_local": "2026-04-17T08:29",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-b56aa7a6cb35e9f58e6720e7-1",
+      "date": "2026-04-17",
+      "recorded_local": "2026-04-17T08:29",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-9d0501c4637ad33044962d6a-1",
+      "date": "2026-04-18",
+      "recorded_local": "2026-04-18T07:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-428b52b49402f69f3bdba2c2-1",
+      "date": "2026-04-19",
+      "recorded_local": "2026-04-19T07:53",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-d7b303748a1014bbf5ce9a77-1",
+      "date": "2026-04-20",
+      "recorded_local": "2026-04-20T08:08",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-bde466e93af5424fc08c91f4-1",
+      "date": "2026-04-21",
+      "recorded_local": "2026-04-21T07:57",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-f46a401ce6ab150d55b9cb09-1",
+      "date": "2026-04-22",
+      "recorded_local": "2026-04-22T07:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, ship it."
+    },
+    {
+      "id": "legacy-6dc39b4944ca3dea4d780d6e-1",
+      "date": "2026-04-23",
+      "recorded_local": "2026-04-23T07:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: being the detective in a crime movie where you are also the murderer."
+    },
+    {
+      "id": "legacy-82e4bcd1bcad56fbe09eb68e-1",
+      "date": "2026-04-24",
+      "recorded_local": "2026-04-24T08:02",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-36a0ec7dcbcc12494636ea51-1",
+      "date": "2026-04-25",
+      "recorded_local": "2026-04-25T07:43",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-82dc9f02dddd6b1adc146d6a-1",
+      "date": "2026-04-26",
+      "recorded_local": "2026-04-26T08:01",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-e9364c543909f7102be0d153-1",
+      "date": "2026-04-27",
+      "recorded_local": "2026-04-27T08:22",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-4aca7f0dfb5bedfde863ae8d-1",
+      "date": "2026-04-28",
+      "recorded_local": "2026-04-28T08:23",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-0ebc72dfcd4d0ec5ebbf6981-1",
+      "date": "2026-04-29",
+      "recorded_local": "2026-04-29T08:16",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-2ab4f6bc584cc8d4d8843509-1",
+      "date": "2026-04-30",
+      "recorded_local": "2026-04-30T08:22",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    }
+  ]
+}

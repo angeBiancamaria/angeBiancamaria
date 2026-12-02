@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "month": "2026-10",
+  "quotes": {
+    "published": 31,
+    "days": 31,
+    "top": {
+      "Building features nobody knew they needed until yesterday.": 1,
+      "Building software that works, scales, and occasionally behaves as documented.": 1,
+      "Building systems robust enough to survive their users.": 1,
+      "Building the future, one error message at a time.": 1,
+      "Building tomorrow's legacy code today.": 1,
+      "Code first, documentation when the guilt becomes unbearable.": 1,
+      "Code, test, deploy, question every life choice.": 1,
+      "Committed to clean code, reliable systems, and reasonably timed coffee breaks.": 1,
+      "Debugging: because the code refuses to explain itself.": 1,
+      "I don't always write bugs, but when I do, they're in production.": 1,
+      "If it compiles, it's a promising start.": 1,
+      "It works on my machine — now let's make it work everywhere.": 1,
+      "Keeping production alive with code and positive thinking.": 1,
+      "Keeping production stable through skill, testing, and suspicious amounts of luck.": 1,
+      "Keeping the semicolons aligned and the deadlines slightly less so.": 1,
+      "Making APIs talk to each other so humans don't have to.": 1,
+      "One does not simply deploy without checking the logs.": 1,
+      "Professional problem solver, occasional problem generator.": 1,
+      "Refactoring yesterday's genius into today's technical debt.": 1,
+      "Software development: where ‘almost finished’ is a perfectly valid status.": 1,
+      "Some call it technical debt. I call it future employment.": 1,
+      "The fastest way to find a bug is to announce that everything works.": 1,
+      "Turning business requirements into surprisingly specific error messages.": 1,
+      "Turning caffeine, documentation, and questionable ideas into software.": 1,
+      "Turning coffee into scalable solutions since the first compile.": 1,
+      "Turning complex requirements into simple interfaces and complicated Git histories.": 1,
+      "Turning requirements into features and features into maintenance tasks.": 1,
+      "Turning vague requirements into very precise technical problems.": 1,
+      "Writing code today that future me will pretend not to recognize.": 1,
+      "Writing elegant solutions to problems created by previous elegant solutions.": 1,
+      "Writing software with confidence, deploying it with caution.": 1
+    }
+  },
+  "quote_delays": {
+    "recorded": 31,
+    "legacy_negative_excluded": 0,
+    "worst_minutes": 386
+  },
+  "chaty": {
+    "observed_slots": 0,
+    "variants": {},
+    "quotes": {}
+  },
+  "featured_projects": {
+    "observed_slots": 0,
+    "repositories": {}
+  },
+  "seasonal": {
+    "observed_days": 0,
+    "themes": {}
+  },
+  "developer": {
+    "sampled_days": 0,
+    "latest_snapshot": null,
+    "calendar_days_verified": 0,
+    "contributions_on_verified_days": null
+  },
+  "workflow_runs": {
+    "sampled_completed_runs": 4,
+    "average_elapsed_seconds": 9.0,
+    "conclusions": {
+      "success": 4
+    },
+    "by_workflow": {
+      "Daily Quote Update": {
+        "success": 4
+      }
+    }
+  }
+}

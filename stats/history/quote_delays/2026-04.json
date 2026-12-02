@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "module": "quote_delays",
+  "month": "2026-04",
+  "events": [
+    {
+      "id": "legacy-726eded79322f61b4d71d544-1",
+      "date": "2026-04-16",
+      "recorded_local": "2026-04-16T11:07",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 67,
+      "usable": true
+    },
+    {
+      "id": "legacy-44024e255600eb6f2ab9fb4c-1",
+      "date": "2026-04-17",
+      "recorded_local": "2026-04-17T08:29",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -90,
+      "usable": false
+    },
+    {
+      "id": "legacy-44024e255600eb6f2ab9fb4c-2",
+      "date": "2026-04-17",
+      "recorded_local": "2026-04-17T08:29",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -90,
+      "usable": false
+    },
+    {
+      "id": "legacy-6ec0df6432ecc03291b3db39-1",
+      "date": "2026-04-18",
+      "recorded_local": "2026-04-18T07:28",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -151,
+      "usable": false
+    },
+    {
+      "id": "legacy-601d21a8e84058ef1299d188-1",
+      "date": "2026-04-19",
+      "recorded_local": "2026-04-19T07:53",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -126,
+      "usable": false
+    },
+    {
+      "id": "legacy-51bdfa42e737eb5edc464143-1",
+      "date": "2026-04-20",
+      "recorded_local": "2026-04-20T08:08",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -111,
+      "usable": false
+    },
+    {
+      "id": "legacy-d5989af8c9fe00651d27ee5c-1",
+      "date": "2026-04-21",
+      "recorded_local": "2026-04-21T07:57",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -122,
+      "usable": false
+    },
+    {
+      "id": "legacy-afb8a8ae9d8748b528bb899b-1",
+      "date": "2026-04-22",
+      "recorded_local": "2026-04-22T07:55",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -64,
+      "usable": false
+    },
+    {
+      "id": "legacy-c924b745ad3f30e46b7b6a86-1",
+      "date": "2026-04-23",
+      "recorded_local": "2026-04-23T07:59",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -60,
+      "usable": false
+    },
+    {
+      "id": "legacy-700ad6ce51a29fbe6eab2200-1",
+      "date": "2026-04-24",
+      "recorded_local": "2026-04-24T08:02",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -57,
+      "usable": false
+    },
+    {
+      "id": "legacy-4d9fa5af31f14fde99188b21-1",
+      "date": "2026-04-25",
+      "recorded_local": "2026-04-25T07:43",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -76,
+      "usable": false
+    },
+    {
+      "id": "legacy-0cbd159bb209910fa50518f2-1",
+      "date": "2026-04-26",
+      "recorded_local": "2026-04-26T08:01",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -58,
+      "usable": false
+    },
+    {
+      "id": "legacy-a0216d4b4096e8e30efac0da-1",
+      "date": "2026-04-27",
+      "recorded_local": "2026-04-27T08:22",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -37,
+      "usable": false
+    },
+    {
+      "id": "legacy-b89f34d833d23bcbf8a36832-1",
+      "date": "2026-04-28",
+      "recorded_local": "2026-04-28T08:23",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -36,
+      "usable": false
+    },
+    {
+      "id": "legacy-dae48eac37f08f63dc560c87-1",
+      "date": "2026-04-29",
+      "recorded_local": "2026-04-29T08:16",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -43,
+      "usable": false
+    },
+    {
+      "id": "legacy-70d288cbf49d17a6398d1382-1",
+      "date": "2026-04-30",
+      "recorded_local": "2026-04-30T08:22",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": -37,
+      "usable": false
+    }
+  ]
+}

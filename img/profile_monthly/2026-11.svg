@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="978" viewBox="0 0 820 978" role="img" aria-labelledby="title desc">
+<title id="title">PROFILE MONTHLY REPORT</title><desc id="desc">PROFILE MONTHLY REPORT</desc>
+<rect x="1" y="1" width="818" height="976" rx="17" fill="#0d1117" stroke="#f3a866"/>
+<rect x="12" y="12" width="796" height="954" rx="12" fill="#2a1d21" opacity=".23"/>
+<g font-family="Arial,sans-serif">
+<text x="28" y="33" font-size="14" fill="#f3a866" font-weight="700" text-anchor="start">PROFILE MONTHLY REPORT</text>
+<text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">November 2026</text>
+<path d="M28 48 H792" stroke="#30363d"/>
+<text x="28" y="78" font-size="13" fill="#aab6c5" font-weight="400" text-anchor="start">Recorded observations · zero samples does not mean zero activity</text>
+<rect x="28" y="98" width="764" height="130" rx="8" fill="#161e29"/>
+<text x="42" y="121" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Developer activity</text>
+<text x="42" y="141" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Verified completed days: 0</text>
+<text x="42" y="160" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Contributions on those days: N/A</text>
+<text x="42" y="179" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Repository snapshot days: 0</text>
+<text x="42" y="198" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Latest observed repositories / stars / XP: N/A / N/A / N/A</text>
+<text x="42" y="217" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Latest observed current streak: N/A</text>
+<rect x="28" y="238" width="764" height="130" rx="8" fill="#161e29"/>
+<text x="42" y="261" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Daily quotes</text>
+<text x="42" y="281" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Publications: 28 · recorded days: 28</text>
+<text x="42" y="300" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Worst usable delay: 12h 17m · negative legacy values excluded: 0</text>
+<text x="42" y="319" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">1×  A good developer knows the answer. A great developer knows where to look.</text>
+<text x="42" y="338" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">1×  Because apparently, computers need instructions for everything.</text>
+<text x="42" y="357" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">1×  Building the future, one error message at a time.</text>
+<rect x="28" y="378" width="764" height="54" rx="8" fill="#161e29"/>
+<text x="42" y="401" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Chaty &amp; Cheapy</text>
+<text x="42" y="421" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Observed hourly slots: 0 (not visitors)</text>
+<rect x="28" y="442" width="764" height="54" rx="8" fill="#161e29"/>
+<text x="42" y="465" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Featured projects</text>
+<text x="42" y="485" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Observed hourly slots: 0</text>
+<rect x="28" y="506" width="764" height="225" rx="8" fill="#161e29"/>
+<text x="42" y="529" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Automation</text>
+<text x="42" y="549" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Completed attempts sampled: 194</text>
+<text x="42" y="568" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Average elapsed time (sample): 12.0 s</text>
+<text x="42" y="587" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">success: 188</text>
+<text x="42" y="606" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">failure: 6</text>
+<text x="42" y="625" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">.github/workflows/main.yml: failure 2</text>
+<text x="42" y="644" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Daily Quote Update: success 26, failure 1</text>
+<text x="42" y="663" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Developer Cards: success 82, failure 3</text>
+<text x="42" y="682" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Developer Cards v9.0 (safe): success 2</text>
+<text x="42" y="701" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Generate contribution snake: success 29</text>
+<text x="42" y="720" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Seasonal profile theme: success 49</text>
+<rect x="28" y="741" width="764" height="54" rx="8" fill="#161e29"/>
+<text x="42" y="764" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Seasonal</text>
+<text x="42" y="784" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Observed days: 0</text>
+<rect x="28" y="805" width="764" height="111" rx="8" fill="#161e29"/>
+<text x="42" y="828" font-size="15" fill="#f3a866" font-weight="700" text-anchor="start">Previous month comparison (recorded samples only)</text>
+<text x="42" y="848" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Quotes published: 31 → 28</text>
+<text x="42" y="867" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Chaty slots: 0 → 0</text>
+<text x="42" y="886" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Featured slots: 0 → 0</text>
+<text x="42" y="905" font-size="13" fill="#e6edf3" font-weight="400" text-anchor="start">Coverage can differ between months; these are not growth rates.</text>
+<path d="M28 938 H792" stroke="#30363d"/>
+<text x="28" y="960" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">See structured JSON summaries for complete data</text>
+<text x="792" y="960" font-size="11" fill="#f3a866" font-weight="400" text-anchor="end">Historical coverage varies</text>
+</g></svg>

@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "module": "quote_delays",
+  "month": "2026-09",
+  "events": [
+    {
+      "id": "legacy-0f5f23905da7f6ea73123af3-1",
+      "date": "2026-09-01",
+      "recorded_local": "2026-09-01T10:59",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 119,
+      "usable": true
+    },
+    {
+      "id": "legacy-3cd6d6c345286409d1b625b8-1",
+      "date": "2026-09-02",
+      "recorded_local": "2026-09-02T10:13",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 73,
+      "usable": true
+    },
+    {
+      "id": "legacy-7d8f36218bb2cd44cc5e68a0-1",
+      "date": "2026-09-03",
+      "recorded_local": "2026-09-03T10:22",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 82,
+      "usable": true
+    },
+    {
+      "id": "legacy-b9adc7ee937b6cd890a95b6e-1",
+      "date": "2026-09-04",
+      "recorded_local": "2026-09-04T10:18",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 78,
+      "usable": true
+    },
+    {
+      "id": "legacy-45420210905dc5e3e2d1a8b6-1",
+      "date": "2026-09-05",
+      "recorded_local": "2026-09-05T09:55",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 55,
+      "usable": true
+    },
+    {
+      "id": "legacy-c3a8ed00dd3fd21e0a950a4e-1",
+      "date": "2026-09-06",
+      "recorded_local": "2026-09-06T10:11",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 71,
+      "usable": true
+    },
+    {
+      "id": "legacy-fb84f31b3d53c331460e07b4-1",
+      "date": "2026-09-07",
+      "recorded_local": "2026-09-07T10:43",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 103,
+      "usable": true
+    },
+    {
+      "id": "legacy-8d41efbbab1a8eab0ef5ad50-1",
+      "date": "2026-09-08",
+      "recorded_local": "2026-09-08T10:24",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 84,
+      "usable": true
+    },
+    {
+      "id": "legacy-d15ad6722d9118df9ba72834-1",
+      "date": "2026-09-09",
+      "recorded_local": "2026-09-09T10:27",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 87,
+      "usable": true
+    },
+    {
+      "id": "legacy-ac894a91ee2dce29c0b671a8-1",
+      "date": "2026-09-10",
+      "recorded_local": "2026-09-10T10:28",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 88,
+      "usable": true
+    },
+    {
+      "id": "legacy-564954d76fa8e1541ad9c926-1",
+      "date": "2026-09-11",
+      "recorded_local": "2026-09-11T10:23",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 83,
+      "usable": true
+    },
+    {
+      "id": "legacy-dcc5a965175bf750b272d1cb-1",
+      "date": "2026-09-12",
+      "recorded_local": "2026-09-12T10:12",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 72,
+      "usable": true
+    },
+    {
+      "id": "legacy-79165539074b72643246274f-1",
+      "date": "2026-09-13",
+      "recorded_local": "2026-09-13T10:36",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 96,
+      "usable": true
+    },
+    {
+      "id": "legacy-c02e37025fc8dab6b426365e-1",
+      "date": "2026-09-14",
+      "recorded_local": "2026-09-14T11:21",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 141,
+      "usable": true
+    },
+    {
+      "id": "legacy-c73c626264d54ae82ae5a7dc-1",
+      "date": "2026-09-15",
+      "recorded_local": "2026-09-15T11:02",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 122,
+      "usable": true
+    },
+    {
+      "id": "legacy-0c253727b9450423efdb08fe-1",
+      "date": "2026-09-16",
+      "recorded_local": "2026-09-16T10:55",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 115,
+      "usable": true
+    },
+    {
+      "id": "legacy-55235a89737ad9b646d373b2-1",
+      "date": "2026-09-17",
+      "recorded_local": "2026-09-17T10:59",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 119,
+      "usable": true
+    },
+    {
+      "id": "legacy-ce31b16b457a775dfba583ab-1",
+      "date": "2026-09-18",
+      "recorded_local": "2026-09-18T10:34",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 94,
+      "usable": true
+    },
+    {
+      "id": "legacy-c59385a00707d473beb0cdbe-1",
+      "date": "2026-09-19",
+      "recorded_local": "2026-09-19T10:22",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 82,
+      "usable": true
+    },
+    {
+      "id": "legacy-d4a1dbd2f035505377cf31b9-1",
+      "date": "2026-09-20",
+      "recorded_local": "2026-09-20T10:53",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 113,
+      "usable": true
+    },
+    {
+      "id": "legacy-c5d24260edf161c25411692e-1",
+      "date": "2026-09-21",
+      "recorded_local": "2026-09-21T11:24",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 144,
+      "usable": true
+    },
+    {
+      "id": "legacy-6a2a1f1a0a4a6a70afd5f70e-1",
+      "date": "2026-09-22",
+      "recorded_local": "2026-09-22T10:52",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 112,
+      "usable": true
+    },
+    {
+      "id": "legacy-394ef3b7ceaff222b8a9d0e0-1",
+      "date": "2026-09-23",
+      "recorded_local": "2026-09-23T10:55",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 115,
+      "usable": true
+    },
+    {
+      "id": "legacy-261a4898c478da1ef3549e32-1",
+      "date": "2026-09-24",
+      "recorded_local": "2026-09-24T10:50",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 110,
+      "usable": true
+    },
+    {
+      "id": "legacy-c9984994269e308c95d1f4a7-1",
+      "date": "2026-09-25",
+      "recorded_local": "2026-09-25T11:11",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 131,
+      "usable": true
+    },
+    {
+      "id": "legacy-8d557126a84ab597bd9ce00d-1",
+      "date": "2026-09-26",
+      "recorded_local": "2026-09-26T10:54",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 114,
+      "usable": true
+    },
+    {
+      "id": "legacy-d6fe07150d8a997393aba3c0-1",
+      "date": "2026-09-27",
+      "recorded_local": "2026-09-27T11:38",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 158,
+      "usable": true
+    },
+    {
+      "id": "legacy-bfdbd2cc2a785d413cb3d229-1",
+      "date": "2026-09-28",
+      "recorded_local": "2026-09-28T12:17",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 197,
+      "usable": true
+    },
+    {
+      "id": "legacy-6f00c25edc84c818554e9120-1",
+      "date": "2026-09-29",
+      "recorded_local": "2026-09-29T12:24",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 204,
+      "usable": true
+    },
+    {
+      "id": "legacy-5610a343ce88f49086dc6855-1",
+      "date": "2026-09-29",
+      "recorded_local": "2026-09-29T14:23",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 443,
+      "usable": true
+    },
+    {
+      "id": "legacy-b90ad84b61048af68f7007f3-1",
+      "date": "2026-09-30",
+      "recorded_local": "2026-09-30T12:05",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 305,
+      "usable": true
+    }
+  ]
+}

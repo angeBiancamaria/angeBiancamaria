@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "module": "daily_quotes",
+  "month": "2026-05",
+  "events": [
+    {
+      "id": "legacy-cc513cd259688fa3def4ec49-1",
+      "date": "2026-05-01",
+      "recorded_local": "2026-05-01T08:31",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-bfc674a2ee4ae70521334f0d-1",
+      "date": "2026-05-02",
+      "recorded_local": "2026-05-02T08:00",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-2dc8809ed98dc2914d60d13b-1",
+      "date": "2026-05-03",
+      "recorded_local": "2026-05-03T08:21",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-2b187f27f67808f7d217445b-1",
+      "date": "2026-05-04",
+      "recorded_local": "2026-05-04T08:33",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-29219fa22eceb32d249cb1fc-1",
+      "date": "2026-05-05",
+      "recorded_local": "2026-05-05T08:09",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-a36b87fc3bde836358811a19-1",
+      "date": "2026-05-06",
+      "recorded_local": "2026-05-06T08:23",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-b9d975dc2b6933404a94e561-1",
+      "date": "2026-05-07",
+      "recorded_local": "2026-05-07T08:29",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-b6ea5201670eaeddb425f651-1",
+      "date": "2026-05-08",
+      "recorded_local": "2026-05-08T07:50",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-9059a45fa94f69b7b99b2ccc-1",
+      "date": "2026-05-09",
+      "recorded_local": "2026-05-09T08:09",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-4cf5549aa88845c02731047f-1",
+      "date": "2026-05-10",
+      "recorded_local": "2026-05-10T08:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-919549cebefbf15eedd3f1e2-1",
+      "date": "2026-05-11",
+      "recorded_local": "2026-05-11T08:58",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-8076327339f4a4fe734c378f-1",
+      "date": "2026-05-12",
+      "recorded_local": "2026-05-12T08:31",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-c8019215ef98eeb1ba4bb50b-1",
+      "date": "2026-05-13",
+      "recorded_local": "2026-05-13T08:41",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-c147a04ff0723123e4bc65e1-1",
+      "date": "2026-05-14",
+      "recorded_local": "2026-05-14T08:40",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-c685034ceabc845ecb096320-1",
+      "date": "2026-05-15",
+      "recorded_local": "2026-05-15T08:49",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-d15665dbeacea651f7770d30-1",
+      "date": "2026-05-16",
+      "recorded_local": "2026-05-16T08:14",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-ca841cbc645eaa1af1002fb4-1",
+      "date": "2026-05-17",
+      "recorded_local": "2026-05-17T08:38",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-bdbf4a15485978d1fb91daa2-1",
+      "date": "2026-05-18",
+      "recorded_local": "2026-05-18T09:54",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-1843c1682d0d5af00c9c304b-1",
+      "date": "2026-05-19",
+      "recorded_local": "2026-05-19T09:35",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, ship it."
+    },
+    {
+      "id": "legacy-4904b6ec0402da3c59d7e52d-1",
+      "date": "2026-05-20",
+      "recorded_local": "2026-05-20T09:35",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-21d7ebf798363b3f9c3d958b-1",
+      "date": "2026-05-21",
+      "recorded_local": "2026-05-21T09:41",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: being the detective in a crime movie where you are also the murderer."
+    },
+    {
+      "id": "legacy-621314de451365b3a4bf3dd9-1",
+      "date": "2026-05-22",
+      "recorded_local": "2026-05-22T09:36",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-da79452fa9687fdb5dc492c3-1",
+      "date": "2026-05-23",
+      "recorded_local": "2026-05-23T08:27",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-2f435807e30bd11badc4c253-1",
+      "date": "2026-05-24",
+      "recorded_local": "2026-05-24T08:53",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-226cf901ce59f978570a8329-1",
+      "date": "2026-05-25",
+      "recorded_local": "2026-05-25T10:11",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-c0cea03ace2e43f8e316ac40-1",
+      "date": "2026-05-26",
+      "recorded_local": "2026-05-26T09:35",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, ship it."
+    },
+    {
+      "id": "legacy-1b2c84eeed94142c80093bd3-1",
+      "date": "2026-05-27",
+      "recorded_local": "2026-05-27T09:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-55baa700e666e5505a86967f-1",
+      "date": "2026-05-28",
+      "recorded_local": "2026-05-28T09:47",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, ship it."
+    },
+    {
+      "id": "legacy-970af04eb3ce7ae6b1804f96-1",
+      "date": "2026-05-29",
+      "recorded_local": "2026-05-29T09:45",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-317b12d00bdfff138cb61f47-1",
+      "date": "2026-05-30",
+      "recorded_local": "2026-05-30T08:39",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-c9cb7e995c822ca21e5c6c1c-1",
+      "date": "2026-05-31",
+      "recorded_local": "2026-05-31T09:37",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: being the detective in a crime movie where you are also the murderer."
+    }
+  ]
+}

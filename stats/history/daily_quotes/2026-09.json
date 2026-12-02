@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "module": "daily_quotes",
+  "month": "2026-09",
+  "events": [
+    {
+      "id": "legacy-6b95960f85bad077e0c6236a-1",
+      "date": "2026-09-01",
+      "recorded_local": "2026-09-01T10:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-43346bdaed4ac3949856eb93-1",
+      "date": "2026-09-02",
+      "recorded_local": "2026-09-02T10:13",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-d9048ada71d92b052d0e3692-1",
+      "date": "2026-09-03",
+      "recorded_local": "2026-09-03T10:22",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-388020cd2bfe91b5538c626c-1",
+      "date": "2026-09-04",
+      "recorded_local": "2026-09-04T10:18",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-250a9ceef6204eaac639c4bd-1",
+      "date": "2026-09-05",
+      "recorded_local": "2026-09-05T09:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-906a752dfa2f58bb0c518236-1",
+      "date": "2026-09-06",
+      "recorded_local": "2026-09-06T10:11",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-b888bf3bcd86cd05a54b4b9c-1",
+      "date": "2026-09-07",
+      "recorded_local": "2026-09-07T10:43",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-2754c1f99446b22cf32d0975-1",
+      "date": "2026-09-08",
+      "recorded_local": "2026-09-08T10:24",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "There are 10 types of people in the world: those who understand binary and those who don’t."
+    },
+    {
+      "id": "legacy-19e85a24e1dc11c4494a4b90-1",
+      "date": "2026-09-09",
+      "recorded_local": "2026-09-09T10:27",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-eeffd1a40b944774116cf794-1",
+      "date": "2026-09-10",
+      "recorded_local": "2026-09-10T10:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-20add67d863ddd41c4e2b72b-1",
+      "date": "2026-09-11",
+      "recorded_local": "2026-09-11T10:23",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-f8f9e626c3f67b1bd2a461a6-1",
+      "date": "2026-09-12",
+      "recorded_local": "2026-09-12T10:12",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-9375c50aa875ddd25edacff4-1",
+      "date": "2026-09-13",
+      "recorded_local": "2026-09-13T10:36",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don’t always test my code… but when I do, I do it in production."
+    },
+    {
+      "id": "legacy-4505eb33a192228f00048b65-1",
+      "date": "2026-09-14",
+      "recorded_local": "2026-09-14T11:21",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-1abe2b8ed62a88e7914fd03c-1",
+      "date": "2026-09-15",
+      "recorded_local": "2026-09-15T11:02",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: being the detective in a crime movie where you are also the murderer."
+    },
+    {
+      "id": "legacy-d1f0b43153b0977da395c7cc-1",
+      "date": "2026-09-16",
+      "recorded_local": "2026-09-16T10:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-a7ae8670c07c900db8cda88a-1",
+      "date": "2026-09-17",
+      "recorded_local": "2026-09-17T10:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, ship it."
+    },
+    {
+      "id": "legacy-e248d6ff3b9d820f2027d32a-1",
+      "date": "2026-09-18",
+      "recorded_local": "2026-09-18T10:34",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: being the detective in a crime movie where you are also the murderer."
+    },
+    {
+      "id": "legacy-b3d95274797015777b46b8a7-1",
+      "date": "2026-09-19",
+      "recorded_local": "2026-09-19T10:22",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I’m not lazy, I’m just in energy-saving mode."
+    },
+    {
+      "id": "legacy-205dff9a1ba0a828bdb680d5-1",
+      "date": "2026-09-20",
+      "recorded_local": "2026-09-20T10:53",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, ship it."
+    },
+    {
+      "id": "legacy-f258b536c974d73d1499ecf7-1",
+      "date": "2026-09-21",
+      "recorded_local": "2026-09-21T11:24",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-0f976df0ad01ee5a9374147d-1",
+      "date": "2026-09-22",
+      "recorded_local": "2026-09-22T10:52",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-0c44e1659dc2218ef2b3aa48-1",
+      "date": "2026-09-23",
+      "recorded_local": "2026-09-23T10:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-9c768197ce6c61a0fd2d6691-1",
+      "date": "2026-09-24",
+      "recorded_local": "2026-09-24T10:50",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Computers are fast; developers keep it interesting."
+    },
+    {
+      "id": "legacy-2d0b4d453d3dd7579c9e5b1c-1",
+      "date": "2026-09-25",
+      "recorded_local": "2026-09-25T11:11",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
+    },
+    {
+      "id": "legacy-681d741e5ffb5ce0a83b7c64-1",
+      "date": "2026-09-26",
+      "recorded_local": "2026-09-26T10:54",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I would love to change the world, but they won’t give me the source code."
+    },
+    {
+      "id": "legacy-47725693bd1382db343ab1b7-1",
+      "date": "2026-09-27",
+      "recorded_local": "2026-09-27T11:38",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-d7f2f750831d724e908b5fb7-1",
+      "date": "2026-09-28",
+      "recorded_local": "2026-09-28T12:17",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Weeks of coding can save you hours of planning."
+    },
+    {
+      "id": "legacy-324891b640228968e2ce4ae2-1",
+      "date": "2026-09-29",
+      "recorded_local": "2026-09-29T12:24",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Delivering reliable software and carefully managed technical surprises."
+    },
+    {
+      "id": "legacy-2ae8c79cbdc2d9be4eae496c-1",
+      "date": "2026-09-29",
+      "recorded_local": "2026-09-29T14:23",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Writing code that future developers will definitely understand. Probably."
+    },
+    {
+      "id": "legacy-007eb6e0981eaf4ca464feb5-1",
+      "date": "2026-09-30",
+      "recorded_local": "2026-09-30T12:05",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making software look easy since discovering Stack Overflow."
+    }
+  ]
+}

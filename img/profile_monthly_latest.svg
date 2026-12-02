@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="275" viewBox="0 0 820 275" role="img" aria-labelledby="title desc">
+<title id="title">PROFILE MONTHLY REPORT</title><desc id="desc">PROFILE MONTHLY REPORT</desc>
+<rect x="1" y="1" width="818" height="273" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
+<rect x="12" y="12" width="796" height="251" rx="12" fill="#18283c" opacity=".23"/>
+<g font-family="Arial,sans-serif">
+<text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">PROFILE MONTHLY REPORT</text>
+<text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">November 2026</text>
+<path d="M28 48 H792" stroke="#30363d"/>
+<rect x="28" y="62" width="248" height="73" rx="8" fill="#161e29"/>
+<text x="40" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">28/30</text>
+<text x="40" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Quote coverage</text>
+<rect x="286" y="62" width="248" height="73" rx="8" fill="#161e29"/>
+<text x="298" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">N/A</text>
+<text x="298" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Contributions</text>
+<rect x="544" y="62" width="248" height="73" rx="8" fill="#161e29"/>
+<text x="556" y="92" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">N/A</text>
+<text x="556" y="114" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Chaty hourly samples</text>
+<rect x="28" y="145" width="248" height="73" rx="8" fill="#161e29"/>
+<text x="40" y="175" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">194</text>
+<text x="40" y="197" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Completed run samples</text>
+<rect x="286" y="145" width="248" height="73" rx="8" fill="#161e29"/>
+<text x="298" y="175" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">N/A</text>
+<text x="298" y="197" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Project hourly samples</text>
+<rect x="544" y="145" width="248" height="73" rx="8" fill="#161e29"/>
+<text x="556" y="175" font-size="22" fill="#8bd9ff" font-weight="700" text-anchor="start">N/A</text>
+<text x="556" y="197" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Seasonal daily samples</text>
+<path d="M28 235 H792" stroke="#30363d"/>
+<text x="28" y="257" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">N/A = unavailable · samples are not views</text>
+<text x="792" y="257" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Full report &amp; archives</text>
+</g></svg>

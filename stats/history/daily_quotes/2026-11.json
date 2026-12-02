@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "module": "daily_quotes",
+  "month": "2026-11",
+  "events": [
+    {
+      "id": "legacy-91e4578ceae8fc41fcae96bb-1",
+      "date": "2026-11-01",
+      "recorded_local": "2026-11-01T11:53",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Engineering solutions with measurable results and immeasurable debugging sessions."
+    },
+    {
+      "id": "legacy-0e4333c35789f90fd8f9acf1-1",
+      "date": "2026-11-02",
+      "recorded_local": "2026-11-02T10:02",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making computers do things they were never explicitly asked to do."
+    },
+    {
+      "id": "legacy-615a1a28e2daffdf2c68e318-1",
+      "date": "2026-11-05",
+      "recorded_local": "2026-11-05T11:27",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Creating solutions, fixing problems, and occasionally creating new ones."
+    },
+    {
+      "id": "legacy-5ee8cc16f9da186dd3f843a0-1",
+      "date": "2026-11-06",
+      "recorded_local": "2026-11-06T14:42",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "My code has fewer bugs than my sleep schedule."
+    },
+    {
+      "id": "legacy-163a1a07b7eaf71b30b4d3ad-1",
+      "date": "2026-11-07",
+      "recorded_local": "2026-11-07T13:25",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "One commit at a time, one questionable decision at a time."
+    },
+    {
+      "id": "legacy-0d4703c7a463b0f3a63ae3ef-1",
+      "date": "2026-11-08",
+      "recorded_local": "2026-11-08T13:42",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making complex problems slightly more complicated before simplifying them."
+    },
+    {
+      "id": "legacy-b3965c10c0e91ce4dc827cd7-1",
+      "date": "2026-11-09",
+      "recorded_local": "2026-11-09T16:05",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning ‘just one small change’ into a three-day adventure."
+    },
+    {
+      "id": "legacy-01084bd32ca3b706c5630e6c-1",
+      "date": "2026-11-10",
+      "recorded_local": "2026-11-10T15:17",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making machines productive while questioning my own productivity."
+    },
+    {
+      "id": "legacy-5f9cda82def5d729cb5763cd-1",
+      "date": "2026-11-11",
+      "recorded_local": "2026-11-11T14:30",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Because apparently, computers need instructions for everything."
+    },
+    {
+      "id": "legacy-164fd21bd277c0d5d7eb4bf1-1",
+      "date": "2026-11-12",
+      "recorded_local": "2026-11-12T15:35",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Transforming business logic into maintainable code and manageable chaos."
+    },
+    {
+      "id": "legacy-da2296e801cd54c677f922bc-1",
+      "date": "2026-11-13",
+      "recorded_local": "2026-11-13T14:52",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "My code doesn't judge you. The linter does."
+    },
+    {
+      "id": "legacy-a88b3b40768c34e7fc4159d7-1",
+      "date": "2026-11-14",
+      "recorded_local": "2026-11-14T13:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Solving problems that would not exist without software."
+    },
+    {
+      "id": "legacy-013746853f3113b73d169be5-1",
+      "date": "2026-11-15",
+      "recorded_local": "2026-11-15T14:24",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Every bug is just an undocumented feature waiting for attention."
+    },
+    {
+      "id": "legacy-e296226ce73a739b7bf00817-1",
+      "date": "2026-11-16",
+      "recorded_local": "2026-11-16T15:43",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "My favorite programming language is whatever pays the bills."
+    },
+    {
+      "id": "legacy-d1df19eb4e0383a29e32192b-1",
+      "date": "2026-11-17",
+      "recorded_local": "2026-11-17T16:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Improving systems one pull request and one review comment at a time."
+    },
+    {
+      "id": "legacy-15e5adf8ec8c4140e88d23e1-1",
+      "date": "2026-11-18",
+      "recorded_local": "2026-11-18T16:02",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Clean code is temporary. Deadlines are forever."
+    },
+    {
+      "id": "legacy-71b46c61a6c4c8d2740870c4-1",
+      "date": "2026-11-19",
+      "recorded_local": "2026-11-19T16:12",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "A good developer knows the answer. A great developer knows where to look."
+    },
+    {
+      "id": "legacy-cac40a7c62e64f2df95576c4-1",
+      "date": "2026-11-20",
+      "recorded_local": "2026-11-20T15:51",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Professional software engineer, amateur fortune teller for production issues."
+    },
+    {
+      "id": "legacy-525344f424c5de1f63b1a8df-1",
+      "date": "2026-11-21",
+      "recorded_local": "2026-11-21T15:10",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Professional bug creator and part-time bug remover."
+    },
+    {
+      "id": "legacy-276f677f973cc162f5b4f97e-1",
+      "date": "2026-11-22",
+      "recorded_local": "2026-11-22T14:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Deploying software is easy. Explaining why it broke is the real feature."
+    },
+    {
+      "id": "legacy-ee48acd755cd2f16b908d136-1",
+      "date": "2026-11-23",
+      "recorded_local": "2026-11-23T18:18",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Focused on delivering quality software, preferably before production finds the bugs."
+    },
+    {
+      "id": "legacy-1ee2772ec5b602f135fd8d4a-1",
+      "date": "2026-11-24",
+      "recorded_local": "2026-11-24T17:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging is just detective work with worse lighting."
+    },
+    {
+      "id": "legacy-4d79f2ef19e858c257b4fba9-1",
+      "date": "2026-11-25",
+      "recorded_local": "2026-11-25T17:44",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "The code is clean. The Git history is classified."
+    },
+    {
+      "id": "legacy-0096fee99e2b83d18d3d470e-1",
+      "date": "2026-11-26",
+      "recorded_local": "2026-11-26T17:20",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Optimizing performance, maintainability, and the occasional existential crisis."
+    },
+    {
+      "id": "legacy-921b1321db9b599bf66cfc5f-1",
+      "date": "2026-11-27",
+      "recorded_local": "2026-11-27T17:05",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Deploying confidence, debugging reality."
+    },
+    {
+      "id": "legacy-1b75ecc5236c36813c3782b7-1",
+      "date": "2026-11-28",
+      "recorded_local": "2026-11-28T15:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I came for the code and stayed for the production incidents."
+    },
+    {
+      "id": "legacy-095ccac489fd3917f44b8f0b-1",
+      "date": "2026-11-29",
+      "recorded_local": "2026-11-29T15:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Building the future, one error message at a time."
+    },
+    {
+      "id": "legacy-670e81baccc8b3ff4c764827-1",
+      "date": "2026-11-30",
+      "recorded_local": "2026-11-30T19:17",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Writing code today that future me will pretend not to recognize."
+    }
+  ]
+}

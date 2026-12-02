@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "module": "daily_quotes",
+  "month": "2026-10",
+  "events": [
+    {
+      "id": "legacy-661bec8375e5e97f56109413-1",
+      "date": "2026-10-01",
+      "recorded_local": "2026-10-01T12:33",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Building tomorrow's legacy code today."
+    },
+    {
+      "id": "legacy-25e6422a430841dedfc33e67-1",
+      "date": "2026-10-02",
+      "recorded_local": "2026-10-02T12:08",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning complex requirements into simple interfaces and complicated Git histories."
+    },
+    {
+      "id": "legacy-5c352a7b85a2e147c28f15af-1",
+      "date": "2026-10-03",
+      "recorded_local": "2026-10-03T11:30",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Software development: where ‘almost finished’ is a perfectly valid status."
+    },
+    {
+      "id": "legacy-2b8b03f66bd6bc42cc8e4cc8-1",
+      "date": "2026-10-04",
+      "recorded_local": "2026-10-04T12:17",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Keeping production alive with code and positive thinking."
+    },
+    {
+      "id": "legacy-7e5d40a7ede52f70bdbf2197-1",
+      "date": "2026-10-05",
+      "recorded_local": "2026-10-05T12:57",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making APIs talk to each other so humans don't have to."
+    },
+    {
+      "id": "legacy-3063304daecd040fd42bcbaa-1",
+      "date": "2026-10-06",
+      "recorded_local": "2026-10-06T12:53",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Building software that works, scales, and occasionally behaves as documented."
+    },
+    {
+      "id": "legacy-53b48e653a512e9d40541917-1",
+      "date": "2026-10-07",
+      "recorded_local": "2026-10-07T12:40",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning caffeine, documentation, and questionable ideas into software."
+    },
+    {
+      "id": "legacy-958d74a4735668fad85657e4-1",
+      "date": "2026-10-08",
+      "recorded_local": "2026-10-08T13:00",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "I don't always write bugs, but when I do, they're in production."
+    },
+    {
+      "id": "legacy-c2391da4d2e9c6491cc7e25f-1",
+      "date": "2026-10-09",
+      "recorded_local": "2026-10-09T13:00",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Committed to clean code, reliable systems, and reasonably timed coffee breaks."
+    },
+    {
+      "id": "legacy-fd100a5949883656376ab861-1",
+      "date": "2026-10-10",
+      "recorded_local": "2026-10-10T12:13",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: because the code refuses to explain itself."
+    },
+    {
+      "id": "legacy-a91cfaff98ac040f87a602ff-1",
+      "date": "2026-10-11",
+      "recorded_local": "2026-10-11T12:25",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning vague requirements into very precise technical problems."
+    },
+    {
+      "id": "legacy-ce0d0758839a8a7847cb388d-1",
+      "date": "2026-10-12",
+      "recorded_local": "2026-10-12T13:26",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Building systems robust enough to survive their users."
+    },
+    {
+      "id": "legacy-cec6ec36bcd5d353a6591b2c-1",
+      "date": "2026-10-13",
+      "recorded_local": "2026-10-13T13:15",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "One does not simply deploy without checking the logs."
+    },
+    {
+      "id": "legacy-6fbae5c5b78583bfcc07be21-1",
+      "date": "2026-10-14",
+      "recorded_local": "2026-10-14T11:07",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Writing software with confidence, deploying it with caution."
+    },
+    {
+      "id": "legacy-ac444b14a7b9f73117d648b2-1",
+      "date": "2026-10-15",
+      "recorded_local": "2026-10-15T10:40",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "If it compiles, it's a promising start."
+    },
+    {
+      "id": "legacy-633a5f11cba665dad940bdce-1",
+      "date": "2026-10-16",
+      "recorded_local": "2026-10-16T10:35",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Some call it technical debt. I call it future employment."
+    },
+    {
+      "id": "legacy-2fae319d79d7dc4f1cb4d288-1",
+      "date": "2026-10-17",
+      "recorded_local": "2026-10-17T10:07",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning requirements into features and features into maintenance tasks."
+    },
+    {
+      "id": "legacy-7d4917f9221f07cc0e72ff68-1",
+      "date": "2026-10-18",
+      "recorded_local": "2026-10-18T10:23",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "The fastest way to find a bug is to announce that everything works."
+    },
+    {
+      "id": "legacy-09047682be63e61b7e77fbf0-1",
+      "date": "2026-10-19",
+      "recorded_local": "2026-10-19T11:24",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Building the future, one error message at a time."
+    },
+    {
+      "id": "legacy-e0e286c187a844d1aef6fe76-1",
+      "date": "2026-10-20",
+      "recorded_local": "2026-10-20T10:59",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Writing elegant solutions to problems created by previous elegant solutions."
+    },
+    {
+      "id": "legacy-9cb3ac28900b1ec16dbbb220-1",
+      "date": "2026-10-21",
+      "recorded_local": "2026-10-21T10:58",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Refactoring yesterday's genius into today's technical debt."
+    },
+    {
+      "id": "legacy-493607b323161623a0fca439-1",
+      "date": "2026-10-22",
+      "recorded_local": "2026-10-22T11:00",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Writing code today that future me will pretend not to recognize."
+    },
+    {
+      "id": "legacy-3d7cc1de404726f21edcd98e-1",
+      "date": "2026-10-23",
+      "recorded_local": "2026-10-23T10:55",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Code first, documentation when the guilt becomes unbearable."
+    },
+    {
+      "id": "legacy-d4d243d6b3526e32db2a3786-1",
+      "date": "2026-10-24",
+      "recorded_local": "2026-10-24T10:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Code, test, deploy, question every life choice."
+    },
+    {
+      "id": "legacy-8cede26f787a8ac6f21b412c-1",
+      "date": "2026-10-25",
+      "recorded_local": "2026-10-25T09:48",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Keeping the semicolons aligned and the deadlines slightly less so."
+    },
+    {
+      "id": "legacy-976d7625df6c881051996386-1",
+      "date": "2026-10-26",
+      "recorded_local": "2026-10-26T10:28",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine — now let's make it work everywhere."
+    },
+    {
+      "id": "legacy-1df9d1c85287ef7aad221e47-1",
+      "date": "2026-10-27",
+      "recorded_local": "2026-10-27T10:25",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Building features nobody knew they needed until yesterday."
+    },
+    {
+      "id": "legacy-68dcc28fac66da62a7908d4a-1",
+      "date": "2026-10-28",
+      "recorded_local": "2026-10-28T11:07",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning business requirements into surprisingly specific error messages."
+    },
+    {
+      "id": "legacy-2de1ee7b12dcb3ade882555e-1",
+      "date": "2026-10-29",
+      "recorded_local": "2026-10-29T11:32",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Keeping production stable through skill, testing, and suspicious amounts of luck."
+    },
+    {
+      "id": "legacy-6ea26969e7654fc150cbc30d-1",
+      "date": "2026-10-30",
+      "recorded_local": "2026-10-30T11:32",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning coffee into scalable solutions since the first compile."
+    },
+    {
+      "id": "legacy-45a71b45d3c780db140d7a5e-1",
+      "date": "2026-10-31",
+      "recorded_local": "2026-10-31T11:01",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Professional problem solver, occasional problem generator."
+    }
+  ]
+}
