@@ -31,7 +31,8 @@ I enjoy building, understanding systems, and improving them step by step.
  ---
 
 📝 **Daily thought**
-> My favorite programming language is whatever pays the bills.
+
+![Daily thought](./img/daily_quote.svg)
 
 ---
 
