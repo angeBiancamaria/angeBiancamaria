@@ -234,8 +234,7 @@ jobs:
 
       - name: Update README
         run: |
-          QUOTE=$(cat stats/quote.txt)
-          sed -i "/📝 \*\*Daily thought\*\*/,/^$/ s|> .*|> $QUOTE|" README.md
+          python3 scripts/daily_quote.py
 
           python3 - <<'PY'
           from pathlib import Path
@@ -273,7 +272,7 @@ jobs:
           git add README.md
           git add stats/quotes_history.txt stats/quotes_stats.txt
           git add stats/delay_log.txt stats/top_quotes.txt
-          git add img/top_quotes.svg
+          git add img/top_quotes.svg img/daily_quote.svg
 
       
           # Créer un commit uniquement si des fichiers ont changé
