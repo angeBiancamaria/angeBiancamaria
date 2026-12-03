@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 232,
+    "quotes": 233,
     "chaty": 1,
     "featured_projects": 0,
     "seasonal": 1,
@@ -36,6 +36,7 @@
         "First, solve the problem. Then, write the code.": 12,
         "If it compiles, ship it.": 12,
         "Building the future, one error message at a time.": 2,
+        "Keeping production alive with code and positive thinking.": 2,
         "My favorite programming language is whatever pays the bills.": 2,
         "Writing code today that future me will pretend not to recognize.": 2,
         "A good developer knows the answer. A great developer knows where to look.": 1,
@@ -62,7 +63,6 @@
         "If it compiles, it's a promising start.": 1,
         "Improving systems one pull request and one review comment at a time.": 1,
         "It works on my machine — now let's make it work everywhere.": 1,
-        "Keeping production alive with code and positive thinking.": 1,
         "Keeping production stable through skill, testing, and suspicious amounts of luck.": 1,
         "Keeping the semicolons aligned and the deadlines slightly less so.": 1,
         "Making APIs talk to each other so humans don't have to.": 1,

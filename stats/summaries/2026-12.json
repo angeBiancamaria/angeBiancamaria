@@ -2,18 +2,24 @@
   "schema": 1,
   "month": "2026-12",
   "quotes": {
-    "published": 1,
-    "days": 1,
+    "published": 2,
+    "days": 2,
     "top": {
+      "Keeping production alive with code and positive thinking.": 1,
       "My favorite programming language is whatever pays the bills.": 1
     }
   },
   "quote_delays": {
-    "recorded": 1,
+    "recorded": 2,
     "legacy_negative_excluded": 0,
-    "worst_minutes": 0,
-    "average_minutes": 0.0,
+    "worst_minutes": 384,
+    "average_minutes": 192.0,
     "top_delays": [
+      {
+        "date": "2026-12-03",
+        "recorded_local": "2026-12-03T13:41",
+        "minutes": 384
+      },
       {
         "date": "2026-12-02",
         "recorded_local": "2026-12-02T02:07",
