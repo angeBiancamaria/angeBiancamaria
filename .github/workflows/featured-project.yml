@@ -1,7 +1,7 @@
 name: Featured Project
 on:
   schedule:
-    - cron: '37 * * * *'
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
