@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 232,
-    "chaty": 0,
+    "chaty": 1,
     "featured_projects": 0,
     "seasonal": 1,
     "workflow_runs": 219
@@ -98,8 +98,12 @@
       }
     },
     "chaty": {
-      "variants": {},
-      "quotes": {}
+      "variants": {
+        "normal": 1
+      },
+      "quotes": {
+        "Snow problem. Probably.": 1
+      }
     },
     "featured_projects": {
       "repositories": {}

@@ -22,9 +22,13 @@
     ]
   },
   "chaty": {
-    "observed_slots": 0,
-    "variants": {},
-    "quotes": {}
+    "observed_slots": 1,
+    "variants": {
+      "normal": 1
+    },
+    "quotes": {
+      "Snow problem. Probably.": 1
+    }
   },
   "featured_projects": {
     "observed_slots": 0,
@@ -37,15 +41,46 @@
     }
   },
   "developer": {
-    "sampled_days": 0,
+    "sampled_days": 1,
     "month_end_streak": null,
     "month_end_streak_lower_bound": false,
-    "latest_snapshot": null,
-    "calendar_days_verified": 1,
-    "daily_contributions": {
-      "2026-12-01": 1
+    "latest_snapshot": {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "verified_at": "2026-12-03T11:21:24.069329+00:00",
+      "public_repositories": 7,
+      "stars": 1,
+      "xp": 160,
+      "current_streak": 242,
+      "longest_streak_365d": 242,
+      "contributions_365d": 380,
+      "calendar_verified_at": "2026-12-03T11:21:24.069331+00:00",
+      "cached_language_bytes": {
+        "Python": 49512,
+        "JavaScript": 112077,
+        "CSS": 173025,
+        "Rust": 717,
+        "HTML": 55606,
+        "PHP": 210625,
+        "Hack": 9478,
+        "Shell": 329,
+        "Batchfile": 128,
+        "mcfunction": 2769
+      },
+      "rendered_achievements": [
+        "FIRST REPO",
+        "FIRST STAR",
+        "ACTIVE MONTH",
+        "POLYGLOT",
+        "UNSTOPPABLE"
+      ]
     },
-    "contributions_on_verified_days": 1
+    "calendar_days_verified": 2,
+    "daily_contributions": {
+      "2026-12-01": 1,
+      "2026-12-02": 17
+    },
+    "contributions_on_verified_days": 18
   },
   "workflow_runs": {
     "sampled_completed_runs": 21,

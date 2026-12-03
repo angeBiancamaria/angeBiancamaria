@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "module": "chaty",
+  "month": "2026-12",
+  "events": [
+    {
+      "id": "2026-12-03T11",
+      "date": "2026-12-03",
+      "observed_at": "2026-12-03T12:21+01:00",
+      "theme": "winter",
+      "variant": "normal",
+      "quote": "Snow problem. Probably."
+    }
+  ]
+}
