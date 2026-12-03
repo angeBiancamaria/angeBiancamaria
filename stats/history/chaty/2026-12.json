@@ -10,6 +10,14 @@
       "theme": "winter",
       "variant": "normal",
       "quote": "Snow problem. Probably."
+    },
+    {
+      "id": "2026-12-03T18",
+      "date": "2026-12-03",
+      "observed_at": "2026-12-03T19:09+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "My pillow has priority."
     }
   ]
 }

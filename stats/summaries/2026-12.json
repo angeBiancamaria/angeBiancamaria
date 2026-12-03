@@ -28,11 +28,13 @@
     ]
   },
   "chaty": {
-    "observed_slots": 1,
+    "observed_slots": 2,
     "variants": {
-      "normal": 1
+      "normal": 1,
+      "sleepy": 1
     },
     "quotes": {
+      "My pillow has priority.": 1,
       "Snow problem. Probably.": 1
     }
   },
