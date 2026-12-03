@@ -31,8 +31,10 @@
     "repositories": {}
   },
   "seasonal": {
-    "observed_days": 0,
-    "themes": {}
+    "observed_days": 1,
+    "themes": {
+      "winter": 1
+    }
   },
   "developer": {
     "sampled_days": 0,
