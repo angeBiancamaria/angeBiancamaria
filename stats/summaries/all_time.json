@@ -18,7 +18,7 @@
   "recorded_totals": {
     "quotes": 234,
     "chaty": 6,
-    "featured_projects": 2,
+    "featured_projects": 3,
     "seasonal": 2,
     "workflow_runs": 237
   },
@@ -112,6 +112,7 @@
     },
     "featured_projects": {
       "repositories": {
+        "DnD-world": 1,
         "bde-aflokkat": 1,
         "e2c-store": 1
       }
