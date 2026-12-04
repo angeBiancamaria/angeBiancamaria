@@ -46,8 +46,9 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 1,
+    "observed_slots": 2,
     "repositories": {
+      "bde-aflokkat": 1,
       "e2c-store": 1
     }
   },

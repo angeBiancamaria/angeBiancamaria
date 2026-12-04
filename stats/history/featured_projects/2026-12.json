@@ -8,6 +8,12 @@
       "date": "2026-12-04",
       "observed_at": "2026-12-04T07:59+01:00",
       "repository": "e2c-store"
+    },
+    {
+      "id": "2026-12-04T16",
+      "date": "2026-12-04",
+      "observed_at": "2026-12-04T17:08+01:00",
+      "repository": "bde-aflokkat"
     }
   ]
 }
