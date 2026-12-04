@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-04T07:47:40.033989+00:00",
-  "last_fresh_repos_at": "2026-12-04T07:47:40.034006+00:00",
-  "last_fresh_calendar_at": "2026-12-04T07:47:40.034008+00:00",
+  "last_checked_at": "2026-12-04T13:53:32.957510+00:00",
+  "last_fresh_repos_at": "2026-12-04T13:53:32.957527+00:00",
+  "last_fresh_calendar_at": "2026-12-04T13:53:32.957529+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-04T06:59:05Z",
+      "pushed_at": "2026-12-04T08:39:27Z",
       "stargazers_count": 1
     },
     {
@@ -45,8 +45,20 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-04T13:53:23Z",
+      "updated_at": "2026-12-04T13:53:25Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-04T08:39:20Z",
+      "updated_at": "2026-12-04T08:39:30Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-04T07:47:27Z",
-      "updated_at": "2026-12-04T07:47:30Z"
+      "updated_at": "2026-12-04T07:47:44Z"
     },
     {
       "status": "completed",
@@ -629,18 +641,6 @@
       "conclusion": "success",
       "run_started_at": "2026-11-22T19:42:59Z",
       "updated_at": "2026-11-22T19:43:08Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-22T19:41:11Z",
-      "updated_at": "2026-11-22T19:41:22Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-22T19:38:40Z",
-      "updated_at": "2026-11-22T19:38:50Z"
     }
   ],
   "pushes": [
@@ -788,16 +788,6 @@
       "2026-11-03",
       0,
       "angeBiancamaria/supermarket-receipt-api"
-    ],
-    [
-      "2026-11-02",
-      0,
-      "angeBiancamaria/angeBiancamaria"
-    ],
-    [
-      "2026-11-02",
-      0,
-      "angeBiancamaria/angeBiancamaria"
     ]
   ],
   "languages": {
@@ -1177,6 +1167,6 @@
     "2026-12-01": 1,
     "2026-12-02": 17,
     "2026-12-03": 4,
-    "2026-12-04": 0
+    "2026-12-04": 1
   }
 }
