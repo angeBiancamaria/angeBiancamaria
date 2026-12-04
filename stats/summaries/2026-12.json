@@ -39,8 +39,10 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 0,
-    "repositories": {}
+    "observed_slots": 1,
+    "repositories": {
+      "e2c-store": 1
+    }
   },
   "seasonal": {
     "observed_days": 2,

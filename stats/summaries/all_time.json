@@ -18,7 +18,7 @@
   "recorded_totals": {
     "quotes": 233,
     "chaty": 2,
-    "featured_projects": 0,
+    "featured_projects": 1,
     "seasonal": 2,
     "workflow_runs": 228
   },
@@ -108,7 +108,9 @@
       }
     },
     "featured_projects": {
-      "repositories": {}
+      "repositories": {
+        "e2c-store": 1
+      }
     },
     "seasonal": {
       "themes": {
