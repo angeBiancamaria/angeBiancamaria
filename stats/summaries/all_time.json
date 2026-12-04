@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 233,
+    "quotes": 234,
     "chaty": 3,
     "featured_projects": 1,
     "seasonal": 2,
@@ -36,6 +36,7 @@
         "First, solve the problem. Then, write the code.": 12,
         "If it compiles, ship it.": 12,
         "Building the future, one error message at a time.": 2,
+        "Engineering solutions with measurable results and immeasurable debugging sessions.": 2,
         "Keeping production alive with code and positive thinking.": 2,
         "My favorite programming language is whatever pays the bills.": 2,
         "Writing code today that future me will pretend not to recognize.": 2,
@@ -55,7 +56,6 @@
         "Delivering reliable software and carefully managed technical surprises.": 1,
         "Deploying confidence, debugging reality.": 1,
         "Deploying software is easy. Explaining why it broke is the real feature.": 1,
-        "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
         "Every bug is just an undocumented feature waiting for attention.": 1,
         "Focused on delivering quality software, preferably before production finds the bugs.": 1,
         "I came for the code and stayed for the production incidents.": 1,

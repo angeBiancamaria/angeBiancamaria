@@ -2,23 +2,29 @@
   "schema": 1,
   "month": "2026-12",
   "quotes": {
-    "published": 2,
-    "days": 2,
+    "published": 3,
+    "days": 3,
     "top": {
+      "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
       "Keeping production alive with code and positive thinking.": 1,
       "My favorite programming language is whatever pays the bills.": 1
     }
   },
   "quote_delays": {
-    "recorded": 2,
+    "recorded": 3,
     "legacy_negative_excluded": 0,
     "worst_minutes": 384,
-    "average_minutes": 192.0,
+    "average_minutes": 175.3,
     "top_delays": [
       {
         "date": "2026-12-03",
         "recorded_local": "2026-12-03T13:41",
         "minutes": 384
+      },
+      {
+        "date": "2026-12-04",
+        "recorded_local": "2026-12-04T09:39",
+        "minutes": 142
       },
       {
         "date": "2026-12-02",
