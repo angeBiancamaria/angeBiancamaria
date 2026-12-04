@@ -18,6 +18,14 @@
       "theme": "winter",
       "variant": "sleepy",
       "quote": "My pillow has priority."
+    },
+    {
+      "id": "2026-12-04T07",
+      "date": "2026-12-04",
+      "observed_at": "2026-12-04T08:47+01:00",
+      "theme": "winter",
+      "variant": "normal",
+      "quote": "Cold hands, sinister plans."
     }
   ]
 }

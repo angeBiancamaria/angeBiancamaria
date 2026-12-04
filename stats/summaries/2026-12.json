@@ -28,12 +28,13 @@
     ]
   },
   "chaty": {
-    "observed_slots": 2,
+    "observed_slots": 3,
     "variants": {
-      "normal": 1,
+      "normal": 2,
       "sleepy": 1
     },
     "quotes": {
+      "Cold hands, sinister plans.": 1,
       "My pillow has priority.": 1,
       "Snow problem. Probably.": 1
     }
@@ -51,20 +52,20 @@
     }
   },
   "developer": {
-    "sampled_days": 1,
+    "sampled_days": 2,
     "month_end_streak": null,
     "month_end_streak_lower_bound": false,
     "latest_snapshot": {
-      "id": "2026-12-03",
-      "date": "2026-12-03",
-      "verified_at": "2026-12-03T11:21:24.069329+00:00",
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "verified_at": "2026-12-04T07:47:40.034006+00:00",
       "public_repositories": 7,
       "stars": 1,
-      "xp": 160,
+      "xp": 155,
       "current_streak": 242,
       "longest_streak_365d": 242,
-      "contributions_365d": 380,
-      "calendar_verified_at": "2026-12-03T11:21:24.069331+00:00",
+      "contributions_365d": 382,
+      "calendar_verified_at": "2026-12-04T07:47:40.034008+00:00",
       "cached_language_bytes": {
         "Python": 49512,
         "JavaScript": 112077,
@@ -85,12 +86,13 @@
         "UNSTOPPABLE"
       ]
     },
-    "calendar_days_verified": 2,
+    "calendar_days_verified": 3,
     "daily_contributions": {
       "2026-12-01": 1,
-      "2026-12-02": 17
+      "2026-12-02": 17,
+      "2026-12-03": 4
     },
-    "contributions_on_verified_days": 18
+    "contributions_on_verified_days": 22
   },
   "workflow_runs": {
     "sampled_completed_runs": 30,
