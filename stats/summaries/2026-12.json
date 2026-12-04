@@ -43,9 +43,9 @@
     "repositories": {}
   },
   "seasonal": {
-    "observed_days": 1,
+    "observed_days": 2,
     "themes": {
-      "winter": 1
+      "winter": 2
     }
   },
   "developer": {
