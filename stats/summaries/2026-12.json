@@ -34,15 +34,16 @@
     ]
   },
   "chaty": {
-    "observed_slots": 5,
+    "observed_slots": 6,
     "variants": {
       "normal": 3,
-      "sleepy": 2
+      "sleepy": 3
     },
     "quotes": {
       "Cold hands, sinister plans.": 2,
       "My pillow has priority.": 1,
       "Snow problem. Probably.": 1,
+      "The moon approved my leave.": 1,
       "Wake me for the plot twist.": 1
     }
   },
