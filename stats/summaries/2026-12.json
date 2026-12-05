@@ -51,10 +51,10 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 4,
+    "observed_slots": 5,
     "repositories": {
+      "DnD-world": 2,
       "e2c-store": 2,
-      "DnD-world": 1,
       "bde-aflokkat": 1
     }
   },
