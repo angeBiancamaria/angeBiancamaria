@@ -35,15 +35,17 @@
     ]
   },
   "chaty": {
-    "observed_slots": 6,
+    "observed_slots": 7,
     "variants": {
       "normal": 3,
-      "sleepy": 3
+      "sleepy": 3,
+      "reader": 1
     },
     "quotes": {
       "Cold hands, sinister plans.": 2,
       "My pillow has priority.": 1,
       "Snow problem. Probably.": 1,
+      "The clues point to a bug.": 1,
       "The moon approved my leave.": 1,
       "Wake me for the plot twist.": 1
     }
@@ -63,20 +65,20 @@
     }
   },
   "developer": {
-    "sampled_days": 2,
+    "sampled_days": 3,
     "month_end_streak": null,
     "month_end_streak_lower_bound": false,
     "latest_snapshot": {
-      "id": "2026-12-04",
-      "date": "2026-12-04",
-      "verified_at": "2026-12-04T13:53:32.957527+00:00",
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "verified_at": "2026-12-05T07:29:10.693652+00:00",
       "public_repositories": 7,
       "stars": 1,
       "xp": 155,
-      "current_streak": 243,
-      "longest_streak_365d": 243,
-      "contributions_365d": 383,
-      "calendar_verified_at": "2026-12-04T13:53:32.957529+00:00",
+      "current_streak": 244,
+      "longest_streak_365d": 244,
+      "contributions_365d": 385,
+      "calendar_verified_at": "2026-12-05T07:29:10.693656+00:00",
       "cached_language_bytes": {
         "Python": 49512,
         "JavaScript": 112077,
@@ -97,13 +99,14 @@
         "UNSTOPPABLE"
       ]
     },
-    "calendar_days_verified": 3,
+    "calendar_days_verified": 4,
     "daily_contributions": {
       "2026-12-01": 1,
       "2026-12-02": 17,
-      "2026-12-03": 4
+      "2026-12-03": 4,
+      "2026-12-04": 2
     },
-    "contributions_on_verified_days": 22
+    "contributions_on_verified_days": 24
   },
   "workflow_runs": {
     "sampled_completed_runs": 39,

@@ -1,10 +1,10 @@
 {
   "theme": "winter",
   "public_repos": 7,
-  "sampled_public_events": 29,
+  "sampled_public_events": 31,
   "api_error_count": 0,
-  "variant": "sleepy",
-  "quote": "The moon approved my leave.",
+  "variant": "reader",
+  "quote": "The clues point to a bug.",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -13,6 +13,6 @@
     "UNSTOPPABLE"
   ],
   "local_date": "2026-12-05",
-  "data_last_checked_at": "2026-12-04T13:53:32.957529+00:00",
-  "generated_at": "2026-12-04T23:15:14.903031+00:00"
+  "data_last_checked_at": "2026-12-05T07:29:10.693656+00:00",
+  "generated_at": "2026-12-05T07:29:10.702854+00:00"
 }

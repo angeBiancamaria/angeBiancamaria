@@ -50,6 +50,14 @@
       "theme": "winter",
       "variant": "sleepy",
       "quote": "The moon approved my leave."
+    },
+    {
+      "id": "2026-12-05T07",
+      "date": "2026-12-05",
+      "observed_at": "2026-12-05T08:29+01:00",
+      "theme": "winter",
+      "variant": "reader",
+      "quote": "The clues point to a bug."
     }
   ]
 }
