@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 234,
+    "quotes": 235,
     "chaty": 6,
     "featured_projects": 3,
     "seasonal": 2,
@@ -39,6 +39,7 @@
         "Engineering solutions with measurable results and immeasurable debugging sessions.": 2,
         "Keeping production alive with code and positive thinking.": 2,
         "My favorite programming language is whatever pays the bills.": 2,
+        "Turning requirements into features and features into maintenance tasks.": 2,
         "Writing code today that future me will pretend not to recognize.": 2,
         "A good developer knows the answer. A great developer knows where to look.": 1,
         "Because apparently, computers need instructions for everything.": 1,
@@ -89,7 +90,6 @@
         "Turning caffeine, documentation, and questionable ideas into software.": 1,
         "Turning coffee into scalable solutions since the first compile.": 1,
         "Turning complex requirements into simple interfaces and complicated Git histories.": 1,
-        "Turning requirements into features and features into maintenance tasks.": 1,
         "Turning vague requirements into very precise technical problems.": 1,
         "Turning ‘just one small change’ into a three-day adventure.": 1,
         "Writing code that future developers will definitely understand. Probably.": 1,

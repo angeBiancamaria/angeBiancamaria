@@ -2,12 +2,13 @@
   "schema": 1,
   "month": "2026-12",
   "quotes": {
-    "published": 3,
-    "days": 3,
+    "published": 4,
+    "days": 4,
     "top": {
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
       "Keeping production alive with code and positive thinking.": 1,
-      "My favorite programming language is whatever pays the bills.": 1
+      "My favorite programming language is whatever pays the bills.": 1,
+      "Turning requirements into features and features into maintenance tasks.": 1
     }
   },
   "quote_delays": {
