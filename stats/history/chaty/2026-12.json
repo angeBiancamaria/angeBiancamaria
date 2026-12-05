@@ -66,6 +66,14 @@
       "theme": "winter",
       "variant": "reader",
       "quote": "The clues point to a bug."
+    },
+    {
+      "id": "2026-12-05T17",
+      "date": "2026-12-05",
+      "observed_at": "2026-12-05T18:04+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "The moon approved my leave."
     }
   ]
 }
