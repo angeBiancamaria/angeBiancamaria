@@ -49,11 +49,11 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 3,
+    "observed_slots": 4,
     "repositories": {
+      "e2c-store": 2,
       "DnD-world": 1,
-      "bde-aflokkat": 1,
-      "e2c-store": 1
+      "bde-aflokkat": 1
     }
   },
   "seasonal": {
