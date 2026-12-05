@@ -82,6 +82,14 @@
       "theme": "winter",
       "variant": "sleepy",
       "quote": "The moon approved my leave."
+    },
+    {
+      "id": "2026-12-05T23",
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T00:09+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "Do not merge before coffee."
     }
   ]
 }
