@@ -2,9 +2,10 @@
   "schema": 1,
   "month": "2026-12",
   "quotes": {
-    "published": 4,
-    "days": 4,
+    "published": 5,
+    "days": 5,
     "top": {
+      "Deploying software is easy. Explaining why it broke is the real feature.": 1,
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
       "Keeping production alive with code and positive thinking.": 1,
       "My favorite programming language is whatever pays the bills.": 1,

@@ -34,6 +34,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Turning requirements into features and features into maintenance tasks."
+    },
+    {
+      "id": "legacy-6e22cb8f3884fad396e330be-1",
+      "date": "2026-12-06",
+      "recorded_local": "2026-12-06T01:10",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Deploying software is easy. Explaining why it broke is the real feature."
     }
   ]
 }
