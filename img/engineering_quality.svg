@@ -1,27 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="250" viewBox="0 0 820 250" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="270" viewBox="0 0 820 270" role="img" aria-labelledby="title desc">
 <title id="title">ENGINEERING QUALITY</title><desc id="desc">ENGINEERING QUALITY</desc>
-<rect x="1" y="1" width="818" height="248" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
-<rect x="12" y="12" width="796" height="226" rx="12" fill="#18283c" opacity=".23"/>
+<rect x="1" y="1" width="818" height="268" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
+<rect x="12" y="12" width="796" height="246" rx="12" fill="#18283c" opacity=".23"/>
 <g font-family="Arial,sans-serif">
 <text x="28" y="33" font-size="14" fill="#8bd9ff" font-weight="700" text-anchor="start">ENGINEERING QUALITY</text>
 <text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">Python · profile repository</text>
 <path d="M28 48 H792" stroke="#30363d"/>
 <rect x="28" y="63" width="248" height="112" rx="8" fill="#161e29"/>
 <text x="41" y="87" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Tests passed</text>
-<text x="41" y="125" font-size="29" fill="#7ee787" font-weight="700" text-anchor="start">49/49</text>
+<text x="41" y="125" font-size="29" fill="#7ee787" font-weight="700" text-anchor="start">70/70</text>
 <text x="41" y="151" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">0 failed · 0 skipped</text>
 <rect x="286" y="63" width="248" height="112" rx="8" fill="#161e29"/>
 <text x="299" y="87" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Line coverage</text>
-<text x="299" y="125" font-size="29" fill="#8bd9ff" font-weight="700" text-anchor="start">64.4%</text>
-<text x="299" y="151" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">1072/1665 statements</text>
+<text x="299" y="125" font-size="29" fill="#8bd9ff" font-weight="700" text-anchor="start">92.9%</text>
+<text x="299" y="151" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">1567/1686 statements</text>
 <rect x="299" y="160" width="222" height="5" rx="2" fill="#273445"/>
-<rect x="299" y="160" width="142.96800000000002" height="5" rx="2" fill="#8bd9ff"/>
+<rect x="299" y="160" width="206.23800000000003" height="5" rx="2" fill="#8bd9ff"/>
 <rect x="544" y="63" width="248" height="112" rx="8" fill="#161e29"/>
 <text x="557" y="87" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Ruff findings</text>
 <text x="557" y="125" font-size="29" fill="#7ee787" font-weight="700" text-anchor="start">0</text>
 <text x="557" y="151" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Selected correctness rules</text>
-<text x="28" y="192" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Coverage: scripts, in-process only · No overall quality grade</text>
-<path d="M28 210 H792" stroke="#30363d"/>
-<text x="28" y="232" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Measured 2026-12-06 18:14 UTC · addda5d</text>
-<text x="792" y="232" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Verified snapshot</text>
+<text x="28" y="192" font-size="12" fill="#8bd9ff" font-weight="400" text-anchor="start">Branch coverage: 80.2% · Line coverage target: 90%</text>
+<text x="28" y="213" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Coverage: scripts, in-process only · No overall quality grade</text>
+<path d="M28 230 H792" stroke="#30363d"/>
+<text x="28" y="252" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Measured 2026-12-06 18:33 UTC · 292087f</text>
+<text x="792" y="252" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Verified snapshot</text>
 </g></svg>

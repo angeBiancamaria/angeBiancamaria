@@ -28,6 +28,37 @@
         "findings": 0
       },
       "python": "3.12.16"
+    },
+    {
+      "id": "292087f47056e895be7cd97bcce67c22305e955a",
+      "date": "2026-12-06",
+      "schema": 1,
+      "source_sha": "292087f47056e895be7cd97bcce67c22305e955a",
+      "observed_at": "2026-12-06T18:33:05+00:00",
+      "tests": {
+        "total": 70,
+        "passed": 70,
+        "failed": 0,
+        "skipped": 0,
+        "expected_failures": 0,
+        "success": true
+      },
+      "coverage": {
+        "covered_lines": 1567,
+        "statements": 1686,
+        "percent": 92.9,
+        "branch": {
+          "covered": 459,
+          "total": 572,
+          "percent": 80.2
+        },
+        "scope": "scripts; in-process; excludes measurement driver"
+      },
+      "ruff": {
+        "rules": "E9,F63,F7,F82",
+        "findings": 0
+      },
+      "python": "3.12.16"
     }
   ]
 }

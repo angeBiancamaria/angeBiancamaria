@@ -4,6 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8BD9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+💻;mySQL+%7C+symphony+%7C+react;Creating+learning+and+building+things+that+matter;+Always+Creating+📖)](https://git.io/typing-svg)
 
+<!-- PROFILE_VIEWS_START -->
+<img src="https://komarev.com/ghpvc/?username=angeBiancamaria&amp;label=Profile+views&amp;style=flat&amp;color=8bd9ff" alt="Profile views (badge requests, not unique visitors)" />
+<!-- PROFILE_VIEWS_END -->
 </div>
 
 
@@ -159,13 +162,6 @@
 ## 📡 Profile Signals
 
 ![Engineering quality: measured tests, line coverage and selected lint findings](./img/engineering_quality.svg)
-
-<p align="center">
-  <img src="./img/profile_reach.svg" alt="Profile reach" height="58" />
-  <img height="30" src="https://komarev.com/ghpvc/?username=angeBiancamaria&amp;label=VIEWS&amp;style=for-the-badge&amp;color=8bd9ff" alt="Profile views counter (requests, not unique visitors)" />
-</p>
-
-<p align="center"><sub>Profile views are badge requests, not unique visitors.</sub></p>
 
 ---
 <!-- PROFILE_SIGNALS_END -->
