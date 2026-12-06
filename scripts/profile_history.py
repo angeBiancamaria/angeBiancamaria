@@ -11,7 +11,7 @@ import urllib.request, urllib.parse
 
 ROOT = Path(__file__).resolve().parents[1]
 PARIS = ZoneInfo('Europe/Paris')
-MODULES = ('daily_quotes','quote_delays','chaty','featured_projects','seasonal','developer','contributions','workflow_runs')
+MODULES = ('daily_quotes','quote_delays','chaty','featured_projects','seasonal','developer','contributions','workflow_runs','quality')
 MONTH = re.compile(r'\d{4}-(0[1-9]|1[0-2])\Z')
 
 
@@ -227,7 +227,8 @@ def summary(root, month):
     q=data['daily_quotes']; delays=data['quote_delays']; good=[r['delay_minutes'] for r in delays if r['usable']]
     dev=data['developer']; cal=data['contributions']; completed=[r for r in cal if r['complete_day']]; chaty=data['chaty']; featured=data['featured_projects']; season=data['seasonal']; runs=data['workflow_runs']
     end_streak, lower_bound=month_end_streak(root,month)
-    return {'month':month,'quotes':{'published':len(q),'days':len({r['date'] for r in q}),'top':histogram(r['quote'] for r in q)},'quote_delays':{'recorded':len(good),'legacy_negative_excluded':len(delays)-len(good),'worst_minutes':max(good,default=None),'average_minutes':round(sum(good)/len(good),1) if good else None,'top_delays':[{'date':r['date'],'recorded_local':r.get('recorded_local',r['date']),'minutes':r['delay_minutes']} for r in sorted((r for r in delays if r['usable']),key=lambda r:(-r['delay_minutes'],r['date']))[:5]]},'chaty':{'observed_slots':len(chaty),'variants':histogram(r['variant'] for r in chaty),'quotes':histogram(r['quote'] for r in chaty)},'featured_projects':{'observed_slots':len(featured),'repositories':histogram(r['repository'] for r in featured)},'seasonal':{'observed_days':len(season),'themes':histogram(r['theme'] for r in season)},'developer':{'sampled_days':len(dev),'month_end_streak':end_streak,'month_end_streak_lower_bound':lower_bound,'latest_snapshot':dev[-1] if dev else None,'calendar_days_verified':len(completed),'daily_contributions':{r['date']:r['count'] for r in completed},'contributions_on_verified_days':sum(r['count'] for r in completed) if completed else None},'workflow_runs':{'sampled_completed_runs':len(runs),'average_elapsed_seconds':round(sum(r['elapsed_seconds'] for r in runs if r['elapsed_seconds'] is not None)/sum(r['elapsed_seconds'] is not None for r in runs),1) if any(r['elapsed_seconds'] is not None for r in runs) else None,'conclusions':histogram(r['conclusion'] for r in runs),'by_workflow':{name:histogram(r['conclusion'] for r in runs if r['workflow']==name) for name in sorted({r['workflow'] for r in runs})}}}
+    quality=data['quality']; latest_quality=max(quality,key=lambda r:r['observed_at'],default=None)
+    return {'month':month,'quality':{'measurements':len(quality),'latest':latest_quality},'quotes':{'published':len(q),'days':len({r['date'] for r in q}),'top':histogram(r['quote'] for r in q)},'quote_delays':{'recorded':len(good),'legacy_negative_excluded':len(delays)-len(good),'worst_minutes':max(good,default=None),'average_minutes':round(sum(good)/len(good),1) if good else None,'top_delays':[{'date':r['date'],'recorded_local':r.get('recorded_local',r['date']),'minutes':r['delay_minutes']} for r in sorted((r for r in delays if r['usable']),key=lambda r:(-r['delay_minutes'],r['date']))[:5]]},'chaty':{'observed_slots':len(chaty),'variants':histogram(r['variant'] for r in chaty),'quotes':histogram(r['quote'] for r in chaty)},'featured_projects':{'observed_slots':len(featured),'repositories':histogram(r['repository'] for r in featured)},'seasonal':{'observed_days':len(season),'themes':histogram(r['theme'] for r in season)},'developer':{'sampled_days':len(dev),'month_end_streak':end_streak,'month_end_streak_lower_bound':lower_bound,'latest_snapshot':dev[-1] if dev else None,'calendar_days_verified':len(completed),'daily_contributions':{r['date']:r['count'] for r in completed},'contributions_on_verified_days':sum(r['count'] for r in completed) if completed else None},'workflow_runs':{'sampled_completed_runs':len(runs),'average_elapsed_seconds':round(sum(r['elapsed_seconds'] for r in runs if r['elapsed_seconds'] is not None)/sum(r['elapsed_seconds'] is not None for r in runs),1) if any(r['elapsed_seconds'] is not None for r in runs) else None,'conclusions':histogram(r['conclusion'] for r in runs),'by_workflow':{name:histogram(r['conclusion'] for r in runs if r['workflow']==name) for name in sorted({r['workflow'] for r in runs})}}}
 
 
 def summaries(root):
@@ -237,7 +238,7 @@ def summaries(root):
         value=summary(root,month);result.append(value);atomic(root/'stats/summaries'/(month+'.json'),{'schema':1,**value})
     # Aggregate only additive observations; never sum streaks, snapshots or rolling contribution totals.
     totals={}
-    for module, key in [('quotes','published'),('chaty','observed_slots'),('featured_projects','observed_slots'),('seasonal','observed_days'),('workflow_runs','sampled_completed_runs')]:totals[module]=sum(m[module][key] for m in result)
+    for module, key in [('quotes','published'),('chaty','observed_slots'),('featured_projects','observed_slots'),('seasonal','observed_days'),('workflow_runs','sampled_completed_runs'),('quality','measurements')]:totals[module]=sum(m[module][key] for m in result)
     distributions={}
     for module,key in [('quotes','top'),('chaty','variants'),('chaty','quotes'),('featured_projects','repositories'),('seasonal','themes'),('workflow_runs','conclusions')]:
         counts=Counter()

@@ -37,9 +37,27 @@ for attempt in 1 2 3; do
       python3 scripts/featured_project.py
       git add -- README.md img/featured_project.svg stats/featured_project_cache.json
       message='chore: rotate featured project';;
+    quality)
+      : "${QUALITY_INPUT:?measurement file required}" "${QUALITY_SHA:?tested commit required}"
+      if ! git merge-base --is-ancestor "$QUALITY_SHA" HEAD || ! git diff --quiet "$QUALITY_SHA" HEAD -- scripts tests config .github/workflows; then
+        echo 'Source changed since measurement; newer CI run must publish its own result.'; exit 0
+      fi
+      python3 - "$QUALITY_INPUT" "$QUALITY_SHA" <<'PYCODE'
+import json,sys
+with open(sys.argv[1], encoding='utf-8') as f: data=json.load(f)
+if data['source_sha'] != sys.argv[2]: raise SystemExit('Measurement SHA mismatch')
+PYCODE
+      python3 scripts/profile_signals.py publish --input "$QUALITY_INPUT"
+      git add -- README.md stats/quality_latest.json img/engineering_quality.svg img/profile_reach.svg
+      message='chore: publish measured engineering quality';;
     *) echo "Unknown mode: $mode" >&2; exit 2;;
   esac
-  python3 scripts/profile_history.py "$mode"
+  if [[ "$mode" != quality ]]; then python3 scripts/profile_history.py "$mode"; fi
+  if [[ "$mode" == seasonal ]]; then
+    for path in img/engineering_quality.svg img/profile_reach.svg; do
+      [[ ! -f "$path" ]] || git add -- "$path"
+    done
+  fi
   if [[ "$mode" == monthly ]]; then
     python3 scripts/profile_report.py --monthly
   elif [[ "$mode" == seasonal || "$mode" == quote ]]; then

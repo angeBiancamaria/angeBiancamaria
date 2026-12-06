@@ -70,6 +70,12 @@ def full(data,theme,previous=None):
     metrics('Automation health',[(str(total) if total else 'N/A','Completed attempts sampled'),(f'{100*success/total:.1f}%' if total else 'N/A','Observed success rate'),(f"{a['average_elapsed_seconds']} s" if a.get('average_elapsed_seconds') is not None else 'N/A','Average elapsed time')])
     sections.append(('workflows','Workflow outcomes',a['by_workflow']))
     bars('Seasonal themes',list(s['themes'].items()),f"{s['observed_days']} observed days")
+    quality=data.get('quality',{}); measured=quality.get('latest')
+    if measured:
+        t=measured['tests']; coverage=measured['coverage']; lint=measured['ruff']
+        metrics('Engineering quality (latest measured commit)',[(f"{t['passed']}/{t['total']}",'Tests passed'),(f"{coverage['percent']:.1f}%",'In-process line coverage'),(value_or_missing(lint['findings']),'Selected Ruff findings')])
+        notes('Quality measurement scope',[f"{quality['measurements']} measured commits · latest {measured['source_sha'][:7]}", 'Python profile scripts only; no overall grade.'])
+
     if previous:
         prior=previous['developer']; py,pm=map(int,previous['month'].split('-')); pd=calendar.monthrange(py,pm)[1]
         comp=[f"Quote publication days: {previous['quotes']['days']}/{pd} → {q['days']}/{days}" if previous['quotes']['published'] and q['published'] else 'Quote comparison unavailable: no recorded publications for one month.']

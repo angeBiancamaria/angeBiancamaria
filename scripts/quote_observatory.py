@@ -288,7 +288,9 @@ def update_readme(text, email, linkedin, keys):
     else:
         block += ['', '*The first monthly report will appear here once available.*']
     block += ['', '---', QE, '', '']
-    text = text[:h.start()]+ '\n'.join(block)+text[h.start():]
+    signals = marker_span(text, '<!-- PROFILE_SIGNALS_START -->', '<!-- PROFILE_SIGNALS_END -->')
+    at = signals[0] if signals and signals[0] < h.start() else h.start()
+    text = text[:at]+ '\n'.join(block)+text[at:]
     return text
 
 
