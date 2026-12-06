@@ -155,6 +155,21 @@
 ---
 <!-- MONTHLY_OBSERVATORY_END -->
 
+<!-- PROFILE_SIGNALS_START -->
+## 📡 Profile Signals
+
+![Engineering quality: measured tests, line coverage and selected lint findings](./img/engineering_quality.svg)
+
+<p align="center">
+  <img src="./img/profile_reach.svg" alt="Profile reach" height="58" />
+  <img height="30" src="https://komarev.com/ghpvc/?username=angeBiancamaria&amp;label=VIEWS&amp;style=for-the-badge&amp;color=8bd9ff" alt="Profile views counter (requests, not unique visitors)" />
+</p>
+
+<p align="center"><sub>Profile views are badge requests, not unique visitors.</sub></p>
+
+---
+<!-- PROFILE_SIGNALS_END -->
+
 ## 📫 Contact
 <!-- CONTACT_CARD_START -->
 ![Contact and Mini-Chaty](./img/contact.svg)

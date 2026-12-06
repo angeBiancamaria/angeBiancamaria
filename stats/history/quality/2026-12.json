@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "module": "quality",
+  "month": "2026-12",
+  "events": [
+    {
+      "id": "addda5d671f022b2137673177c9b2995fe94349b",
+      "date": "2026-12-06",
+      "schema": 1,
+      "source_sha": "addda5d671f022b2137673177c9b2995fe94349b",
+      "observed_at": "2026-12-06T18:14:37+00:00",
+      "tests": {
+        "total": 49,
+        "passed": 49,
+        "failed": 0,
+        "skipped": 0,
+        "expected_failures": 0,
+        "success": true
+      },
+      "coverage": {
+        "covered_lines": 1072,
+        "statements": 1665,
+        "percent": 64.4,
+        "scope": "scripts; in-process; excludes measurement driver"
+      },
+      "ruff": {
+        "rules": "E9,F63,F7,F82",
+        "findings": 0
+      },
+      "python": "3.12.16"
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 {
   "schema": 1,
   "month": "2026-02",
+  "quality": {
+    "measurements": 0,
+    "latest": null
+  },
   "quotes": {
     "published": 0,
     "days": 0,
