@@ -38,6 +38,12 @@
       "date": "2026-12-05",
       "observed_at": "2026-12-05T23:24+01:00",
       "repository": "e2c-store"
+    },
+    {
+      "id": "2026-12-06T04",
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T05:04+01:00",
+      "repository": "herta-s-closet"
     }
   ]
 }
