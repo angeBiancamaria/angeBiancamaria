@@ -48,13 +48,13 @@ with open(sys.argv[1], encoding='utf-8') as f: data=json.load(f)
 if data['source_sha'] != sys.argv[2]: raise SystemExit('Measurement SHA mismatch')
 PYCODE
       python3 scripts/profile_signals.py publish --input "$QUALITY_INPUT"
-      git add -- README.md stats/quality_latest.json img/engineering_quality.svg img/profile_reach.svg
+      git add -- README.md stats/quality_latest.json img/engineering_quality.svg
       message='chore: publish measured engineering quality';;
     *) echo "Unknown mode: $mode" >&2; exit 2;;
   esac
   if [[ "$mode" != quality ]]; then python3 scripts/profile_history.py "$mode"; fi
   if [[ "$mode" == seasonal ]]; then
-    for path in img/engineering_quality.svg img/profile_reach.svg; do
+    for path in img/engineering_quality.svg; do
       [[ ! -f "$path" ]] || git add -- "$path"
     done
   fi

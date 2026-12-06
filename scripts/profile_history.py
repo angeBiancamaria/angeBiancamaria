@@ -187,12 +187,17 @@ def workflow_records(root, fetch=None, now=None):
             batch=result['workflow_runs']
             if not isinstance(batch,list):raise ValueError('Invalid response')
             for r in batch:
-                if r.get('status')!='completed' or not r.get('id') or not r.get('created_at'):continue
-                local=observed_time(r['created_at']); elapsed=None
+                if not isinstance(r,dict) or r.get('status')!='completed' or not r.get('id') or not r.get('created_at'):continue
+                try:
+                    local=observed_time(r['created_at'])
+                except (ValueError,TypeError,AttributeError):
+                    # A malformed record must not prevent later valid runs from being collected.
+                    continue
+                elapsed=None
                 try:
                     seconds=int((observed_time(r['updated_at'])-observed_time(r['run_started_at'])).total_seconds())
                     if 0<=seconds<=86400:elapsed=seconds
-                except (KeyError,ValueError,TypeError):pass
+                except (KeyError,ValueError,TypeError,AttributeError):pass
                 records.append({'id':str(r['id'])+'-'+str(r.get('run_attempt',1)),'date':local.date().isoformat(),'created_at':r['created_at'],'workflow':str(r.get('name') or 'Unknown')[:100],'trigger':str(r.get('event') or 'unknown')[:40],'conclusion':str(r.get('conclusion') or 'unknown')[:40],'elapsed_seconds':elapsed})
             if len(batch)<100:break
     except (OSError,ValueError,KeyError,TypeError) as exc:
@@ -261,14 +266,18 @@ def audit(root):
     return result
 
 
-if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=('quote','monthly','developer','featured','seasonal','migrate','audit'));args=p.parse_args()
+def main(argv=None, root=ROOT):
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=('quote','monthly','developer','featured','seasonal','migrate','audit'));args=p.parse_args(argv)
     if args.mode=='audit':
-        report=audit(ROOT)
+        report=audit(root)
         print(json.dumps({'journals':len(report),'events':sum(r['events'] for r in report),'bytes':sum(r['bytes'] for r in report),'details':report},indent=2))
-        raise SystemExit(1 if any(r['duplicates'] for r in report) else 0)
-    if args.mode=='migrate': import_legacy(ROOT)
+        return 1 if any(r['duplicates'] for r in report) else 0
+    if args.mode=='migrate': import_legacy(root)
     else:
-        collect(ROOT,args.mode,scheduled=os.environ.get('GITHUB_EVENT_NAME')=='schedule',preview=os.environ.get('PREVIEW','auto')!='auto')
-        if args.mode=='monthly':workflow_records(ROOT)
-    summaries(ROOT)
+        collect(root,args.mode,scheduled=os.environ.get('GITHUB_EVENT_NAME')=='schedule',preview=os.environ.get('PREVIEW','auto')!='auto')
+        if args.mode=='monthly':workflow_records(root)
+    summaries(root)
+    return 0
+
+if __name__=='__main__':
+    raise SystemExit(main())

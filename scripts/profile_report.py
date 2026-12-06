@@ -74,7 +74,8 @@ def full(data,theme,previous=None):
     if measured:
         t=measured['tests']; coverage=measured['coverage']; lint=measured['ruff']
         metrics('Engineering quality (latest measured commit)',[(f"{t['passed']}/{t['total']}",'Tests passed'),(f"{coverage['percent']:.1f}%",'In-process line coverage'),(value_or_missing(lint['findings']),'Selected Ruff findings')])
-        notes('Quality measurement scope',[f"{quality['measurements']} measured commits · latest {measured['source_sha'][:7]}", 'Python profile scripts only; no overall grade.'])
+        branch=coverage.get('branch',{}).get('percent')
+        notes('Quality measurement scope',[f"{quality['measurements']} measured commits · latest {measured['source_sha'][:7]}", 'Branch coverage: '+('N/A' if branch is None else f'{branch:.1f}%'), 'Python profile scripts only; no overall grade.'])
 
     if previous:
         prior=previous['developer']; py,pm=map(int,previous['month'].split('-')); pd=calendar.monthrange(py,pm)[1]

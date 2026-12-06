@@ -35,7 +35,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - run: bash -n scripts/publish_profile.sh
-      - name: Require successful tests and available linter
+      - name: Require successful tests and zero selected Ruff findings
         run: python scripts/profile_signals.py gate --input "$RUNNER_TEMP/quality.json"
   publish-quality:
     needs: tests

@@ -289,11 +289,12 @@ def main():
         return
     out=ROOT/'img/seasonal'
     out.mkdir(parents=True, exist_ok=True)
-    # Generate every theme so each README URL resolves to an existing committed file.
+    from profile_cards import refresh, write
+    # Generate every theme; unchanged files are not rewritten.
     for source,stem in (('corsica_card.svg','corsica_card'),('my_goals.svg','my_goals')):
         original=(ROOT/'img'/source).read_text(encoding='utf-8')
         for t in PALETTES:
-            (out/f'{stem}_{t}.svg').write_text(decorate_svg(original,t,stem),encoding='utf-8')
+            write(out/f'{stem}_{t}.svg',decorate_svg(original,t,stem))
     readme=ROOT/'README.md'
     s=update_image_refs(readme.read_text(encoding='utf-8'),theme)
     s=update_seasonal_text(s,theme)
@@ -302,9 +303,8 @@ def main():
     s=re.sub(r'(&color=)(?:gradient|[0-9a-fA-F]{6})(?=&section=header)',lambda m:m.group(1)+accent,s,count=1)
     s=re.sub(r'(pause=1000&color=)[0-9A-Fa-f]{6}',lambda m:m.group(1)+accent.upper(),s,count=1)
     # PROFILE_CARDS: render using the actual selected theme
-    from profile_cards import refresh
     s = refresh(ROOT, s, theme)
-    readme.write_text(s,encoding='utf-8')
+    write(readme,s)
     print(f'{day} -> {theme}; README points to dedicated SVG files')
 
 if __name__=='__main__':main()

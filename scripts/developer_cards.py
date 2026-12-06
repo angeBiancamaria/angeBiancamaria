@@ -90,7 +90,9 @@ def contribution_calendar(api,day):
    raise ValueError('GitHub GraphQL returned no user data (check token permissions and PROFILE_USER)')
   weeks=data['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
   result={d['date']:d['contributionCount'] for w in weeks for d in w['contributionDays']}
-  if not result:api.errors.append('GraphQL returned empty calendar')
+  if not result:raise ValueError('GraphQL returned empty calendar')
+  if any(not isinstance(d,str) or dt.date.fromisoformat(d).isoformat()!=d or type(c) is not int or c<0 for d,c in result.items()):
+   raise ValueError('GraphQL returned invalid daily contributions')
   return {d:c for d,c in result.items() if (day-dt.timedelta(days=364)).isoformat() <= d <= day.isoformat()}
  except Exception as exc:api.errors.append('GraphQL contribution calendar: '+str(exc));return {}
 
@@ -279,22 +281,30 @@ def generate(theme,day,repos,pushes,languages,runs,errors,calendar=None, previou
  (OUT/'data.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
 
 def sanitize_cache(data):
- """Allowlist only fields consumed by the cards; discard API metadata and emails."""
+ """Keep only validated public card fields; tolerate malformed optional cache sections."""
  if not isinstance(data,dict):return {}
- clean=dict(data)
- clean['repos']=[{key:r.get(key) for key in ('name','pushed_at','stargazers_count')}
-                 for r in data.get('repos',[]) if isinstance(r,dict)]
- clean['runs']=[{key:r.get(key) for key in ('status','conclusion','run_started_at','updated_at')}
-                for r in data.get('runs',[]) if isinstance(r,dict)]
- clean['pushes']=[p[:3] for p in data.get('pushes',[])
-                  if isinstance(p,(list,tuple)) and len(p)>=3]
- clean['languages']={k:v for k,v in data.get('languages',{}).items()
-                     if isinstance(k,str) and isinstance(v,int)}
- clean['calendar']={k:v for k,v in data.get('calendar',{}).items()
-                    if isinstance(k,str) and isinstance(v,int)}
- return {key:clean[key] for key in ('schema','user','last_checked_at',
-  'last_fresh_repos_at','last_fresh_calendar_at','repos','runs','pushes',
-  'languages','calendar') if key in clean}
+ def sequence(key):
+  value=data.get(key)
+  return value if isinstance(value,list) else []
+ def mapping(key):
+  value=data.get(key)
+  return value if isinstance(value,dict) else {}
+ def nonnegative(value):return type(value) is int and value>=0
+ def valid_date(value):
+  try:return isinstance(value,str) and dt.date.fromisoformat(value).isoformat()==value
+  except ValueError:return False
+ clean={key:data[key] for key in ('schema','user','last_checked_at','last_fresh_repos_at','last_fresh_calendar_at') if key in data}
+ clean['repos']=[{'name':r['name'],'pushed_at':r.get('pushed_at') if isinstance(r.get('pushed_at'),str) else None,
+                  'stargazers_count':r['stargazers_count'] if nonnegative(r.get('stargazers_count')) else 0}
+                 for r in sequence('repos') if isinstance(r,dict) and isinstance(r.get('name'),str) and r['name'].strip()
+                 and r.get('private') is not True]
+ clean['runs']=[{key:r.get(key) if isinstance(r.get(key),str) else None for key in ('status','conclusion','run_started_at','updated_at')}
+                for r in sequence('runs') if isinstance(r,dict)]
+ clean['pushes']=[p[:3] for p in sequence('pushes') if isinstance(p,(list,tuple)) and len(p)>=3
+                  and valid_date(p[0]) and nonnegative(p[1]) and isinstance(p[2],str)]
+ clean['languages']={k:v for k,v in mapping('languages').items() if isinstance(k,str) and nonnegative(v)}
+ clean['calendar']={k:v for k,v in mapping('calendar').items() if valid_date(k) and nonnegative(v)}
+ return clean
 
 def cache_read():
  try:
@@ -392,7 +402,8 @@ def main():
   runs=sanitize_cache({'runs':runs})['runs']
   calendar=contribution_calendar(api,day);errors=api.errors
   # Never replace real, previously valid data with API failures or empty placeholders.
-  fresh={'repos':repos,'pushes':pushes,'languages':dict(langs),'runs':runs,'calendar':calendar}
+  fresh=sanitize_cache({'repos':repos,'pushes':pushes,'languages':dict(langs),'runs':runs,'calendar':calendar})
+  repos,calendar=fresh['repos'],fresh['calendar']
   # A legitimate empty response can be accepted for pushes/runs, but not for the core
   # profile/repository/calendar data without corroboration.
   healthy_repos=isinstance(repos,list) and bool(repos) and not any('users/'+USER+'/repos' in e for e in errors)

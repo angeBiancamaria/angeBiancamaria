@@ -1,27 +1,34 @@
-# Profile Signals
+# Profile Signals — Road to 90%
 
 ## Installation
 
-Overlay the files in this archive on the existing profile repository, after pulling the latest main. Run `python -m unittest discover -s tests -v`. Commit the code, then run **Profile tests** on `main` if the push did not already trigger it. The generated images, README section, cache and journal are published automatically. No new scheduled workflow is introduced.
+Overlay this patch on the current main checkout. It contains source and tests only; it deliberately does not replace README, images, caches, histories, configurations, or archives. Run `python -m unittest discover -s tests -v`. Commit the patch and run Profile tests on main. The existing CI publishes the measured quality card and migrates the view badge into the centered header. No new workflow or cron is introduced. The old `img/profile_reach.svg` can be removed with `git rm --ignore-unmatch img/profile_reach.svg` because it is no longer referenced by the new renderer.
 
-## Engineering quality
+## Quality metrics
 
-- Actual unittest results (passed, failed, skipped and expected failures are distinguished).
-- Coverage.py line coverage of `scripts/`, excluding the measurement driver. It measures the test process only; subprocess execution is not included. It is not coverage of other repositories.
-- Ruff diagnostics using selected correctness rules `E9,F63,F7,F82`. Zero findings is not a guarantee of defect-free code, nor an overall quality grade. A missing linter is N/A and fails the CI measurement gate. Findings are informational; test failures fail CI.
-- A timestamp and the tested commit SHA identify the measurement. PR jobs have read-only repository permissions; only main measurements are published. If source/config/workflows changed since measurement, publication is skipped. Publishing uses the existing retry-safe publication script.
-- `stats/quality_latest.json` stores the latest measurement. `stats/history/quality/YYYY-MM.json` keeps one record per tested commit per local month; repeated publication cannot duplicate it. Monthly summaries use the last measurement of each month; no older measurements are invented.
+- Actual unittest outcomes (passed, failed, skipped and expected failures). An empty suite fails CI.
+- Coverage.py reports **line** and **branch** coverage separately, from in-process execution of `scripts/`, excluding the measurement/quality driver `profile_signals.py`, as in the previous line metric. Child-process execution is still excluded. The previous driver imported application modules before Coverage started; the new driver defers those imports until tracing is active. Older measurements undercounted module initialization, so the change in percentage includes a measurement correction, not just additional tests. Added integration tests exercise the original modules against isolated disposable copies, with mocked network calls. Coverage is not an overall quality grade and is not a measurement of other repositories.
+- Target: 90% line coverage and 80% branch coverage. These are goals, not enforced coverage thresholds. Selected Ruff correctness rules `E9,F63,F7,F82` must have zero findings; unavailable lint or failing tests also fails CI. Failed measurements can still be published as measured results, not a green quality claim.
+- Main-only publication retains the tested SHA, timestamp and history, rejects stale source, and uses the existing retry-safe script. Older snapshots without branch metrics remain valid and display N/A. Monthly reports show the latest measured branch coverage when available.
 
-## Profile reach
+## Profile views
 
-The seasonal SVG is a decorative companion to the direct Komarev badge. Do not fetch the badge via a scheduled script: requests increment the service's counter. It does not count distinct people and GitHub's image cache affects results. The actual number comes from the service when the badge loads. No view count is written to history, because this endpoint has no documented read-only count API. Seasonal changes recolor the companion and change the badge accent without making an automated request to it.
+A single compact Komarev badge is placed under the existing header, not beside Engineering Quality. Its color follows Seasonal; the provider's `flat` style keeps the badge readable without an additional decorative SVG. Requests are not unique visitors; image caching affects results. No automated request, synthetic view count, new workflow, or view history is introduced. A fully custom live shape would require a service that renders it while counting real requests; the provider only exposes limited styling.
 
-## Local measurement (optional)
+## Local measurement
 
-Install coverage and Ruff with `python -m pip install coverage==7.13.3 ruff==0.11.13`. In PowerShell, from a clean checkout:
+Install `python -m pip install coverage==7.13.3 ruff==0.11.13` (same versions as CI). In PowerShell, from a clean checkout:
 
 ```powershell
-python scripts/profile_signals.py measure --output "$env:TEMP/profile-quality.json" --sha (git rev-parse HEAD)
+python scripts/profile_signals.py measure --output "$env:TEMP/profile-quality.json" --details-output "$env:TEMP/profile-coverage-details.json" --sha (git rev-parse HEAD)
 ```
 
-This writes a local measurement outside the repo. Do not run `publish_profile.sh` locally: it is deliberately restricted to disposable GitHub Actions checkouts. Local unit tests need neither Ruff nor coverage installed.
+The optional details JSON contains per-file covered/missing lines and branches, and is written outside the repo. For only the tests, dependencies are not needed. Never run `publish_profile.sh` locally: it intentionally resets a disposable CI checkout.
+
+## Regression fixes
+
+The four missing Profile Signals tests are restored and updated for the single badge. New tests exercise real seasonal generation, cached and offline developer generation, API response validation, history collection, error paths, publication gate and the header migration. Cache projection now checks optional collection types, contribution date/count validity and numeric fields without retaining API metadata. A malformed contribution calendar from GraphQL is rejected instead of becoming a new verified snapshot. Seasonal avoids rewriting unchanged graphics and README content. No historical event is migrated or altered by this patch alone.
+
+## Verified local result
+
+On the supplied December 6 repository snapshot with this patch, Python 3.13.5 and coverage.py 7.13.3: 70/70 tests passed, 1,567/1,686 executable lines (92.9%) and 459/572 branches (80.2%). Ruff was unavailable locally; the existing GitHub CI must verify the selected rules with its pinned Ruff version. The local measurement used a synthetic commit identifier solely for testing the measurement command; no generated metrics or historical data are included in the patch.
