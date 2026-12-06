@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="227" viewBox="0 0 820 227" role="img" aria-labelledby="title desc">
-<title id="title">Featured project: DnD-world</title>
-<desc id="desc">a simple DnD frontend only site</desc>
+<title id="title">Featured project: herta-s-closet</title>
+<desc id="desc">moded gacha game launcher</desc>
 <rect x="1" y="1" width="818" height="225" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
 <rect x="12" y="12" width="796" height="203" rx="12" fill="#18283c" opacity=".23"/>
 <g font-family="Arial,sans-serif">
@@ -9,8 +9,8 @@
 <path d="M28 49 H792" stroke="#30363d"/>
 <rect x="28" y="68" width="60" height="60" rx="12" fill="#18283c" stroke="#8bd9ff" stroke-opacity=".5"/>
 <path d="M47 83 H69 V113 H47 Q42 113 42 108 V88 Q42 83 47 83 Z M47 106 H69 M48 90 H60" fill="none" stroke="#8bd9ff" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="108" y="91" fill="#e6edf3" font-size="26" font-weight="700">DnD-world</text>
-<text x="108" y="119" fill="#aab6c5" font-size="14">a simple DnD frontend only site</text>
+<text x="108" y="91" fill="#e6edf3" font-size="26" font-weight="700">herta-s-closet</text>
+<text x="108" y="119" fill="#aab6c5" font-size="14">moded gacha game launcher</text>
 <text x="108" y="162" fill="#c9f2ff" font-size="12">Public repository · Winter Edition</text>
 <path d="M28 182 H792" stroke="#30363d"/>
 <text x="28" y="207" fill="#aab6c5" font-size="12">Discover my projects, one repository at a time.</text>

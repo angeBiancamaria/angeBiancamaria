@@ -18,7 +18,7 @@
   "recorded_totals": {
     "quotes": 236,
     "chaty": 14,
-    "featured_projects": 8,
+    "featured_projects": 9,
     "seasonal": 4,
     "workflow_runs": 264,
     "quality": 2
@@ -120,8 +120,8 @@
       "repositories": {
         "DnD-world": 3,
         "e2c-store": 3,
-        "bde-aflokkat": 1,
-        "herta-s-closet": 1
+        "herta-s-closet": 2,
+        "bde-aflokkat": 1
       }
     },
     "seasonal": {
