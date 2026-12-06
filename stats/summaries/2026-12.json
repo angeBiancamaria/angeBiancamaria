@@ -70,17 +70,17 @@
     ]
   },
   "chaty": {
-    "observed_slots": 14,
+    "observed_slots": 15,
     "variants": {
-      "sleepy": 7,
+      "sleepy": 8,
       "normal": 3,
       "gamer": 2,
       "reader": 2
     },
     "quotes": {
+      "Do not merge before coffee.": 3,
       "The moon approved my leave.": 3,
       "Cold hands, sinister plans.": 2,
-      "Do not merge before coffee.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
       "My pillow has priority.": 1,
