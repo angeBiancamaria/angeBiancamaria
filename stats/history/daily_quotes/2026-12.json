@@ -42,6 +42,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Deploying software is easy. Explaining why it broke is the real feature."
+    },
+    {
+      "id": "legacy-76e473cd0469deff50d0dc74-1",
+      "date": "2026-12-07",
+      "recorded_local": "2026-12-07T01:19",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making complex problems slightly more complicated before simplifying them."
     }
   ]
 }

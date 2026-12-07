@@ -36,12 +36,13 @@
     }
   },
   "quotes": {
-    "published": 5,
-    "days": 5,
+    "published": 6,
+    "days": 6,
     "top": {
       "Deploying software is easy. Explaining why it broke is the real feature.": 1,
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
       "Keeping production alive with code and positive thinking.": 1,
+      "Making complex problems slightly more complicated before simplifying them.": 1,
       "My favorite programming language is whatever pays the bills.": 1,
       "Turning requirements into features and features into maintenance tasks.": 1
     }

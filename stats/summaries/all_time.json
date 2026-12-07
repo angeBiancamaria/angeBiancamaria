@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 236,
+    "quotes": 237,
     "chaty": 16,
     "featured_projects": 9,
     "seasonal": 4,
@@ -40,6 +40,7 @@
         "Deploying software is easy. Explaining why it broke is the real feature.": 2,
         "Engineering solutions with measurable results and immeasurable debugging sessions.": 2,
         "Keeping production alive with code and positive thinking.": 2,
+        "Making complex problems slightly more complicated before simplifying them.": 2,
         "My favorite programming language is whatever pays the bills.": 2,
         "Turning requirements into features and features into maintenance tasks.": 2,
         "Writing code today that future me will pretend not to recognize.": 2,
@@ -68,7 +69,6 @@
         "Keeping production stable through skill, testing, and suspicious amounts of luck.": 1,
         "Keeping the semicolons aligned and the deadlines slightly less so.": 1,
         "Making APIs talk to each other so humans don't have to.": 1,
-        "Making complex problems slightly more complicated before simplifying them.": 1,
         "Making computers do things they were never explicitly asked to do.": 1,
         "Making machines productive while questioning my own productivity.": 1,
         "Making software look easy since discovering Stack Overflow.": 1,
