@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 237,
-    "chaty": 16,
+    "chaty": 17,
     "featured_projects": 10,
     "seasonal": 4,
     "workflow_runs": 264,
@@ -101,7 +101,7 @@
     "chaty": {
       "variants": {
         "sleepy": 9,
-        "normal": 3,
+        "normal": 4,
         "gamer": 2,
         "reader": 2
       },
@@ -113,7 +113,8 @@
         "There is always another loop.": 2,
         "My pillow has priority.": 1,
         "Snow problem. Probably.": 1,
-        "Wake me for the plot twist.": 1
+        "Wake me for the plot twist.": 1,
+        "Wake me when it is spring.": 1
       }
     },
     "featured_projects": {
