@@ -71,10 +71,10 @@
     ]
   },
   "chaty": {
-    "observed_slots": 17,
+    "observed_slots": 18,
     "variants": {
       "sleepy": 9,
-      "normal": 4,
+      "normal": 5,
       "gamer": 2,
       "reader": 2
     },
@@ -84,10 +84,10 @@
       "Cold hands, sinister plans.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
+      "Wake me when it is spring.": 2,
       "My pillow has priority.": 1,
       "Snow problem. Probably.": 1,
-      "Wake me for the plot twist.": 1,
-      "Wake me when it is spring.": 1
+      "Wake me for the plot twist.": 1
     }
   },
   "featured_projects": {
