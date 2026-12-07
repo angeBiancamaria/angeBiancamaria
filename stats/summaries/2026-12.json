@@ -71,15 +71,15 @@
     ]
   },
   "chaty": {
-    "observed_slots": 18,
+    "observed_slots": 19,
     "variants": {
-      "sleepy": 9,
+      "sleepy": 10,
       "normal": 5,
       "gamer": 2,
       "reader": 2
     },
     "quotes": {
-      "The moon approved my leave.": 4,
+      "The moon approved my leave.": 5,
       "Do not merge before coffee.": 3,
       "Cold hands, sinister plans.": 2,
       "The clues point to a bug.": 2,

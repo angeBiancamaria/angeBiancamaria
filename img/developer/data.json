@@ -3,8 +3,8 @@
   "public_repos": 7,
   "sampled_public_events": 22,
   "api_error_count": 0,
-  "variant": "normal",
-  "quote": "Wake me when it is spring.",
+  "variant": "sleepy",
+  "quote": "The moon approved my leave.",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -14,5 +14,5 @@
   ],
   "local_date": "2026-12-07",
   "data_last_checked_at": "2026-12-07T07:51:36.833780+00:00",
-  "generated_at": "2026-12-07T07:51:36.840869+00:00"
+  "generated_at": "2026-12-07T21:44:39.112591+00:00"
 }
