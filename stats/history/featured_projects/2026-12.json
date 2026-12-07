@@ -62,6 +62,12 @@
       "date": "2026-12-07",
       "observed_at": "2026-12-07T04:38+01:00",
       "repository": "bde-aflokkat"
+    },
+    {
+      "id": "2026-12-07T15",
+      "date": "2026-12-07",
+      "observed_at": "2026-12-07T16:49+01:00",
+      "repository": "Astranomical"
     }
   ]
 }
