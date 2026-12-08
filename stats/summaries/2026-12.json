@@ -77,17 +77,17 @@
     ]
   },
   "chaty": {
-    "observed_slots": 20,
+    "observed_slots": 21,
     "variants": {
       "sleepy": 10,
-      "normal": 6,
+      "normal": 7,
       "gamer": 2,
       "reader": 2
     },
     "quotes": {
       "The moon approved my leave.": 5,
+      "Wake me when it is spring.": 4,
       "Do not merge before coffee.": 3,
-      "Wake me when it is spring.": 3,
       "Cold hands, sinister plans.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
