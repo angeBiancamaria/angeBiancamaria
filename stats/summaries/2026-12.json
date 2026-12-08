@@ -107,9 +107,9 @@
     }
   },
   "seasonal": {
-    "observed_days": 5,
+    "observed_days": 6,
     "themes": {
-      "winter": 5
+      "winter": 6
     }
   },
   "developer": {
