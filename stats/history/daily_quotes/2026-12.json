@@ -50,6 +50,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Making complex problems slightly more complicated before simplifying them."
+    },
+    {
+      "id": "legacy-04944404fef1e60ca821c845-1",
+      "date": "2026-12-08",
+      "recorded_local": "2026-12-08T08:08",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Code first, documentation when the guilt becomes unbearable."
     }
   ]
 }

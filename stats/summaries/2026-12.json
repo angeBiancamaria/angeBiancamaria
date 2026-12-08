@@ -36,9 +36,10 @@
     }
   },
   "quotes": {
-    "published": 6,
-    "days": 6,
+    "published": 7,
+    "days": 7,
     "top": {
+      "Code first, documentation when the guilt becomes unbearable.": 1,
       "Deploying software is easy. Explaining why it broke is the real feature.": 1,
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
       "Keeping production alive with code and positive thinking.": 1,
@@ -48,10 +49,10 @@
     }
   },
   "quote_delays": {
-    "recorded": 3,
+    "recorded": 4,
     "legacy_negative_excluded": 0,
     "worst_minutes": 384,
-    "average_minutes": 175.3,
+    "average_minutes": 144.2,
     "top_delays": [
       {
         "date": "2026-12-03",
@@ -62,6 +63,11 @@
         "date": "2026-12-04",
         "recorded_local": "2026-12-04T09:39",
         "minutes": 142
+      },
+      {
+        "date": "2026-12-08",
+        "recorded_local": "2026-12-08T08:08",
+        "minutes": 51
       },
       {
         "date": "2026-12-02",

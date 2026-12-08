@@ -29,6 +29,15 @@
       "source": "delay_log.txt",
       "delay_minutes": 142,
       "usable": true
+    },
+    {
+      "id": "legacy-d90aa1cf75c0acd05fdd3aba-1",
+      "date": "2026-12-08",
+      "recorded_local": "2026-12-08T08:08",
+      "timezone": "Europe/Paris",
+      "source": "delay_log.txt",
+      "delay_minutes": 51,
+      "usable": true
     }
   ]
 }

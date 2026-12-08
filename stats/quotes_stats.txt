@@ -9,6 +9,7 @@ Weeks of coding can save you hours of planning. | 13
 First, solve the problem. Then, write the code. | 12
 If it compiles, ship it. | 12
 Building the future, one error message at a time. | 2
+Code first, documentation when the guilt becomes unbearable. | 2
 Deploying software is easy. Explaining why it broke is the real feature. | 2
 Engineering solutions with measurable results and immeasurable debugging sessions. | 2
 Keeping production alive with code and positive thinking. | 2
@@ -23,7 +24,6 @@ Building software that works, scales, and occasionally behaves as documented. | 
 Building systems robust enough to survive their users. | 1
 Building tomorrow's legacy code today. | 1
 Clean code is temporary. Deadlines are forever. | 1
-Code first, documentation when the guilt becomes unbearable. | 1
 Code, test, deploy, question every life choice. | 1
 Committed to clean code, reliable systems, and reasonably timed coffee breaks. | 1
 Creating solutions, fixing problems, and occasionally creating new ones. | 1

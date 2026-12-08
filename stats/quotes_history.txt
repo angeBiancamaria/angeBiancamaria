@@ -236,3 +236,4 @@
 2026-12-05 03:56 | Turning requirements into features and features into maintenance tasks.
 2026-12-06 01:10 | Deploying software is easy. Explaining why it broke is the real feature.
 2026-12-07 01:19 | Making complex problems slightly more complicated before simplifying them.
+2026-12-08 08:08 | Code first, documentation when the guilt becomes unbearable.
