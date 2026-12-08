@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-07T07:51:36.833760+00:00",
-  "last_fresh_repos_at": "2026-12-07T07:51:36.833778+00:00",
-  "last_fresh_calendar_at": "2026-12-07T07:51:36.833780+00:00",
+  "last_checked_at": "2026-12-08T05:00:22.755634+00:00",
+  "last_fresh_repos_at": "2026-12-08T05:00:22.755653+00:00",
+  "last_fresh_calendar_at": "2026-12-08T05:00:22.755654+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-07T03:38:51Z",
+      "pushed_at": "2026-12-07T22:07:59Z",
       "stargazers_count": 1
     },
     {
       "name": "supermarket-receipt-api",
-      "pushed_at": "2026-11-03T15:10:43Z",
+      "pushed_at": "2026-12-07T10:11:01Z",
       "stargazers_count": 0
     },
     {
@@ -45,8 +45,56 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-08T05:00:09Z",
+      "updated_at": "2026-12-08T05:00:12Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T22:07:44Z",
+      "updated_at": "2026-12-07T22:08:02Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T21:44:34Z",
+      "updated_at": "2026-12-07T21:44:42Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T19:46:53Z",
+      "updated_at": "2026-12-07T19:47:02Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T15:48:56Z",
+      "updated_at": "2026-12-07T15:49:06Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T15:17:31Z",
+      "updated_at": "2026-12-07T15:17:41Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T15:03:29Z",
+      "updated_at": "2026-12-07T15:03:45Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-07T11:32:02Z",
+      "updated_at": "2026-12-07T11:32:18Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-07T07:51:22Z",
-      "updated_at": "2026-12-07T07:51:26Z"
+      "updated_at": "2026-12-07T07:51:42Z"
     },
     {
       "status": "completed",
@@ -593,57 +641,19 @@
       "conclusion": "success",
       "run_started_at": "2026-11-28T18:51:19Z",
       "updated_at": "2026-11-28T18:51:27Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-28T14:59:38Z",
-      "updated_at": "2026-11-28T14:59:45Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-28T12:53:03Z",
-      "updated_at": "2026-11-28T12:53:11Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-28T12:50:38Z",
-      "updated_at": "2026-11-28T12:50:45Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-28T10:26:07Z",
-      "updated_at": "2026-11-28T10:26:18Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-28T10:13:22Z",
-      "updated_at": "2026-11-28T10:13:36Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-28T01:53:15Z",
-      "updated_at": "2026-11-28T01:53:23Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-27T23:58:23Z",
-      "updated_at": "2026-11-27T23:58:34Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-27T18:51:06Z",
-      "updated_at": "2026-11-27T18:51:14Z"
     }
   ],
   "pushes": [
+    [
+      "2026-12-06",
+      0,
+      "angeBiancamaria/angeBiancamaria"
+    ],
+    [
+      "2026-12-07",
+      0,
+      "angeBiancamaria/supermarket-receipt-api"
+    ],
     [
       "2026-12-06",
       0,
@@ -756,19 +766,18 @@
     ]
   ],
   "languages": {
-    "Python": 49512,
+    "Python": 64460,
+    "Shell": 2979,
     "JavaScript": 112077,
     "CSS": 173025,
     "Rust": 717,
     "HTML": 55606,
     "PHP": 210625,
     "Hack": 9478,
-    "Shell": 329,
     "Batchfile": 128,
     "mcfunction": 2769
   },
   "calendar": {
-    "2025-12-08": 0,
     "2025-12-09": 0,
     "2025-12-10": 0,
     "2025-12-11": 0,
@@ -1132,6 +1141,7 @@
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 4,
-    "2026-12-07": 1
+    "2026-12-07": 4,
+    "2026-12-08": 0
   }
 }

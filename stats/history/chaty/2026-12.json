@@ -154,6 +154,14 @@
       "theme": "winter",
       "variant": "sleepy",
       "quote": "The moon approved my leave."
+    },
+    {
+      "id": "2026-12-08T05",
+      "date": "2026-12-08",
+      "observed_at": "2026-12-08T06:00+01:00",
+      "theme": "winter",
+      "variant": "normal",
+      "quote": "Wake me when it is spring."
     }
   ]
 }
