@@ -74,6 +74,12 @@
       "date": "2026-12-08",
       "observed_at": "2026-12-08T06:13+01:00",
       "repository": "bde-aflokkat"
+    },
+    {
+      "id": "2026-12-08T16",
+      "date": "2026-12-08",
+      "observed_at": "2026-12-08T17:56+01:00",
+      "repository": "herta-s-closet"
     }
   ]
 }

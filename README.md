@@ -66,7 +66,7 @@
 *Building steadily, one feature at a time.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- FEATURED_PROJECT_START -->
-[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/bde-aflokkat)
+[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/herta-s-closet)
 <!-- FEATURED_PROJECT_END -->
 
 ---
