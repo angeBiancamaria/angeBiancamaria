@@ -194,6 +194,14 @@
       "theme": "winter",
       "variant": "normal",
       "quote": "Wake me when it is spring."
+    },
+    {
+      "id": "2026-12-09T17",
+      "date": "2026-12-09",
+      "observed_at": "2026-12-09T18:54+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "Five more minutes..."
     }
   ]
 }
