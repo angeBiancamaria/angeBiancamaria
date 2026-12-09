@@ -77,9 +77,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 22,
+    "observed_slots": 23,
     "variants": {
-      "sleepy": 11,
+      "sleepy": 12,
       "normal": 7,
       "gamer": 2,
       "reader": 2
@@ -91,6 +91,7 @@
       "Cold hands, sinister plans.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
+      "Five more minutes...": 1,
       "My pillow has priority.": 1,
       "Snow problem. Probably.": 1,
       "Wake me for the plot twist.": 1
