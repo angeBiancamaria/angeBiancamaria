@@ -237,3 +237,4 @@
 2026-12-06 01:10 | Deploying software is easy. Explaining why it broke is the real feature.
 2026-12-07 01:19 | Making complex problems slightly more complicated before simplifying them.
 2026-12-08 08:08 | Code first, documentation when the guilt becomes unbearable.
+2026-12-09 22:12 | Refactoring yesterday's genius into today's technical debt.

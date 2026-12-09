@@ -58,6 +58,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Code first, documentation when the guilt becomes unbearable."
+    },
+    {
+      "id": "legacy-1036914b42d03e3045c41af9-1",
+      "date": "2026-12-09",
+      "recorded_local": "2026-12-09T22:12",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Refactoring yesterday's genius into today's technical debt."
     }
   ]
 }

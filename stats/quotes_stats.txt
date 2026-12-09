@@ -15,6 +15,7 @@ Engineering solutions with measurable results and immeasurable debugging session
 Keeping production alive with code and positive thinking. | 2
 Making complex problems slightly more complicated before simplifying them. | 2
 My favorite programming language is whatever pays the bills. | 2
+Refactoring yesterday's genius into today's technical debt. | 2
 Turning requirements into features and features into maintenance tasks. | 2
 Writing code today that future me will pretend not to recognize. | 2
 A good developer knows the answer. A great developer knows where to look. | 1
@@ -52,7 +53,6 @@ Optimizing performance, maintainability, and the occasional existential crisis. 
 Professional bug creator and part-time bug remover. | 1
 Professional problem solver, occasional problem generator. | 1
 Professional software engineer, amateur fortune teller for production issues. | 1
-Refactoring yesterday's genius into today's technical debt. | 1
 Software development: where ‘almost finished’ is a perfectly valid status. | 1
 Solving problems that would not exist without software. | 1
 Some call it technical debt. I call it future employment. | 1

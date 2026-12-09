@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 7,
-    "days": 7,
+    "published": 8,
+    "days": 8,
     "top": {
       "Code first, documentation when the guilt becomes unbearable.": 1,
       "Deploying software is easy. Explaining why it broke is the real feature.": 1,
@@ -45,15 +45,21 @@
       "Keeping production alive with code and positive thinking.": 1,
       "Making complex problems slightly more complicated before simplifying them.": 1,
       "My favorite programming language is whatever pays the bills.": 1,
+      "Refactoring yesterday's genius into today's technical debt.": 1,
       "Turning requirements into features and features into maintenance tasks.": 1
     }
   },
   "quote_delays": {
-    "recorded": 4,
+    "recorded": 5,
     "legacy_negative_excluded": 0,
-    "worst_minutes": 384,
-    "average_minutes": 144.2,
+    "worst_minutes": 895,
+    "average_minutes": 294.4,
     "top_delays": [
+      {
+        "date": "2026-12-09",
+        "recorded_local": "2026-12-09T22:12",
+        "minutes": 895
+      },
       {
         "date": "2026-12-03",
         "recorded_local": "2026-12-03T13:41",
