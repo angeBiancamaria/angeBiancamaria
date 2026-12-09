@@ -77,9 +77,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 25,
+    "observed_slots": 26,
     "variants": {
-      "sleepy": 13,
+      "sleepy": 14,
       "normal": 8,
       "gamer": 2,
       "reader": 2
@@ -88,8 +88,8 @@
       "The moon approved my leave.": 6,
       "Wake me when it is spring.": 5,
       "Do not merge before coffee.": 3,
+      "Five more minutes...": 3,
       "Cold hands, sinister plans.": 2,
-      "Five more minutes...": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
       "My pillow has priority.": 1,
