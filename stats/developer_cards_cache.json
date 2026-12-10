@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-10T09:25:23.779187+00:00",
-  "last_fresh_repos_at": "2026-12-10T09:25:23.779204+00:00",
-  "last_fresh_calendar_at": "2026-12-10T09:25:23.779206+00:00",
+  "last_checked_at": "2026-12-10T19:40:26.496299+00:00",
+  "last_fresh_repos_at": "2026-12-10T19:40:26.496317+00:00",
+  "last_fresh_calendar_at": "2026-12-10T19:40:26.496319+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-10T07:00:14Z",
+      "pushed_at": "2026-12-10T19:30:06Z",
       "stargazers_count": 1
     },
     {
-      "name": "sigma-rpg",
-      "pushed_at": "2026-12-08T22:55:58Z",
+      "name": "supermarket-receipt-api",
+      "pushed_at": "2026-12-10T15:25:47Z",
       "stargazers_count": 0
     },
     {
-      "name": "supermarket-receipt-api",
-      "pushed_at": "2026-12-08T14:57:06Z",
+      "name": "sigma-rpg",
+      "pushed_at": "2026-12-10T12:34:50Z",
       "stargazers_count": 0
     },
     {
@@ -50,8 +50,32 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-10T19:40:15Z",
+      "updated_at": "2026-12-10T19:40:18Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-10T19:29:59Z",
+      "updated_at": "2026-12-10T19:30:09Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-10T16:51:40Z",
+      "updated_at": "2026-12-10T16:51:57Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-10T09:45:36Z",
+      "updated_at": "2026-12-10T09:45:45Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-10T09:25:07Z",
-      "updated_at": "2026-12-10T09:25:10Z"
+      "updated_at": "2026-12-10T09:25:29Z"
     },
     {
       "status": "completed",
@@ -622,33 +646,24 @@
       "conclusion": "success",
       "run_started_at": "2026-12-02T10:10:15Z",
       "updated_at": "2026-12-02T10:10:27Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-02T09:07:28Z",
-      "updated_at": "2026-12-02T09:07:42Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-02T08:54:10Z",
-      "updated_at": "2026-12-02T08:54:19Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-02T08:49:22Z",
-      "updated_at": "2026-12-02T08:49:39Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-02T01:07:35Z",
-      "updated_at": "2026-12-02T01:07:52Z"
     }
   ],
   "pushes": [
+    [
+      "2026-12-10",
+      0,
+      "angeBiancamaria/sigma-rpg"
+    ],
+    [
+      "2026-12-08",
+      0,
+      "angeBiancamaria/sigma-rpg"
+    ],
+    [
+      "2026-12-08",
+      0,
+      "angeBiancamaria/sigma-rpg"
+    ],
     [
       "2026-12-08",
       0,
@@ -786,9 +801,11 @@
     ]
   ],
   "languages": {
-    "Python": 64460,
-    "Shell": 2979,
+    "Python": 70275,
+    "Shell": 7721,
+    "HCL": 746,
     "Dockerfile": 376,
+    "C": 11600,
     "JavaScript": 112077,
     "CSS": 173025,
     "Rust": 717,
@@ -1161,8 +1178,8 @@
     "2026-12-05": 2,
     "2026-12-06": 4,
     "2026-12-07": 5,
-    "2026-12-08": 10,
+    "2026-12-08": 16,
     "2026-12-09": 2,
-    "2026-12-10": 0
+    "2026-12-10": 16
   }
 }

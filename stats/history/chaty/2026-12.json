@@ -218,6 +218,14 @@
       "theme": "winter",
       "variant": "normal",
       "quote": "Snow problem. Probably."
+    },
+    {
+      "id": "2026-12-10T19",
+      "date": "2026-12-10",
+      "observed_at": "2026-12-10T20:40+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "Even villains need weekends."
     }
   ]
 }
