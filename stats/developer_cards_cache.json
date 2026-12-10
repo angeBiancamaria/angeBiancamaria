@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-09T17:54:55.527738+00:00",
-  "last_fresh_repos_at": "2026-12-09T17:54:55.527755+00:00",
-  "last_fresh_calendar_at": "2026-12-09T17:54:55.527757+00:00",
+  "last_checked_at": "2026-12-10T09:25:23.779187+00:00",
+  "last_fresh_repos_at": "2026-12-10T09:25:23.779204+00:00",
+  "last_fresh_calendar_at": "2026-12-10T09:25:23.779206+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-09T17:49:26Z",
+      "pushed_at": "2026-12-10T07:00:14Z",
       "stargazers_count": 1
     },
     {
@@ -50,8 +50,38 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-10T09:25:07Z",
+      "updated_at": "2026-12-10T09:25:10Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-10T07:00:07Z",
+      "updated_at": "2026-12-10T07:00:17Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-09T23:42:00Z",
+      "updated_at": "2026-12-09T23:42:15Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-09T21:12:33Z",
+      "updated_at": "2026-12-09T21:12:42Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-09T20:38:19Z",
+      "updated_at": "2026-12-09T20:38:37Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-09T17:54:44Z",
-      "updated_at": "2026-12-09T17:54:47Z"
+      "updated_at": "2026-12-09T17:54:59Z"
     },
     {
       "status": "completed",
@@ -616,39 +646,24 @@
       "conclusion": "success",
       "run_started_at": "2026-12-02T01:07:35Z",
       "updated_at": "2026-12-02T01:07:52Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-01T22:29:02Z",
-      "updated_at": "2026-12-01T22:29:12Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-01T19:15:18Z",
-      "updated_at": "2026-12-01T19:15:36Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-01T10:43:35Z",
-      "updated_at": "2026-12-01T10:43:44Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-01T06:38:10Z",
-      "updated_at": "2026-12-01T06:38:27Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-11-30T21:14:57Z",
-      "updated_at": "2026-11-30T21:15:08Z"
     }
   ],
   "pushes": [
+    [
+      "2026-12-08",
+      0,
+      "angeBiancamaria/sigma-rpg"
+    ],
+    [
+      "2026-12-08",
+      0,
+      "angeBiancamaria/supermarket-receipt-api"
+    ],
+    [
+      "2026-12-08",
+      0,
+      "angeBiancamaria/supermarket-receipt-api"
+    ],
     [
       "2026-12-08",
       0,
@@ -768,16 +783,6 @@
       "2026-11-09",
       0,
       "angeBiancamaria/angeBiancamaria"
-    ],
-    [
-      "2026-11-09",
-      0,
-      "angeBiancamaria/angeBiancamaria"
-    ],
-    [
-      "2026-11-09",
-      0,
-      "angeBiancamaria/angeBiancamaria"
     ]
   ],
   "languages": {
@@ -794,7 +799,6 @@
     "mcfunction": 2769
   },
   "calendar": {
-    "2025-12-10": 0,
     "2025-12-11": 0,
     "2025-12-12": 0,
     "2025-12-13": 0,
@@ -1158,6 +1162,7 @@
     "2026-12-06": 4,
     "2026-12-07": 5,
     "2026-12-08": 10,
-    "2026-12-09": 0
+    "2026-12-09": 2,
+    "2026-12-10": 0
   }
 }

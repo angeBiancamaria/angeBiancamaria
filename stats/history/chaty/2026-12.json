@@ -210,6 +210,14 @@
       "theme": "winter",
       "variant": "sleepy",
       "quote": "Five more minutes..."
+    },
+    {
+      "id": "2026-12-10T09",
+      "date": "2026-12-10",
+      "observed_at": "2026-12-10T10:25+01:00",
+      "theme": "winter",
+      "variant": "normal",
+      "quote": "Snow problem. Probably."
     }
   ]
 }
