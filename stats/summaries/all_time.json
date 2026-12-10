@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 239,
+    "quotes": 240,
     "chaty": 27,
     "featured_projects": 16,
     "seasonal": 7,
@@ -36,6 +36,7 @@
         "Weeks of coding can save you hours of planning.": 13,
         "First, solve the problem. Then, write the code.": 12,
         "If it compiles, ship it.": 12,
+        "Building software that works, scales, and occasionally behaves as documented.": 2,
         "Building the future, one error message at a time.": 2,
         "Code first, documentation when the guilt becomes unbearable.": 2,
         "Deploying software is easy. Explaining why it broke is the real feature.": 2,
@@ -49,7 +50,6 @@
         "A good developer knows the answer. A great developer knows where to look.": 1,
         "Because apparently, computers need instructions for everything.": 1,
         "Building features nobody knew they needed until yesterday.": 1,
-        "Building software that works, scales, and occasionally behaves as documented.": 1,
         "Building systems robust enough to survive their users.": 1,
         "Building tomorrow's legacy code today.": 1,
         "Clean code is temporary. Deadlines are forever.": 1,

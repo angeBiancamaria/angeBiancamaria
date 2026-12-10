@@ -36,9 +36,10 @@
     }
   },
   "quotes": {
-    "published": 8,
-    "days": 8,
+    "published": 9,
+    "days": 9,
     "top": {
+      "Building software that works, scales, and occasionally behaves as documented.": 1,
       "Code first, documentation when the guilt becomes unbearable.": 1,
       "Deploying software is easy. Explaining why it broke is the real feature.": 1,
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
@@ -50,10 +51,10 @@
     }
   },
   "quote_delays": {
-    "recorded": 5,
+    "recorded": 6,
     "legacy_negative_excluded": 0,
     "worst_minutes": 895,
-    "average_minutes": 294.4,
+    "average_minutes": 280.0,
     "top_delays": [
       {
         "date": "2026-12-09",
@@ -66,6 +67,11 @@
         "minutes": 384
       },
       {
+        "date": "2026-12-10",
+        "recorded_local": "2026-12-10T10:45",
+        "minutes": 208
+      },
+      {
         "date": "2026-12-04",
         "recorded_local": "2026-12-04T09:39",
         "minutes": 142
@@ -74,11 +80,6 @@
         "date": "2026-12-08",
         "recorded_local": "2026-12-08T08:08",
         "minutes": 51
-      },
-      {
-        "date": "2026-12-02",
-        "recorded_local": "2026-12-02T02:07",
-        "minutes": 0
       }
     ]
   },
