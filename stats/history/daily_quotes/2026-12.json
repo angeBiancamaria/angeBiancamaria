@@ -82,6 +82,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Transforming business logic into maintainable code and manageable chaos."
+    },
+    {
+      "id": "legacy-831fdb0ae9f0387bf40503f6-1",
+      "date": "2026-12-12",
+      "recorded_local": "2026-12-12T00:39",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Clean code is temporary. Deadlines are forever."
     }
   ]
 }
