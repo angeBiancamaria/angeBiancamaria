@@ -84,9 +84,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 28,
+    "observed_slots": 29,
     "variants": {
-      "sleepy": 15,
+      "sleepy": 16,
       "normal": 9,
       "gamer": 2,
       "reader": 2
@@ -101,6 +101,7 @@
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
       "Even villains need weekends.": 1,
+      "I am dreaming in Python.": 1,
       "My pillow has priority.": 1,
       "Wake me for the plot twist.": 1
     }
