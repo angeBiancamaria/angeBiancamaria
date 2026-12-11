@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 9,
-    "days": 9,
+    "published": 10,
+    "days": 10,
     "top": {
       "Building software that works, scales, and occasionally behaves as documented.": 1,
       "Code first, documentation when the guilt becomes unbearable.": 1,
@@ -47,6 +47,7 @@
       "Making complex problems slightly more complicated before simplifying them.": 1,
       "My favorite programming language is whatever pays the bills.": 1,
       "Refactoring yesterday's genius into today's technical debt.": 1,
+      "Transforming business logic into maintainable code and manageable chaos.": 1,
       "Turning requirements into features and features into maintenance tasks.": 1
     }
   },

@@ -17,6 +17,7 @@ Keeping production alive with code and positive thinking. | 2
 Making complex problems slightly more complicated before simplifying them. | 2
 My favorite programming language is whatever pays the bills. | 2
 Refactoring yesterday's genius into today's technical debt. | 2
+Transforming business logic into maintainable code and manageable chaos. | 2
 Turning requirements into features and features into maintenance tasks. | 2
 Writing code today that future me will pretend not to recognize. | 2
 A good developer knows the answer. A great developer knows where to look. | 1
@@ -58,7 +59,6 @@ Solving problems that would not exist without software. | 1
 Some call it technical debt. I call it future employment. | 1
 The code is clean. The Git history is classified. | 1
 The fastest way to find a bug is to announce that everything works. | 1
-Transforming business logic into maintainable code and manageable chaos. | 1
 Turning business requirements into surprisingly specific error messages. | 1
 Turning caffeine, documentation, and questionable ideas into software. | 1
 Turning coffee into scalable solutions since the first compile. | 1
