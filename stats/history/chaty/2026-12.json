@@ -242,6 +242,14 @@
       "theme": "winter",
       "variant": "sleepy",
       "quote": "I am dreaming in Python."
+    },
+    {
+      "id": "2026-12-12T10",
+      "date": "2026-12-12",
+      "observed_at": "2026-12-12T11:58+01:00",
+      "theme": "winter",
+      "variant": "reader",
+      "quote": "Academy City has footnotes."
     }
   ]
 }

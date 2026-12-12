@@ -86,12 +86,12 @@
     ]
   },
   "chaty": {
-    "observed_slots": 30,
+    "observed_slots": 31,
     "variants": {
       "sleepy": 17,
       "normal": 9,
-      "gamer": 2,
-      "reader": 2
+      "reader": 3,
+      "gamer": 2
     },
     "quotes": {
       "The moon approved my leave.": 6,
@@ -103,6 +103,7 @@
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
+      "Academy City has footnotes.": 1,
       "Even villains need weekends.": 1,
       "My pillow has priority.": 1,
       "Wake me for the plot twist.": 1
@@ -126,20 +127,20 @@
     }
   },
   "developer": {
-    "sampled_days": 9,
+    "sampled_days": 10,
     "month_end_streak": null,
     "month_end_streak_lower_bound": false,
     "latest_snapshot": {
-      "id": "2026-12-11",
-      "date": "2026-12-11",
-      "verified_at": "2026-12-11T20:43:01.744463+00:00",
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "verified_at": "2026-12-12T10:58:29.851923+00:00",
       "public_repositories": 8,
       "stars": 1,
       "xp": 185,
-      "current_streak": 250,
-      "longest_streak_365d": 250,
-      "contributions_365d": 431,
-      "calendar_verified_at": "2026-12-11T20:43:01.744464+00:00",
+      "current_streak": 251,
+      "longest_streak_365d": 251,
+      "contributions_365d": 433,
+      "calendar_verified_at": "2026-12-12T10:58:29.851925+00:00",
       "cached_language_bytes": {
         "Python": 70275,
         "Shell": 7721,
@@ -163,7 +164,7 @@
         "UNSTOPPABLE"
       ]
     },
-    "calendar_days_verified": 10,
+    "calendar_days_verified": 11,
     "daily_contributions": {
       "2026-12-01": 1,
       "2026-12-02": 17,
@@ -174,9 +175,10 @@
       "2026-12-07": 5,
       "2026-12-08": 16,
       "2026-12-09": 2,
-      "2026-12-10": 16
+      "2026-12-10": 16,
+      "2026-12-11": 3
     },
-    "contributions_on_verified_days": 69
+    "contributions_on_verified_days": 72
   },
   "workflow_runs": {
     "sampled_completed_runs": 118,
