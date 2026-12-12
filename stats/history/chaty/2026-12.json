@@ -250,6 +250,14 @@
       "theme": "winter",
       "variant": "reader",
       "quote": "Academy City has footnotes."
+    },
+    {
+      "id": "2026-12-12T19",
+      "date": "2026-12-12",
+      "observed_at": "2026-12-12T20:38+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "Wake me for the plot twist."
     }
   ]
 }

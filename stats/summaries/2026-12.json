@@ -86,9 +86,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 31,
+    "observed_slots": 32,
     "variants": {
-      "sleepy": 17,
+      "sleepy": 18,
       "normal": 9,
       "reader": 3,
       "gamer": 2
@@ -103,10 +103,10 @@
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
+      "Wake me for the plot twist.": 2,
       "Academy City has footnotes.": 1,
       "Even villains need weekends.": 1,
-      "My pillow has priority.": 1,
-      "Wake me for the plot twist.": 1
+      "My pillow has priority.": 1
     }
   },
   "featured_projects": {
