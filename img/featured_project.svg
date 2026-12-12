@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="249" viewBox="0 0 820 249" role="img" aria-labelledby="title desc">
-<title id="title">Featured project: sigma-rpg</title>
-<desc id="desc">A turn-based RPG written in BrainrotLang. Rizz, fight and conquer Ohio.</desc>
-<rect x="1" y="1" width="818" height="247" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
-<rect x="12" y="12" width="796" height="225" rx="12" fill="#18283c" opacity=".23"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="227" viewBox="0 0 820 227" role="img" aria-labelledby="title desc">
+<title id="title">Featured project: e2c-store</title>
+<desc id="desc">un site vitrine pour l'e2c store</desc>
+<rect x="1" y="1" width="818" height="225" rx="17" fill="#0d1117" stroke="#8bd9ff"/>
+<rect x="12" y="12" width="796" height="203" rx="12" fill="#18283c" opacity=".23"/>
 <g font-family="Arial,sans-serif">
 <text x="28" y="34" fill="#8bd9ff" font-size="14" font-weight="700" letter-spacing="1.5">★ FEATURED PROJECT</text>
 <text x="792" y="34" text-anchor="end" fill="#aab6c5" font-size="12">Hourly spotlight</text>
 <path d="M28 49 H792" stroke="#30363d"/>
 <rect x="28" y="68" width="60" height="60" rx="12" fill="#18283c" stroke="#8bd9ff" stroke-opacity=".5"/>
 <path d="M47 83 H69 V113 H47 Q42 113 42 108 V88 Q42 83 47 83 Z M47 106 H69 M48 90 H60" fill="none" stroke="#8bd9ff" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="108" y="91" fill="#e6edf3" font-size="26" font-weight="700">sigma-rpg</text>
-<text x="108" y="119" fill="#aab6c5" font-size="14">A turn-based RPG written in BrainrotLang. Rizz,</text>
-<text x="108" y="141" fill="#aab6c5" font-size="14">fight and conquer Ohio.</text>
-<text x="108" y="184" fill="#c9f2ff" font-size="12">Public repository · Winter Edition</text>
-<path d="M28 204 H792" stroke="#30363d"/>
-<text x="28" y="229" fill="#aab6c5" font-size="12">Discover my projects, one repository at a time.</text>
-<text x="792" y="229" text-anchor="end" fill="#8bd9ff" font-size="13">View repository ↗</text>
+<text x="108" y="91" fill="#e6edf3" font-size="26" font-weight="700">e2c-store</text>
+<text x="108" y="119" fill="#aab6c5" font-size="14">un site vitrine pour l'e2c store</text>
+<text x="108" y="162" fill="#c9f2ff" font-size="12">Public repository · Winter Edition</text>
+<path d="M28 182 H792" stroke="#30363d"/>
+<text x="28" y="207" fill="#aab6c5" font-size="12">Discover my projects, one repository at a time.</text>
+<text x="792" y="207" text-anchor="end" fill="#8bd9ff" font-size="13">View repository ↗</text>
 </g></svg>
