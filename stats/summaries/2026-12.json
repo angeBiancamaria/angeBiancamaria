@@ -36,12 +36,13 @@
     }
   },
   "quotes": {
-    "published": 11,
-    "days": 11,
+    "published": 12,
+    "days": 12,
     "top": {
       "Building software that works, scales, and occasionally behaves as documented.": 1,
       "Clean code is temporary. Deadlines are forever.": 1,
       "Code first, documentation when the guilt becomes unbearable.": 1,
+      "Delivering reliable software and carefully managed technical surprises.": 1,
       "Deploying software is easy. Explaining why it broke is the real feature.": 1,
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
       "Keeping production alive with code and positive thinking.": 1,
@@ -53,11 +54,16 @@
     }
   },
   "quote_delays": {
-    "recorded": 6,
+    "recorded": 7,
     "legacy_negative_excluded": 0,
-    "worst_minutes": 895,
-    "average_minutes": 280.0,
+    "worst_minutes": 931,
+    "average_minutes": 373.0,
     "top_delays": [
+      {
+        "date": "2026-12-13",
+        "recorded_local": "2026-12-13T22:48",
+        "minutes": 931
+      },
       {
         "date": "2026-12-09",
         "recorded_local": "2026-12-09T22:12",
@@ -77,11 +83,6 @@
         "date": "2026-12-04",
         "recorded_local": "2026-12-04T09:39",
         "minutes": 142
-      },
-      {
-        "date": "2026-12-08",
-        "recorded_local": "2026-12-08T08:08",
-        "minutes": 51
       }
     ]
   },

@@ -90,6 +90,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Clean code is temporary. Deadlines are forever."
+    },
+    {
+      "id": "legacy-8e99b90770b50f42290debe1-1",
+      "date": "2026-12-13",
+      "recorded_local": "2026-12-13T22:48",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Delivering reliable software and carefully managed technical surprises."
     }
   ]
 }
