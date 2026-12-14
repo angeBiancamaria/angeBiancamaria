@@ -290,6 +290,14 @@
       "theme": "winter",
       "variant": "normal",
       "quote": "Cold hands, sinister plans."
+    },
+    {
+      "id": "2026-12-14T20",
+      "date": "2026-12-14",
+      "observed_at": "2026-12-14T21:50+01:00",
+      "theme": "winter",
+      "variant": "sleepy",
+      "quote": "Shhh. The repository can wait."
     }
   ]
 }
