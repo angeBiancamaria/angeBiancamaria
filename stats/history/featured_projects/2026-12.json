@@ -128,6 +128,12 @@
       "date": "2026-12-13",
       "observed_at": "2026-12-13T15:42+01:00",
       "repository": "e2c-store"
+    },
+    {
+      "id": "2026-12-14T05",
+      "date": "2026-12-14",
+      "observed_at": "2026-12-14T06:46+01:00",
+      "repository": "DnD-world"
     }
   ]
 }
