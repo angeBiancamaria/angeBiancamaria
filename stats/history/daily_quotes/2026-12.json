@@ -98,6 +98,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Delivering reliable software and carefully managed technical surprises."
+    },
+    {
+      "id": "legacy-8c6c47be44d22fe937a6f1a8-1",
+      "date": "2026-12-15",
+      "recorded_local": "2026-12-15T02:58",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "It works on my machine."
     }
   ]
 }

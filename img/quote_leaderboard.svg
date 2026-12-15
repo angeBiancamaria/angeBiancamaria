@@ -26,9 +26,9 @@
 <circle cx="52" cy="251" r="13" fill="#d2995f"/>
 <text x="48" y="256" font-size="13" fill="#0d1117" font-weight="700" text-anchor="start">3</text>
 <text x="76" y="249" font-size="14" fill="#e6edf3" font-weight="700" text-anchor="start">It works on my machine.</text>
-<text x="775" y="251" font-size="15" fill="#d2995f" font-weight="700" text-anchor="end">18×</text>
+<text x="775" y="251" font-size="15" fill="#d2995f" font-weight="700" text-anchor="end">19×</text>
 <rect x="76" y="272" width="690" height="5" rx="2" fill="#263241"/>
-<rect x="76" y="272" width="444" height="5" rx="2" fill="#d2995f"/>
+<rect x="76" y="272" width="468" height="5" rx="2" fill="#d2995f"/>
 <path d="M28 298 H792" stroke="#30363d"/>
 <text x="28" y="320" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Lifetime quote statistics · ties share a rank</text>
 <text x="792" y="320" font-size="11" fill="#8bd9ff" font-weight="400" text-anchor="end">Winter Edition</text>
