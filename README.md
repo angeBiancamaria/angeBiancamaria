@@ -66,7 +66,7 @@
 *A little festive creativity.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- FEATURED_PROJECT_START -->
-[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/sigma-rpg)
+[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/Astranomical)
 <!-- FEATURED_PROJECT_END -->
 
 ---
