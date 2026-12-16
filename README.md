@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=8bd9ff&section=header&reversal=false&text=hello+i%27m+ange+%F0%9F%91%8B&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=scaleIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=ff737d&section=header&reversal=false&text=hello+i%27m+ange+%F0%9F%91%8B&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=scaleIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8BD9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+💻;mySQL+%7C+symphony+%7C+react;Creating+learning+and+building+things+that+matter;+Always+Creating+📖)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF737D&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+💻;mySQL+%7C+symphony+%7C+react;Creating+learning+and+building+things+that+matter;+Always+Creating+📖)](https://git.io/typing-svg)
 
 <!-- PROFILE_VIEWS_START -->
-<img src="https://komarev.com/ghpvc/?username=angeBiancamaria&amp;label=Profile+views&amp;style=flat&amp;color=8bd9ff" alt="Profile views (badge requests, not unique visitors)" />
+<img src="https://komarev.com/ghpvc/?username=angeBiancamaria&amp;label=Profile+views&amp;style=flat&amp;color=ff737d" alt="Profile views (badge requests, not unique visitors)" />
 <!-- PROFILE_VIEWS_END -->
 </div>
 
@@ -14,10 +14,10 @@
 <!-- SEASONAL_TEXT_START -->
 <div align="center">
 
-### ❄️ WINTER MODE
+### 🎄 MERRY CHRISTMAS
 
-**Cold outside, ideas in motion.**  
-*Building projects one commit at a time.*
+**A little festive magic in every commit.**  
+*Wishing you a wonderful holiday season!*
 
 </div>
 <!-- SEASONAL_TEXT_END -->
@@ -25,7 +25,7 @@
 <!-- Corsica location card -->
 
 <a href="#" title="Viva Corsica">
-  <img src="./img/seasonal/corsica_card_winter.svg" alt="Based in Corsica" width="900"/>
+  <img src="./img/seasonal/corsica_card_christmas.svg" alt="Based in Corsica" width="900"/>
 </a>
 
 <!-- PROFILE_CARDS_START:behind_the_code -->
@@ -42,28 +42,28 @@
 
 ---
 
-## ❄️ Winter objectives
+## 🎁 Holiday goals
 
 <!-- SEASONAL_SECTION_NOTE:0 -->
-*Quiet season, ambitious plans.*
+*Wrapping up progress, not ambitions.*
 <!-- /SEASONAL_SECTION_NOTE -->
-<div align="center"> <img src="./img/seasonal/my_goals_winter.svg" alt="My Goals" width="90%"/></div>
+<div align="center"> <img src="./img/seasonal/my_goals_christmas.svg" alt="My Goals" width="90%"/></div>
 
 > I’m also open to a **full-time position** if no alternance opportunity is available.
 
 ---
 
-## 🧠 Developer profile · Frost mode
+## 🧠 Developer profile · Festive mode
 <!-- PROFILE_CARDS_START:developer_profile -->
 ![Animated developer profile](./img/developer_profile.svg)
 <!-- PROFILE_CARDS_END:developer_profile -->
 
 ---
 
-## ⭐ Featured project · Winter build
+## ⭐ Featured project · Holiday workshop
 
 <!-- SEASONAL_SECTION_NOTE:2 -->
-*Building steadily, one feature at a time.*
+*A little festive creativity.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- FEATURED_PROJECT_START -->
 [![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/sigma-rpg)
@@ -71,10 +71,10 @@
 
 ---
 
-## 📖 Currently Learning · Winter workshop
+## 🎄 Currently Learning · Winter workshop
 
 <!-- SEASONAL_SECTION_NOTE:3 -->
-*Experimenting with technologies during the colder days.*
+*New skills are on the wish list.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- PROFILE_CARDS_START:learning_lab -->
 ![Currently learning](./img/learning_lab.svg)
@@ -83,10 +83,10 @@
 
 ---
 
-## 🧰 Languages, Frameworks & Tools · Frost edition
+## 🧰 Languages, Frameworks & Tools · Festive edition
 
 <!-- SEASONAL_SECTION_NOTE:4 -->
-*Keeping the stack sharp.*
+*The workshop is open for business.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- PROFILE_CARDS_START:technology_arsenal -->
 ![Languages, frameworks and tools](./img/technology_arsenal.svg)
@@ -96,10 +96,10 @@
 
 ---
 
-## 📊 GitHub Stats · Winter streak
+## 📊 GitHub Stats · Holiday streak
 
 <!-- SEASONAL_SECTION_NOTE:5 -->
-*Every contribution counts.*
+*Every commit is a small gift.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <div align="center">
   <img width="90%" src="./img/developer/streak.svg" alt="GitHub streak with mini Chaty" />
