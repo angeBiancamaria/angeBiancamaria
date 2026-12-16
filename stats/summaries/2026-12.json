@@ -89,9 +89,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 42,
+    "observed_slots": 43,
     "variants": {
-      "sleepy": 25,
+      "sleepy": 26,
       "normal": 12,
       "reader": 3,
       "gamer": 2
@@ -103,7 +103,7 @@
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
       "Five more minutes...": 3,
-      "I am dreaming in Python.": 2,
+      "I am dreaming in Python.": 3,
       "I wrapped your bugs. You are welcome.": 2,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
