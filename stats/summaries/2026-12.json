@@ -88,17 +88,17 @@
     ]
   },
   "chaty": {
-    "observed_slots": 38,
+    "observed_slots": 39,
     "variants": {
-      "sleepy": 23,
+      "sleepy": 24,
       "normal": 10,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
       "The moon approved my leave.": 6,
+      "The stars can handle CI.": 5,
       "Wake me when it is spring.": 5,
-      "The stars can handle CI.": 4,
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
       "Five more minutes...": 3,
