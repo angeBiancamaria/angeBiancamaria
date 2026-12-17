@@ -90,9 +90,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 46,
+    "observed_slots": 47,
     "variants": {
-      "sleepy": 27,
+      "sleepy": 28,
       "normal": 14,
       "reader": 3,
       "gamer": 2
@@ -100,8 +100,8 @@
     "quotes": {
       "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
+      "I am dreaming in Python.": 5,
       "Wake me when it is spring.": 5,
-      "I am dreaming in Python.": 4,
       "I wrapped your bugs. You are welcome.": 4,
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
