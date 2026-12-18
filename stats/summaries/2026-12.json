@@ -91,9 +91,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 49,
+    "observed_slots": 50,
     "variants": {
-      "sleepy": 30,
+      "sleepy": 31,
       "normal": 14,
       "reader": 3,
       "gamer": 2
@@ -107,12 +107,12 @@
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
       "Five more minutes...": 3,
+      "Even villains need weekends.": 2,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
       "Wake me for the plot twist.": 2,
       "Academy City has footnotes.": 1,
-      "Even villains need weekends.": 1,
       "My pillow has priority.": 1,
       "Shhh. The repository can wait.": 1
     }
