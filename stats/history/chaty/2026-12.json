@@ -402,6 +402,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Even villains need weekends."
+    },
+    {
+      "id": "2026-12-18T08",
+      "date": "2026-12-18",
+      "observed_at": "2026-12-18T09:01+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "Santa knows what you did."
     }
   ]
 }

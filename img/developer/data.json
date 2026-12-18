@@ -1,10 +1,10 @@
 {
   "theme": "christmas",
   "public_repos": 8,
-  "sampled_public_events": 32,
+  "sampled_public_events": 31,
   "api_error_count": 0,
-  "variant": "sleepy",
-  "quote": "Even villains need weekends.",
+  "variant": "normal",
+  "quote": "Santa knows what you did.",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -13,6 +13,6 @@
     "UNSTOPPABLE"
   ],
   "local_date": "2026-12-18",
-  "data_last_checked_at": "2026-12-17T09:37:52.526851+00:00",
-  "generated_at": "2026-12-18T01:24:47.719375+00:00"
+  "data_last_checked_at": "2026-12-18T08:01:49.731698+00:00",
+  "generated_at": "2026-12-18T08:01:49.737334+00:00"
 }
