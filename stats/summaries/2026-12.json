@@ -91,9 +91,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 55,
+    "observed_slots": 56,
     "variants": {
-      "sleepy": 33,
+      "sleepy": 34,
       "normal": 17,
       "reader": 3,
       "gamer": 2
@@ -102,8 +102,8 @@
       "I am dreaming in Python.": 7,
       "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
+      "Even villains need weekends.": 5,
       "Wake me when it is spring.": 5,
-      "Even villains need weekends.": 4,
       "I wrapped your bugs. You are welcome.": 4,
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
