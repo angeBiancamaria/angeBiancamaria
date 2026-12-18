@@ -91,9 +91,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 53,
+    "observed_slots": 54,
     "variants": {
-      "sleepy": 31,
+      "sleepy": 32,
       "normal": 17,
       "reader": 3,
       "gamer": 2
@@ -106,9 +106,9 @@
       "I wrapped your bugs. You are welcome.": 4,
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
+      "Even villains need weekends.": 3,
       "Five more minutes...": 3,
       "Santa knows what you did.": 3,
-      "Even villains need weekends.": 2,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
