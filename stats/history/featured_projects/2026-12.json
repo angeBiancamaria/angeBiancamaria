@@ -188,6 +188,12 @@
       "date": "2026-12-18",
       "observed_at": "2026-12-18T15:06+01:00",
       "repository": "bde-aflokkat"
+    },
+    {
+      "id": "2026-12-18T19",
+      "date": "2026-12-18",
+      "observed_at": "2026-12-18T20:04+01:00",
+      "repository": "sigma-rpg"
     }
   ]
 }
