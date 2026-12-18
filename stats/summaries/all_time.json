@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 247,
-    "chaty": 51,
+    "chaty": 52,
     "featured_projects": 30,
     "seasonal": 15,
     "workflow_runs": 374,
@@ -101,7 +101,7 @@
     "chaty": {
       "variants": {
         "sleepy": 31,
-        "normal": 15,
+        "normal": 16,
         "reader": 3,
         "gamer": 2
       },
@@ -115,13 +115,13 @@
         "Do not merge before coffee.": 3,
         "Five more minutes...": 3,
         "Even villains need weekends.": 2,
+        "Santa knows what you did.": 2,
         "Snow problem. Probably.": 2,
         "The clues point to a bug.": 2,
         "There is always another loop.": 2,
         "Wake me for the plot twist.": 2,
         "Academy City has footnotes.": 1,
         "My pillow has priority.": 1,
-        "Santa knows what you did.": 1,
         "Shhh. The repository can wait.": 1
       }
     },
