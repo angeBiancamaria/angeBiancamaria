@@ -92,16 +92,16 @@
     ]
   },
   "chaty": {
-    "observed_slots": 60,
+    "observed_slots": 61,
     "variants": {
-      "sleepy": 35,
+      "sleepy": 36,
       "normal": 20,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
+      "Even villains need weekends.": 7,
       "I am dreaming in Python.": 7,
-      "Even villains need weekends.": 6,
       "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
       "Wake me when it is spring.": 5,
