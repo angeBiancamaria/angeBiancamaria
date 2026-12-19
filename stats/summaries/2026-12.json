@@ -92,10 +92,10 @@
     ]
   },
   "chaty": {
-    "observed_slots": 58,
+    "observed_slots": 59,
     "variants": {
       "sleepy": 34,
-      "normal": 19,
+      "normal": 20,
       "reader": 3,
       "gamer": 2
     },
@@ -109,8 +109,8 @@
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
       "Five more minutes...": 3,
+      "I have been mostly nice this year.": 3,
       "Santa knows what you did.": 3,
-      "I have been mostly nice this year.": 2,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
