@@ -218,6 +218,12 @@
       "date": "2026-12-19",
       "observed_at": "2026-12-19T15:24+01:00",
       "repository": "herta-s-closet"
+    },
+    {
+      "id": "2026-12-19T19",
+      "date": "2026-12-19",
+      "observed_at": "2026-12-19T20:11+01:00",
+      "repository": "sigma-rpg"
     }
   ]
 }

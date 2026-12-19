@@ -18,7 +18,7 @@
   "recorded_totals": {
     "quotes": 248,
     "chaty": 59,
-    "featured_projects": 36,
+    "featured_projects": 37,
     "seasonal": 16,
     "workflow_runs": 405,
     "quality": 2
@@ -133,7 +133,7 @@
         "e2c-store": 7,
         "bde-aflokkat": 6,
         "herta-s-closet": 4,
-        "sigma-rpg": 3
+        "sigma-rpg": 4
       }
     },
     "seasonal": {
