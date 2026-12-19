@@ -92,10 +92,10 @@
     ]
   },
   "chaty": {
-    "observed_slots": 57,
+    "observed_slots": 58,
     "variants": {
       "sleepy": 34,
-      "normal": 18,
+      "normal": 19,
       "reader": 3,
       "gamer": 2
     },
@@ -110,12 +110,12 @@
       "Do not merge before coffee.": 3,
       "Five more minutes...": 3,
       "Santa knows what you did.": 3,
+      "I have been mostly nice this year.": 2,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
       "Wake me for the plot twist.": 2,
       "Academy City has footnotes.": 1,
-      "I have been mostly nice this year.": 1,
       "My pillow has priority.": 1,
       "Shhh. The repository can wait.": 1
     }
