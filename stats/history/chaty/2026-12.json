@@ -490,6 +490,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Even villains need weekends."
+    },
+    {
+      "id": "2026-12-20T01",
+      "date": "2026-12-20",
+      "observed_at": "2026-12-20T02:48+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Five more minutes..."
     }
   ]
 }
