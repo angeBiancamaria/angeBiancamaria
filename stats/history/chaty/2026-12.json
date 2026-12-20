@@ -538,6 +538,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Five more minutes..."
+    },
+    {
+      "id": "2026-12-20T23",
+      "date": "2026-12-21",
+      "observed_at": "2026-12-21T00:23+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Shhh. The repository can wait."
     }
   ]
 }
