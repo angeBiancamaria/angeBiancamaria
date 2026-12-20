@@ -530,6 +530,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Five more minutes..."
+    },
+    {
+      "id": "2026-12-20T20",
+      "date": "2026-12-20",
+      "observed_at": "2026-12-20T21:03+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Five more minutes..."
     }
   ]
 }

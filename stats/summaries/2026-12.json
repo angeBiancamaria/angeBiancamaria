@@ -93,9 +93,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 66,
+    "observed_slots": 67,
     "variants": {
-      "sleepy": 38,
+      "sleepy": 39,
       "normal": 23,
       "reader": 3,
       "gamer": 2
@@ -103,10 +103,10 @@
     "quotes": {
       "Even villains need weekends.": 7,
       "I am dreaming in Python.": 7,
+      "Five more minutes...": 6,
       "Santa knows what you did.": 6,
       "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
-      "Five more minutes...": 5,
       "Wake me when it is spring.": 5,
       "I wrapped your bugs. You are welcome.": 4,
       "Cold hands, sinister plans.": 3,
