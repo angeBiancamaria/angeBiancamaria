@@ -134,10 +134,10 @@
     }
   },
   "seasonal": {
-    "observed_days": 16,
+    "observed_days": 17,
     "themes": {
       "winter": 12,
-      "christmas": 4
+      "christmas": 5
     }
   },
   "developer": {
