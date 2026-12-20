@@ -498,6 +498,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Five more minutes..."
+    },
+    {
+      "id": "2026-12-20T07",
+      "date": "2026-12-20",
+      "observed_at": "2026-12-20T08:55+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "Santa knows what you did."
     }
   ]
 }

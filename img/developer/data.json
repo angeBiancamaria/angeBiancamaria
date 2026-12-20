@@ -3,8 +3,8 @@
   "public_repos": 9,
   "sampled_public_events": 29,
   "api_error_count": 0,
-  "variant": "sleepy",
-  "quote": "Five more minutes...",
+  "variant": "normal",
+  "quote": "Santa knows what you did.",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -13,6 +13,6 @@
     "UNSTOPPABLE"
   ],
   "local_date": "2026-12-20",
-  "data_last_checked_at": "2026-12-19T04:56:19.823729+00:00",
-  "generated_at": "2026-12-20T01:48:56.348034+00:00"
+  "data_last_checked_at": "2026-12-20T07:55:40.529428+00:00",
+  "generated_at": "2026-12-20T07:55:40.536642+00:00"
 }
