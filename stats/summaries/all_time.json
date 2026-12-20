@@ -18,7 +18,7 @@
   "recorded_totals": {
     "quotes": 249,
     "chaty": 65,
-    "featured_projects": 41,
+    "featured_projects": 42,
     "seasonal": 17,
     "workflow_runs": 425,
     "quality": 2
@@ -133,7 +133,7 @@
         "e2c-store": 7,
         "bde-aflokkat": 6,
         "herta-s-closet": 6,
-        "sigma-rpg": 4,
+        "sigma-rpg": 5,
         "really-good-theme-for-vscode": 2
       }
     },
