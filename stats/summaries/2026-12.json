@@ -93,19 +93,19 @@
     ]
   },
   "chaty": {
-    "observed_slots": 64,
+    "observed_slots": 65,
     "variants": {
       "sleepy": 37,
-      "normal": 22,
+      "normal": 23,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
       "Even villains need weekends.": 7,
       "I am dreaming in Python.": 7,
+      "Santa knows what you did.": 6,
       "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
-      "Santa knows what you did.": 5,
       "Wake me when it is spring.": 5,
       "Five more minutes...": 4,
       "I wrapped your bugs. You are welcome.": 4,
@@ -147,14 +147,14 @@
     "latest_snapshot": {
       "id": "2026-12-20",
       "date": "2026-12-20",
-      "verified_at": "2026-12-20T07:55:40.529426+00:00",
+      "verified_at": "2026-12-20T14:22:09.625306+00:00",
       "public_repositories": 9,
       "stars": 1,
       "xp": 210,
       "current_streak": 258,
       "longest_streak_365d": 258,
       "contributions_365d": 453,
-      "calendar_verified_at": "2026-12-20T07:55:40.529428+00:00",
+      "calendar_verified_at": "2026-12-20T14:22:09.625308+00:00",
       "cached_language_bytes": {
         "TypeScript": 1491,
         "JavaScript": 112780,
