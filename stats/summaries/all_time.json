@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 250,
-    "chaty": 71,
+    "chaty": 72,
     "featured_projects": 46,
     "seasonal": 18,
     "workflow_runs": 442,
@@ -100,7 +100,7 @@
     },
     "chaty": {
       "variants": {
-        "sleepy": 40,
+        "sleepy": 41,
         "normal": 26,
         "reader": 3,
         "gamer": 2
@@ -117,7 +117,7 @@
         "Cold hands, sinister plans.": 3,
         "Do not merge before coffee.": 3,
         "I have been mostly nice this year.": 3,
-        "Shhh. The repository can wait.": 2,
+        "Shhh. The repository can wait.": 3,
         "Snow problem. Probably.": 2,
         "The clues point to a bug.": 2,
         "There is always another loop.": 2,
