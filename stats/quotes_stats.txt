@@ -17,6 +17,7 @@ Delivering reliable software and carefully managed technical surprises. | 2
 Deploying confidence, debugging reality. | 2
 Deploying software is easy. Explaining why it broke is the real feature. | 2
 Engineering solutions with measurable results and immeasurable debugging sessions. | 2
+Improving systems one pull request and one review comment at a time. | 2
 Keeping production alive with code and positive thinking. | 2
 Making complex problems slightly more complicated before simplifying them. | 2
 Making machines productive while questioning my own productivity. | 2
@@ -41,7 +42,6 @@ Focused on delivering quality software, preferably before production finds the b
 I came for the code and stayed for the production incidents. | 1
 I don't always write bugs, but when I do, they're in production. | 1
 If it compiles, it's a promising start. | 1
-Improving systems one pull request and one review comment at a time. | 1
 It works on my machine — now let's make it work everywhere. | 1
 Keeping production stable through skill, testing, and suspicious amounts of luck. | 1
 Keeping the semicolons aligned and the deadlines slightly less so. | 1

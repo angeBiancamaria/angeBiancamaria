@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 18,
-    "days": 18,
+    "published": 19,
+    "days": 19,
     "top": {
       "Building features nobody knew they needed until yesterday.": 1,
       "Building software that works, scales, and occasionally behaves as documented.": 1,
@@ -47,6 +47,7 @@
       "Deploying confidence, debugging reality.": 1,
       "Deploying software is easy. Explaining why it broke is the real feature.": 1,
       "Engineering solutions with measurable results and immeasurable debugging sessions.": 1,
+      "Improving systems one pull request and one review comment at a time.": 1,
       "It works on my machine.": 1,
       "Keeping production alive with code and positive thinking.": 1,
       "Making complex problems slightly more complicated before simplifying them.": 1,
