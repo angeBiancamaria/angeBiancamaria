@@ -123,11 +123,11 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 43,
+    "observed_slots": 44,
     "repositories": {
       "DnD-world": 9,
+      "e2c-store": 8,
       "Astranomical": 7,
-      "e2c-store": 7,
       "bde-aflokkat": 6,
       "herta-s-closet": 6,
       "sigma-rpg": 5,
