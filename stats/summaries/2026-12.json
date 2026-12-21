@@ -94,18 +94,18 @@
     ]
   },
   "chaty": {
-    "observed_slots": 70,
+    "observed_slots": 71,
     "variants": {
       "sleepy": 40,
-      "normal": 25,
+      "normal": 26,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
       "Even villains need weekends.": 7,
       "I am dreaming in Python.": 7,
+      "I wrapped your bugs. You are welcome.": 7,
       "Five more minutes...": 6,
-      "I wrapped your bugs. You are welcome.": 6,
       "Santa knows what you did.": 6,
       "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
