@@ -95,15 +95,15 @@
     ]
   },
   "chaty": {
-    "observed_slots": 73,
+    "observed_slots": 74,
     "variants": {
-      "sleepy": 42,
+      "sleepy": 43,
       "normal": 26,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
-      "I am dreaming in Python.": 8,
+      "I am dreaming in Python.": 9,
       "Even villains need weekends.": 7,
       "I wrapped your bugs. You are welcome.": 7,
       "Five more minutes...": 6,
