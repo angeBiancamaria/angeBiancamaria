@@ -154,6 +154,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Improving systems one pull request and one review comment at a time."
+    },
+    {
+      "id": "legacy-574a6890f47c1a086d4cc38e-1",
+      "date": "2026-12-22",
+      "recorded_local": "2026-12-22T01:43",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "First, solve the problem. Then, write the code."
     }
   ]
 }
