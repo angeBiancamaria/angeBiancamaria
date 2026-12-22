@@ -594,6 +594,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "I am dreaming in Python."
+    },
+    {
+      "id": "2026-12-22T11",
+      "date": "2026-12-22",
+      "observed_at": "2026-12-22T12:22+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "Santa knows what you did."
     }
   ]
 }

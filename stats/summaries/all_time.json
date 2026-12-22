@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 251,
-    "chaty": 74,
+    "chaty": 75,
     "featured_projects": 48,
     "seasonal": 18,
     "workflow_runs": 442,
@@ -101,7 +101,7 @@
     "chaty": {
       "variants": {
         "sleepy": 43,
-        "normal": 26,
+        "normal": 27,
         "reader": 3,
         "gamer": 2
       },
@@ -109,8 +109,8 @@
         "I am dreaming in Python.": 9,
         "Even villains need weekends.": 7,
         "I wrapped your bugs. You are welcome.": 7,
+        "Santa knows what you did.": 7,
         "Five more minutes...": 6,
-        "Santa knows what you did.": 6,
         "The moon approved my leave.": 6,
         "The stars can handle CI.": 6,
         "Wake me when it is spring.": 5,
