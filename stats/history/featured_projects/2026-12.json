@@ -296,6 +296,12 @@
       "date": "2026-12-22",
       "observed_at": "2026-12-22T17:59+01:00",
       "repository": "e2c-store"
+    },
+    {
+      "id": "2026-12-22T22",
+      "date": "2026-12-22",
+      "observed_at": "2026-12-22T23:13+01:00",
+      "repository": "bde-aflokkat"
     }
   ]
 }
