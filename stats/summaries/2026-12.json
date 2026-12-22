@@ -95,15 +95,15 @@
     ]
   },
   "chaty": {
-    "observed_slots": 76,
+    "observed_slots": 77,
     "variants": {
-      "sleepy": 44,
+      "sleepy": 45,
       "normal": 27,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
-      "I am dreaming in Python.": 10,
+      "I am dreaming in Python.": 11,
       "Even villains need weekends.": 7,
       "I wrapped your bugs. You are welcome.": 7,
       "Santa knows what you did.": 7,
