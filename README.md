@@ -66,7 +66,7 @@
 *A little festive creativity.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- FEATURED_PROJECT_START -->
-[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/really-good-theme-for-vscode)
+[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/e2c-store)
 <!-- FEATURED_PROJECT_END -->
 
 ---
