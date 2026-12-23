@@ -125,12 +125,12 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 53,
+    "observed_slots": 54,
     "repositories": {
       "DnD-world": 11,
+      "Astranomical": 9,
       "bde-aflokkat": 9,
       "e2c-store": 9,
-      "Astranomical": 8,
       "herta-s-closet": 7,
       "sigma-rpg": 5,
       "really-good-theme-for-vscode": 4
