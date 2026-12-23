@@ -658,6 +658,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "The moon approved my leave."
+    },
+    {
+      "id": "2026-12-23T21",
+      "date": "2026-12-23",
+      "observed_at": "2026-12-23T22:19+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "The moon approved my leave."
     }
   ]
 }
