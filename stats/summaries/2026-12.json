@@ -96,16 +96,16 @@
     ]
   },
   "chaty": {
-    "observed_slots": 79,
+    "observed_slots": 80,
     "variants": {
       "sleepy": 46,
-      "normal": 28,
+      "normal": 29,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
       "I am dreaming in Python.": 11,
-      "I wrapped your bugs. You are welcome.": 8,
+      "I wrapped your bugs. You are welcome.": 9,
       "Even villains need weekends.": 7,
       "Santa knows what you did.": 7,
       "The moon approved my leave.": 7,
