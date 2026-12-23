@@ -95,9 +95,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 77,
+    "observed_slots": 78,
     "variants": {
-      "sleepy": 45,
+      "sleepy": 46,
       "normal": 27,
       "reader": 3,
       "gamer": 2
@@ -107,8 +107,8 @@
       "Even villains need weekends.": 7,
       "I wrapped your bugs. You are welcome.": 7,
       "Santa knows what you did.": 7,
+      "The moon approved my leave.": 7,
       "Five more minutes...": 6,
-      "The moon approved my leave.": 6,
       "The stars can handle CI.": 6,
       "Wake me when it is spring.": 5,
       "Cold hands, sinister plans.": 3,
