@@ -162,6 +162,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "First, solve the problem. Then, write the code."
+    },
+    {
+      "id": "legacy-d5a3195bbe9368d34491900b-1",
+      "date": "2026-12-23",
+      "recorded_local": "2026-12-23T02:27",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "A good developer knows the answer. A great developer knows where to look."
     }
   ]
 }

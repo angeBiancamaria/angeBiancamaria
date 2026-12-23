@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 251,
+    "quotes": 252,
     "chaty": 78,
     "featured_projects": 50,
     "seasonal": 19,
@@ -36,6 +36,7 @@
         "First, solve the problem. Then, write the code.": 13,
         "Weeks of coding can save you hours of planning.": 13,
         "If it compiles, ship it.": 12,
+        "A good developer knows the answer. A great developer knows where to look.": 2,
         "Building features nobody knew they needed until yesterday.": 2,
         "Building software that works, scales, and occasionally behaves as documented.": 2,
         "Building the future, one error message at a time.": 2,
@@ -56,7 +57,6 @@
         "Turning coffee into scalable solutions since the first compile.": 2,
         "Turning requirements into features and features into maintenance tasks.": 2,
         "Writing code today that future me will pretend not to recognize.": 2,
-        "A good developer knows the answer. A great developer knows where to look.": 1,
         "Because apparently, computers need instructions for everything.": 1,
         "Building systems robust enough to survive their users.": 1,
         "Building tomorrow's legacy code today.": 1,

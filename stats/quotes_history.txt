@@ -250,3 +250,4 @@
 2026-12-20 00:54 | Professional problem solver, occasional problem generator.
 2026-12-21 01:27 | Improving systems one pull request and one review comment at a time.
 2026-12-22 01:43 | First, solve the problem. Then, write the code.
+2026-12-23 02:27 | A good developer knows the answer. A great developer knows where to look.
