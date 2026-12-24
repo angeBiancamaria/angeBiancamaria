@@ -344,6 +344,12 @@
       "date": "2026-12-24",
       "observed_at": "2026-12-24T19:59+01:00",
       "repository": "herta-s-closet"
+    },
+    {
+      "id": "2026-12-24T23",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T00:37+01:00",
+      "repository": "Astranomical"
     }
   ]
 }
