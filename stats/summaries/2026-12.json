@@ -97,9 +97,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 86,
+    "observed_slots": 87,
     "variants": {
-      "sleepy": 49,
+      "sleepy": 50,
       "normal": 32,
       "reader": 3,
       "gamer": 2
@@ -108,9 +108,9 @@
       "I am dreaming in Python.": 11,
       "I wrapped your bugs. You are welcome.": 10,
       "The moon approved my leave.": 9,
+      "The stars can handle CI.": 8,
       "Even villains need weekends.": 7,
       "Santa knows what you did.": 7,
-      "The stars can handle CI.": 7,
       "Five more minutes...": 6,
       "I have been mostly nice this year.": 5,
       "Wake me when it is spring.": 5,
