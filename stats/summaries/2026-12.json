@@ -97,10 +97,10 @@
     ]
   },
   "chaty": {
-    "observed_slots": 85,
+    "observed_slots": 86,
     "variants": {
       "sleepy": 49,
-      "normal": 31,
+      "normal": 32,
       "reader": 3,
       "gamer": 2
     },
@@ -112,8 +112,8 @@
       "Santa knows what you did.": 7,
       "The stars can handle CI.": 7,
       "Five more minutes...": 6,
+      "I have been mostly nice this year.": 5,
       "Wake me when it is spring.": 5,
-      "I have been mostly nice this year.": 4,
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
       "Shhh. The repository can wait.": 3,
