@@ -170,6 +170,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "A good developer knows the answer. A great developer knows where to look."
+    },
+    {
+      "id": "legacy-95ebf19dfdf8a67445f0da8b-1",
+      "date": "2026-12-24",
+      "recorded_local": "2026-12-24T02:30",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Turning vague requirements into very precise technical problems."
     }
   ]
 }

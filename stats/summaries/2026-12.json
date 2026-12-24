@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 21,
-    "days": 21,
+    "published": 22,
+    "days": 22,
     "top": {
       "A good developer knows the answer. A great developer knows where to look.": 1,
       "Building features nobody knew they needed until yesterday.": 1,
@@ -59,7 +59,8 @@
       "Refactoring yesterday's genius into today's technical debt.": 1,
       "Transforming business logic into maintainable code and manageable chaos.": 1,
       "Turning coffee into scalable solutions since the first compile.": 1,
-      "Turning requirements into features and features into maintenance tasks.": 1
+      "Turning requirements into features and features into maintenance tasks.": 1,
+      "Turning vague requirements into very precise technical problems.": 1
     }
   },
   "quote_delays": {
