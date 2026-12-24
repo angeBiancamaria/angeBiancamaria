@@ -666,6 +666,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "The moon approved my leave."
+    },
+    {
+      "id": "2026-12-24T01",
+      "date": "2026-12-24",
+      "observed_at": "2026-12-24T02:21+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "The stars can handle CI."
     }
   ]
 }
