@@ -674,6 +674,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "The stars can handle CI."
+    },
+    {
+      "id": "2026-12-24T08",
+      "date": "2026-12-24",
+      "observed_at": "2026-12-24T09:42+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "I have been mostly nice this year."
     }
   ]
 }
