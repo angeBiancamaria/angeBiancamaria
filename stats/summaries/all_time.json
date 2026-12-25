@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 254,
-    "chaty": 92,
+    "chaty": 93,
     "featured_projects": 61,
     "seasonal": 22,
     "workflow_runs": 504,
@@ -100,7 +100,7 @@
     },
     "chaty": {
       "variants": {
-        "sleepy": 53,
+        "sleepy": 54,
         "normal": 34,
         "reader": 3,
         "gamer": 2
@@ -114,8 +114,8 @@
         "Santa knows what you did.": 7,
         "Five more minutes...": 6,
         "I have been mostly nice this year.": 5,
+        "Wake me for the plot twist.": 5,
         "Wake me when it is spring.": 5,
-        "Wake me for the plot twist.": 4,
         "Cold hands, sinister plans.": 3,
         "Do not merge before coffee.": 3,
         "Shhh. The repository can wait.": 3,
