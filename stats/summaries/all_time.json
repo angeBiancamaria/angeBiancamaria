@@ -20,7 +20,7 @@
     "chaty": 91,
     "featured_projects": 60,
     "seasonal": 22,
-    "workflow_runs": 492,
+    "workflow_runs": 504,
     "quality": 2
   },
   "distributions": {
@@ -145,7 +145,7 @@
     },
     "workflow_runs": {
       "conclusions": {
-        "success": 486,
+        "success": 498,
         "failure": 6
       }
     }
