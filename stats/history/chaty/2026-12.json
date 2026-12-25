@@ -730,6 +730,14 @@
       "theme": "christmas",
       "variant": "normal",
       "quote": "I wrapped your bugs. You are welcome."
+    },
+    {
+      "id": "2026-12-25T17",
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T18:38+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Wake me for the plot twist."
     }
   ]
 }

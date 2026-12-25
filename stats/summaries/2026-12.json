@@ -98,9 +98,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 91,
+    "observed_slots": 92,
     "variants": {
-      "sleepy": 52,
+      "sleepy": 53,
       "normal": 34,
       "reader": 3,
       "gamer": 2
@@ -115,10 +115,10 @@
       "Five more minutes...": 6,
       "I have been mostly nice this year.": 5,
       "Wake me when it is spring.": 5,
+      "Wake me for the plot twist.": 4,
       "Cold hands, sinister plans.": 3,
       "Do not merge before coffee.": 3,
       "Shhh. The repository can wait.": 3,
-      "Wake me for the plot twist.": 3,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
       "There is always another loop.": 2,
