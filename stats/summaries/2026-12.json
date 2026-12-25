@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 22,
-    "days": 22,
+    "published": 23,
+    "days": 23,
     "top": {
       "A good developer knows the answer. A great developer knows where to look.": 1,
       "Building features nobody knew they needed until yesterday.": 1,
@@ -55,6 +55,7 @@
       "Making complex problems slightly more complicated before simplifying them.": 1,
       "Making machines productive while questioning my own productivity.": 1,
       "My favorite programming language is whatever pays the bills.": 1,
+      "One commit at a time, one questionable decision at a time.": 1,
       "Professional problem solver, occasional problem generator.": 1,
       "Refactoring yesterday's genius into today's technical debt.": 1,
       "Transforming business logic into maintainable code and manageable chaos.": 1,
