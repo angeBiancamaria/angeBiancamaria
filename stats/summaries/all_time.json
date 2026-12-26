@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 254,
+    "quotes": 255,
     "chaty": 94,
     "featured_projects": 61,
     "seasonal": 22,
@@ -59,6 +59,7 @@
         "Turning requirements into features and features into maintenance tasks.": 2,
         "Turning vague requirements into very precise technical problems.": 2,
         "Writing code today that future me will pretend not to recognize.": 2,
+        "Writing elegant solutions to problems created by previous elegant solutions.": 2,
         "Because apparently, computers need instructions for everything.": 1,
         "Building systems robust enough to survive their users.": 1,
         "Building tomorrow's legacy code today.": 1,
@@ -94,7 +95,6 @@
         "Turning complex requirements into simple interfaces and complicated Git histories.": 1,
         "Turning ‘just one small change’ into a three-day adventure.": 1,
         "Writing code that future developers will definitely understand. Probably.": 1,
-        "Writing elegant solutions to problems created by previous elegant solutions.": 1,
         "Writing software with confidence, deploying it with caution.": 1
       }
     },

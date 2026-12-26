@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 23,
-    "days": 23,
+    "published": 24,
+    "days": 24,
     "top": {
       "A good developer knows the answer. A great developer knows where to look.": 1,
       "Building features nobody knew they needed until yesterday.": 1,
@@ -61,7 +61,8 @@
       "Transforming business logic into maintainable code and manageable chaos.": 1,
       "Turning coffee into scalable solutions since the first compile.": 1,
       "Turning requirements into features and features into maintenance tasks.": 1,
-      "Turning vague requirements into very precise technical problems.": 1
+      "Turning vague requirements into very precise technical problems.": 1,
+      "Writing elegant solutions to problems created by previous elegant solutions.": 1
     }
   },
   "quote_delays": {
