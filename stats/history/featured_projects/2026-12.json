@@ -386,6 +386,12 @@
       "date": "2026-12-26",
       "observed_at": "2026-12-26T16:47+01:00",
       "repository": "Astranomical"
+    },
+    {
+      "id": "2026-12-26T20",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T21:13+01:00",
+      "repository": "e2c-store"
     }
   ]
 }
