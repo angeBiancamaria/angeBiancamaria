@@ -392,6 +392,12 @@
       "date": "2026-12-26",
       "observed_at": "2026-12-26T21:13+01:00",
       "repository": "e2c-store"
+    },
+    {
+      "id": "2026-12-26T23",
+      "date": "2026-12-27",
+      "observed_at": "2026-12-27T00:48+01:00",
+      "repository": "sigma-rpg"
     }
   ]
 }
