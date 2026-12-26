@@ -99,9 +99,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 97,
+    "observed_slots": 98,
     "variants": {
-      "sleepy": 56,
+      "sleepy": 57,
       "normal": 36,
       "reader": 3,
       "gamer": 2
@@ -112,8 +112,8 @@
       "Santa knows what you did.": 9,
       "The moon approved my leave.": 9,
       "The stars can handle CI.": 9,
+      "Wake me for the plot twist.": 8,
       "Even villains need weekends.": 7,
-      "Wake me for the plot twist.": 7,
       "Five more minutes...": 6,
       "I have been mostly nice this year.": 5,
       "Wake me when it is spring.": 5,

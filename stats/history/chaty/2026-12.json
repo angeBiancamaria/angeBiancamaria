@@ -778,6 +778,14 @@
       "theme": "christmas",
       "variant": "normal",
       "quote": "Santa knows what you did."
+    },
+    {
+      "id": "2026-12-26T16",
+      "date": "2026-12-26",
+      "observed_at": "2026-12-26T17:14+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Wake me for the plot twist."
     }
   ]
 }
