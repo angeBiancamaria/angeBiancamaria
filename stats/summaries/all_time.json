@@ -17,7 +17,7 @@
   ],
   "recorded_totals": {
     "quotes": 255,
-    "chaty": 95,
+    "chaty": 96,
     "featured_projects": 63,
     "seasonal": 22,
     "workflow_runs": 509,
@@ -101,7 +101,7 @@
     "chaty": {
       "variants": {
         "sleepy": 56,
-        "normal": 34,
+        "normal": 35,
         "reader": 3,
         "gamer": 2
       },
@@ -110,8 +110,8 @@
         "I am dreaming in Python.": 11,
         "The moon approved my leave.": 9,
         "The stars can handle CI.": 9,
+        "Santa knows what you did.": 8,
         "Even villains need weekends.": 7,
-        "Santa knows what you did.": 7,
         "Wake me for the plot twist.": 7,
         "Five more minutes...": 6,
         "I have been mostly nice this year.": 5,

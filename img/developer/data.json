@@ -3,8 +3,8 @@
   "public_repos": 9,
   "sampled_public_events": 31,
   "api_error_count": 0,
-  "variant": "sleepy",
-  "quote": "Wake me for the plot twist.",
+  "variant": "normal",
+  "quote": "Santa knows what you did.",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -13,6 +13,6 @@
     "UNSTOPPABLE"
   ],
   "local_date": "2026-12-26",
-  "data_last_checked_at": "2026-12-25T10:15:52.642994+00:00",
-  "generated_at": "2026-12-26T02:54:10.442097+00:00"
+  "data_last_checked_at": "2026-12-26T09:43:50.285886+00:00",
+  "generated_at": "2026-12-26T09:43:50.291936+00:00"
 }
