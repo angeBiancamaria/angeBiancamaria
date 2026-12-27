@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-26T09:43:50.285864+00:00",
-  "last_fresh_repos_at": "2026-12-26T09:43:50.285884+00:00",
-  "last_fresh_calendar_at": "2026-12-26T09:43:50.285886+00:00",
+  "last_checked_at": "2026-12-27T07:01:48.755849+00:00",
+  "last_fresh_repos_at": "2026-12-27T07:01:48.755867+00:00",
+  "last_fresh_calendar_at": "2026-12-27T07:01:48.755869+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-26T08:49:59Z",
+      "pushed_at": "2026-12-27T06:06:25Z",
       "stargazers_count": 1
     },
     {
@@ -55,8 +55,104 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-27T07:01:32Z",
+      "updated_at": "2026-12-27T07:01:39Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-27T06:06:16Z",
+      "updated_at": "2026-12-27T06:06:28Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-27T00:53:21Z",
+      "updated_at": "2026-12-27T00:53:36Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-27T00:35:06Z",
+      "updated_at": "2026-12-27T00:35:20Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T23:48:38Z",
+      "updated_at": "2026-12-26T23:48:53Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T20:46:37Z",
+      "updated_at": "2026-12-26T20:46:59Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T20:27:11Z",
+      "updated_at": "2026-12-26T20:27:31Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T20:13:45Z",
+      "updated_at": "2026-12-26T20:14:00Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T20:07:03Z",
+      "updated_at": "2026-12-26T20:07:16Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T18:54:37Z",
+      "updated_at": "2026-12-26T18:54:48Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T16:14:37Z",
+      "updated_at": "2026-12-26T16:14:55Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T15:47:11Z",
+      "updated_at": "2026-12-26T15:47:26Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T15:15:46Z",
+      "updated_at": "2026-12-26T15:16:11Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T13:17:07Z",
+      "updated_at": "2026-12-26T13:17:17Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T10:57:34Z",
+      "updated_at": "2026-12-26T10:57:51Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-26T10:54:17Z",
+      "updated_at": "2026-12-26T10:54:28Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-26T09:43:36Z",
-      "updated_at": "2026-12-26T09:43:42Z"
+      "updated_at": "2026-12-26T09:43:54Z"
     },
     {
       "status": "completed",
@@ -555,102 +651,6 @@
       "conclusion": "success",
       "run_started_at": "2026-12-21T02:23:19Z",
       "updated_at": "2026-12-21T02:23:32Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-21T00:27:14Z",
-      "updated_at": "2026-12-21T00:27:27Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T23:23:07Z",
-      "updated_at": "2026-12-20T23:23:18Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T22:35:46Z",
-      "updated_at": "2026-12-20T22:35:59Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T20:17:36Z",
-      "updated_at": "2026-12-20T20:18:06Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T20:03:05Z",
-      "updated_at": "2026-12-20T20:03:19Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T19:14:43Z",
-      "updated_at": "2026-12-20T19:15:04Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T18:39:32Z",
-      "updated_at": "2026-12-20T18:39:59Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T18:31:04Z",
-      "updated_at": "2026-12-20T18:31:15Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T14:50:00Z",
-      "updated_at": "2026-12-20T14:50:23Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T14:21:55Z",
-      "updated_at": "2026-12-20T14:22:13Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T13:35:24Z",
-      "updated_at": "2026-12-20T13:35:37Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T12:28:14Z",
-      "updated_at": "2026-12-20T12:28:26Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T10:06:54Z",
-      "updated_at": "2026-12-20T10:07:09Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T10:01:21Z",
-      "updated_at": "2026-12-20T10:01:34Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T08:09:01Z",
-      "updated_at": "2026-12-20T08:09:22Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-20T07:55:25Z",
-      "updated_at": "2026-12-20T07:55:44Z"
     }
   ],
   "pushes": [
@@ -1190,6 +1190,7 @@
     "2026-12-23": 3,
     "2026-12-24": 3,
     "2026-12-25": 3,
-    "2026-12-26": 1
+    "2026-12-26": 3,
+    "2026-12-27": 1
   }
 }
