@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 24,
-    "days": 24,
+    "published": 25,
+    "days": 25,
     "top": {
       "A good developer knows the answer. A great developer knows where to look.": 1,
       "Building features nobody knew they needed until yesterday.": 1,
@@ -59,6 +59,7 @@
       "Professional problem solver, occasional problem generator.": 1,
       "Refactoring yesterday's genius into today's technical debt.": 1,
       "Transforming business logic into maintainable code and manageable chaos.": 1,
+      "Turning caffeine, documentation, and questionable ideas into software.": 1,
       "Turning coffee into scalable solutions since the first compile.": 1,
       "Turning requirements into features and features into maintenance tasks.": 1,
       "Turning vague requirements into very precise technical problems.": 1,
