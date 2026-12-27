@@ -19,7 +19,7 @@
     "quotes": 256,
     "chaty": 101,
     "featured_projects": 67,
-    "seasonal": 23,
+    "seasonal": 24,
     "workflow_runs": 526,
     "quality": 2
   },
@@ -139,8 +139,8 @@
     },
     "seasonal": {
       "themes": {
-        "winter": 12,
-        "christmas": 11
+        "christmas": 12,
+        "winter": 12
       }
     },
     "workflow_runs": {
