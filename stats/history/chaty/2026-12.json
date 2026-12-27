@@ -794,6 +794,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Wake me for the plot twist."
+    },
+    {
+      "id": "2026-12-27T00",
+      "date": "2026-12-27",
+      "observed_at": "2026-12-27T01:35+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Do not merge before coffee."
     }
   ]
 }

@@ -99,9 +99,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 99,
+    "observed_slots": 100,
     "variants": {
-      "sleepy": 58,
+      "sleepy": 59,
       "normal": 36,
       "reader": 3,
       "gamer": 2
@@ -117,8 +117,8 @@
       "Five more minutes...": 6,
       "I have been mostly nice this year.": 5,
       "Wake me when it is spring.": 5,
+      "Do not merge before coffee.": 4,
       "Cold hands, sinister plans.": 3,
-      "Do not merge before coffee.": 3,
       "Shhh. The repository can wait.": 3,
       "Snow problem. Probably.": 2,
       "The clues point to a bug.": 2,
