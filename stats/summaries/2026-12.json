@@ -100,9 +100,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 105,
+    "observed_slots": 106,
     "variants": {
-      "sleepy": 61,
+      "sleepy": 62,
       "normal": 39,
       "reader": 3,
       "gamer": 2
@@ -114,7 +114,7 @@
       "The moon approved my leave.": 9,
       "The stars can handle CI.": 9,
       "Wake me for the plot twist.": 9,
-      "Even villains need weekends.": 7,
+      "Even villains need weekends.": 8,
       "Do not merge before coffee.": 6,
       "Five more minutes...": 6,
       "I have been mostly nice this year.": 5,

@@ -842,6 +842,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Do not merge before coffee."
+    },
+    {
+      "id": "2026-12-27T23",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T00:42+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Even villains need weekends."
     }
   ]
 }
