@@ -100,15 +100,15 @@
     ]
   },
   "chaty": {
-    "observed_slots": 101,
+    "observed_slots": 102,
     "variants": {
       "sleepy": 59,
-      "normal": 37,
+      "normal": 38,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
-      "I wrapped your bugs. You are welcome.": 13,
+      "I wrapped your bugs. You are welcome.": 14,
       "I am dreaming in Python.": 11,
       "Santa knows what you did.": 9,
       "The moon approved my leave.": 9,
