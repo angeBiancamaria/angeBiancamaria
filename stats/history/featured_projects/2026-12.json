@@ -398,6 +398,12 @@
       "date": "2026-12-27",
       "observed_at": "2026-12-27T00:48+01:00",
       "repository": "sigma-rpg"
+    },
+    {
+      "id": "2026-12-27T06",
+      "date": "2026-12-27",
+      "observed_at": "2026-12-27T07:06+01:00",
+      "repository": "DnD-world"
     }
   ]
 }
