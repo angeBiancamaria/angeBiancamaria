@@ -202,6 +202,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Turning caffeine, documentation, and questionable ideas into software."
+    },
+    {
+      "id": "legacy-7730f0d29de466e768e84bd1-1",
+      "date": "2026-12-28",
+      "recorded_local": "2026-12-28T02:15",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Writing software with confidence, deploying it with caution."
     }
   ]
 }
