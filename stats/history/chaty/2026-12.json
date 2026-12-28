@@ -866,6 +866,14 @@
       "theme": "christmas",
       "variant": "normal",
       "quote": "Santa knows what you did."
+    },
+    {
+      "id": "2026-12-28T16",
+      "date": "2026-12-28",
+      "observed_at": "2026-12-28T17:19+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Even villains need weekends."
     }
   ]
 }
