@@ -66,7 +66,7 @@
 *A little festive creativity.*
 <!-- /SEASONAL_SECTION_NOTE -->
 <!-- FEATURED_PROJECT_START -->
-[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/herta-s-closet)
+[![Featured project](./img/featured_project.svg)](https://github.com/angeBiancamaria/sigma-rpg)
 <!-- FEATURED_PROJECT_END -->
 
 ---
