@@ -218,6 +218,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Software development: where ‘almost finished’ is a perfectly valid status."
+    },
+    {
+      "id": "legacy-732b6e6013a884474f200f45-1",
+      "date": "2026-12-30",
+      "recorded_local": "2026-12-30T00:43",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Debugging: because the code refuses to explain itself."
     }
   ]
 }

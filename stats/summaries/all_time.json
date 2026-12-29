@@ -16,7 +16,7 @@
     "2026-12"
   ],
   "recorded_totals": {
-    "quotes": 258,
+    "quotes": 259,
     "chaty": 115,
     "featured_projects": 76,
     "seasonal": 26,
@@ -42,6 +42,7 @@
         "Building the future, one error message at a time.": 2,
         "Clean code is temporary. Deadlines are forever.": 2,
         "Code first, documentation when the guilt becomes unbearable.": 2,
+        "Debugging: because the code refuses to explain itself.": 2,
         "Delivering reliable software and carefully managed technical surprises.": 2,
         "Deploying confidence, debugging reality.": 2,
         "Deploying software is easy. Explaining why it broke is the real feature.": 2,
@@ -70,7 +71,6 @@
         "Committed to clean code, reliable systems, and reasonably timed coffee breaks.": 1,
         "Creating solutions, fixing problems, and occasionally creating new ones.": 1,
         "Debugging is just detective work with worse lighting.": 1,
-        "Debugging: because the code refuses to explain itself.": 1,
         "Every bug is just an undocumented feature waiting for attention.": 1,
         "Focused on delivering quality software, preferably before production finds the bugs.": 1,
         "I came for the code and stayed for the production incidents.": 1,

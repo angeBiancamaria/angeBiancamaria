@@ -257,3 +257,4 @@
 2026-12-27 01:53 | Turning caffeine, documentation, and questionable ideas into software.
 2026-12-28 02:15 | Writing software with confidence, deploying it with caution.
 2026-12-29 02:57 | Software development: where ‘almost finished’ is a perfectly valid status.
+2026-12-30 00:43 | Debugging: because the code refuses to explain itself.
