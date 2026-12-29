@@ -102,9 +102,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 114,
+    "observed_slots": 115,
     "variants": {
-      "sleepy": 66,
+      "sleepy": 67,
       "normal": 43,
       "reader": 3,
       "gamer": 2
@@ -114,9 +114,9 @@
       "The stars can handle CI.": 12,
       "I am dreaming in Python.": 11,
       "Santa knows what you did.": 11,
+      "Wake me for the plot twist.": 10,
       "Even villains need weekends.": 9,
       "The moon approved my leave.": 9,
-      "Wake me for the plot twist.": 9,
       "Do not merge before coffee.": 6,
       "Five more minutes...": 6,
       "I have been mostly nice this year.": 5,
