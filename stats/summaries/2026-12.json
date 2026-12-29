@@ -36,8 +36,8 @@
     }
   },
   "quotes": {
-    "published": 26,
-    "days": 26,
+    "published": 27,
+    "days": 27,
     "top": {
       "A good developer knows the answer. A great developer knows where to look.": 1,
       "Building features nobody knew they needed until yesterday.": 1,
@@ -58,6 +58,7 @@
       "One commit at a time, one questionable decision at a time.": 1,
       "Professional problem solver, occasional problem generator.": 1,
       "Refactoring yesterday's genius into today's technical debt.": 1,
+      "Software development: where ‘almost finished’ is a perfectly valid status.": 1,
       "Transforming business logic into maintainable code and manageable chaos.": 1,
       "Turning caffeine, documentation, and questionable ideas into software.": 1,
       "Turning coffee into scalable solutions since the first compile.": 1,

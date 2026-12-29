@@ -210,6 +210,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Writing software with confidence, deploying it with caution."
+    },
+    {
+      "id": "legacy-f3eb483b7d5115d82492ba67-1",
+      "date": "2026-12-29",
+      "recorded_local": "2026-12-29T02:57",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Software development: where ‘almost finished’ is a perfectly valid status."
     }
   ]
 }
