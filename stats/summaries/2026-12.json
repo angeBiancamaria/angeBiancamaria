@@ -101,9 +101,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 109,
+    "observed_slots": 110,
     "variants": {
-      "sleepy": 63,
+      "sleepy": 64,
       "normal": 41,
       "reader": 3,
       "gamer": 2
@@ -112,9 +112,9 @@
       "I wrapped your bugs. You are welcome.": 15,
       "I am dreaming in Python.": 11,
       "Santa knows what you did.": 11,
+      "The stars can handle CI.": 10,
       "Even villains need weekends.": 9,
       "The moon approved my leave.": 9,
-      "The stars can handle CI.": 9,
       "Wake me for the plot twist.": 9,
       "Do not merge before coffee.": 6,
       "Five more minutes...": 6,
