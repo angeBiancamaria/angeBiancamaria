@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-30T05:59:57.371632+00:00",
-  "last_fresh_repos_at": "2026-12-30T05:59:57.371647+00:00",
-  "last_fresh_calendar_at": "2026-12-30T05:59:57.371649+00:00",
+  "last_checked_at": "2026-12-30T11:52:02.121561+00:00",
+  "last_fresh_repos_at": "2026-12-30T11:52:02.121576+00:00",
+  "last_fresh_calendar_at": "2026-12-30T11:52:02.121578+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-30T02:49:48Z",
+      "pushed_at": "2026-12-30T11:45:48Z",
       "stargazers_count": 1
     },
     {
@@ -55,8 +55,32 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-30T11:51:46Z",
+      "updated_at": "2026-12-30T11:51:54Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T11:45:38Z",
+      "updated_at": "2026-12-30T11:45:51Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T10:57:51Z",
+      "updated_at": "2026-12-30T10:58:07Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T09:19:23Z",
+      "updated_at": "2026-12-30T09:19:52Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-30T05:59:42Z",
-      "updated_at": "2026-12-30T05:59:50Z"
+      "updated_at": "2026-12-30T06:00:01Z"
     },
     {
       "status": "completed",
@@ -627,30 +651,6 @@
       "conclusion": "success",
       "run_started_at": "2026-12-24T03:30:08Z",
       "updated_at": "2026-12-24T03:30:23Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T01:30:24Z",
-      "updated_at": "2026-12-24T01:30:36Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T01:21:13Z",
-      "updated_at": "2026-12-24T01:21:25Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-23T23:18:02Z",
-      "updated_at": "2026-12-23T23:18:16Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-23T21:34:17Z",
-      "updated_at": "2026-12-23T21:34:44Z"
     }
   ],
   "pushes": [
