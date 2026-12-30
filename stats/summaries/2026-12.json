@@ -145,9 +145,9 @@
     }
   },
   "seasonal": {
-    "observed_days": 26,
+    "observed_days": 27,
     "themes": {
-      "christmas": 14,
+      "christmas": 15,
       "winter": 12
     }
   },
