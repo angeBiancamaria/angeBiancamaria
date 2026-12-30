@@ -14,6 +14,7 @@ Building software that works, scales, and occasionally behaves as documented. | 
 Building the future, one error message at a time. | 2
 Clean code is temporary. Deadlines are forever. | 2
 Code first, documentation when the guilt becomes unbearable. | 2
+Creating solutions, fixing problems, and occasionally creating new ones. | 2
 Debugging: because the code refuses to explain itself. | 2
 Delivering reliable software and carefully managed technical surprises. | 2
 Deploying confidence, debugging reality. | 2
@@ -41,7 +42,6 @@ Building systems robust enough to survive their users. | 1
 Building tomorrow's legacy code today. | 1
 Code, test, deploy, question every life choice. | 1
 Committed to clean code, reliable systems, and reasonably timed coffee breaks. | 1
-Creating solutions, fixing problems, and occasionally creating new ones. | 1
 Debugging is just detective work with worse lighting. | 1
 Every bug is just an undocumented feature waiting for attention. | 1
 Focused on delivering quality software, preferably before production finds the bugs. | 1
