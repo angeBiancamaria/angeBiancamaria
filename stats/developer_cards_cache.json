@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "user": "angeBiancamaria",
-  "last_checked_at": "2026-12-30T11:52:02.121561+00:00",
-  "last_fresh_repos_at": "2026-12-30T11:52:02.121576+00:00",
-  "last_fresh_calendar_at": "2026-12-30T11:52:02.121578+00:00",
+  "last_checked_at": "2026-12-30T20:42:21.547478+00:00",
+  "last_fresh_repos_at": "2026-12-30T20:42:21.547491+00:00",
+  "last_fresh_calendar_at": "2026-12-30T20:42:21.547494+00:00",
   "repos": [
     {
       "name": "angeBiancamaria",
-      "pushed_at": "2026-12-30T11:45:48Z",
+      "pushed_at": "2026-12-30T18:35:11Z",
       "stargazers_count": 1
     },
     {
@@ -55,8 +55,38 @@
     {
       "status": "in_progress",
       "conclusion": null,
+      "run_started_at": "2026-12-30T20:42:03Z",
+      "updated_at": "2026-12-30T20:42:11Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T18:35:01Z",
+      "updated_at": "2026-12-30T18:35:13Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T16:30:33Z",
+      "updated_at": "2026-12-30T16:31:08Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T14:27:23Z",
+      "updated_at": "2026-12-30T14:27:38Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-30T14:03:38Z",
+      "updated_at": "2026-12-30T14:03:50Z"
+    },
+    {
+      "status": "completed",
+      "conclusion": "success",
       "run_started_at": "2026-12-30T11:51:46Z",
-      "updated_at": "2026-12-30T11:51:54Z"
+      "updated_at": "2026-12-30T11:52:05Z"
     },
     {
       "status": "completed",
@@ -621,36 +651,6 @@
       "conclusion": "success",
       "run_started_at": "2026-12-24T11:45:03Z",
       "updated_at": "2026-12-24T11:45:16Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T11:27:55Z",
-      "updated_at": "2026-12-24T11:28:11Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T11:21:52Z",
-      "updated_at": "2026-12-24T11:22:07Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T08:50:43Z",
-      "updated_at": "2026-12-24T08:51:04Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T08:41:44Z",
-      "updated_at": "2026-12-24T08:42:18Z"
-    },
-    {
-      "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-24T03:30:08Z",
-      "updated_at": "2026-12-24T03:30:23Z"
     }
   ],
   "pushes": [
@@ -1191,6 +1191,6 @@
     "2026-12-27": 3,
     "2026-12-28": 2,
     "2026-12-29": 3,
-    "2026-12-30": 0
+    "2026-12-30": 1
   }
 }
