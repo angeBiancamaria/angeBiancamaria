@@ -104,9 +104,9 @@
     ]
   },
   "chaty": {
-    "observed_slots": 120,
+    "observed_slots": 121,
     "variants": {
-      "sleepy": 69,
+      "sleepy": 70,
       "normal": 46,
       "reader": 3,
       "gamer": 2
@@ -114,8 +114,8 @@
     "quotes": {
       "I wrapped your bugs. You are welcome.": 17,
       "Santa knows what you did.": 14,
+      "Wake me for the plot twist.": 13,
       "The stars can handle CI.": 12,
-      "Wake me for the plot twist.": 12,
       "I am dreaming in Python.": 11,
       "Even villains need weekends.": 9,
       "The moon approved my leave.": 9,
