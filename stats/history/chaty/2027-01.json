@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "module": "chaty",
+  "month": "2027-01",
+  "events": [
+    {
+      "id": "2026-12-31T23",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T00:26+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Five more minutes..."
+    }
+  ]
+}

@@ -13,11 +13,12 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "recorded_totals": {
     "quotes": 260,
-    "chaty": 125,
+    "chaty": 126,
     "featured_projects": 83,
     "seasonal": 28,
     "workflow_runs": 597,
@@ -100,7 +101,7 @@
     },
     "chaty": {
       "variants": {
-        "sleepy": 72,
+        "sleepy": 73,
         "normal": 48,
         "reader": 3,
         "gamer": 2
@@ -113,8 +114,8 @@
         "I am dreaming in Python.": 11,
         "Even villains need weekends.": 9,
         "The moon approved my leave.": 9,
+        "Five more minutes...": 7,
         "Do not merge before coffee.": 6,
-        "Five more minutes...": 6,
         "I have been mostly nice this year.": 5,
         "Wake me when it is spring.": 5,
         "Cold hands, sinister plans.": 3,
