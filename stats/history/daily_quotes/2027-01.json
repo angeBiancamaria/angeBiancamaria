@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "module": "daily_quotes",
+  "month": "2027-01",
+  "events": [
+    {
+      "id": "legacy-025f7288500cafc8fe69198e-1",
+      "date": "2027-01-01",
+      "recorded_local": "2027-01-01T00:40",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "Making software look easy since discovering Stack Overflow."
+    }
+  ]
+}

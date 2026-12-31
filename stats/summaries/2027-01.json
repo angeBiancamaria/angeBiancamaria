@@ -6,9 +6,11 @@
     "latest": null
   },
   "quotes": {
-    "published": 0,
-    "days": 0,
-    "top": {}
+    "published": 1,
+    "days": 1,
+    "top": {
+      "Making software look easy since discovering Stack Overflow.": 1
+    }
   },
   "quote_delays": {
     "recorded": 0,
