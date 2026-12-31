@@ -978,6 +978,14 @@
       "theme": "christmas",
       "variant": "normal",
       "quote": "Santa knows what you did."
+    },
+    {
+      "id": "2026-12-31T12",
+      "date": "2026-12-31",
+      "observed_at": "2026-12-31T13:17+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "Santa knows what you did."
     }
   ]
 }

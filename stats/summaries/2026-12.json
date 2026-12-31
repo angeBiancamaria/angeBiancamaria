@@ -104,16 +104,16 @@
     ]
   },
   "chaty": {
-    "observed_slots": 122,
+    "observed_slots": 123,
     "variants": {
       "sleepy": 70,
-      "normal": 47,
+      "normal": 48,
       "reader": 3,
       "gamer": 2
     },
     "quotes": {
       "I wrapped your bugs. You are welcome.": 17,
-      "Santa knows what you did.": 15,
+      "Santa knows what you did.": 16,
       "Wake me for the plot twist.": 13,
       "The stars can handle CI.": 12,
       "I am dreaming in Python.": 11,
