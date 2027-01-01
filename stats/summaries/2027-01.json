@@ -20,12 +20,14 @@
     "top_delays": []
   },
   "chaty": {
-    "observed_slots": 1,
+    "observed_slots": 2,
     "variants": {
+      "normal": 1,
       "sleepy": 1
     },
     "quotes": {
-      "Five more minutes...": 1
+      "Five more minutes...": 1,
+      "I have been mostly nice this year.": 1
     }
   },
   "featured_projects": {
@@ -39,10 +41,44 @@
     "themes": {}
   },
   "developer": {
-    "sampled_days": 0,
+    "sampled_days": 1,
     "month_end_streak": null,
     "month_end_streak_lower_bound": false,
-    "latest_snapshot": null,
+    "latest_snapshot": {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "verified_at": "2027-01-01T06:35:17.000144+00:00",
+      "public_repositories": 9,
+      "stars": 1,
+      "xp": 210,
+      "current_streak": 270,
+      "longest_streak_365d": 270,
+      "contributions_365d": 486,
+      "calendar_verified_at": "2027-01-01T06:35:17.000146+00:00",
+      "cached_language_bytes": {
+        "TypeScript": 1491,
+        "JavaScript": 112780,
+        "C": 11600,
+        "Python": 70275,
+        "Shell": 7721,
+        "HCL": 746,
+        "Dockerfile": 376,
+        "CSS": 173025,
+        "Rust": 717,
+        "HTML": 55606,
+        "PHP": 210625,
+        "Hack": 9478,
+        "Batchfile": 128,
+        "mcfunction": 2769
+      },
+      "rendered_achievements": [
+        "FIRST REPO",
+        "FIRST STAR",
+        "ACTIVE MONTH",
+        "POLYGLOT",
+        "UNSTOPPABLE"
+      ]
+    },
     "calendar_days_verified": 0,
     "daily_contributions": {},
     "contributions_on_verified_days": null

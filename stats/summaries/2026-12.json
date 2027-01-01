@@ -154,7 +154,7 @@
   },
   "developer": {
     "sampled_days": 29,
-    "month_end_streak": null,
+    "month_end_streak": 270,
     "month_end_streak_lower_bound": false,
     "latest_snapshot": {
       "id": "2026-12-31",
@@ -191,7 +191,7 @@
         "UNSTOPPABLE"
       ]
     },
-    "calendar_days_verified": 30,
+    "calendar_days_verified": 31,
     "daily_contributions": {
       "2026-12-01": 1,
       "2026-12-02": 17,
@@ -222,9 +222,10 @@
       "2026-12-27": 3,
       "2026-12-28": 2,
       "2026-12-29": 3,
-      "2026-12-30": 3
+      "2026-12-30": 3,
+      "2026-12-31": 2
     },
-    "contributions_on_verified_days": 124
+    "contributions_on_verified_days": 126
   },
   "workflow_runs": {
     "sampled_completed_runs": 399,

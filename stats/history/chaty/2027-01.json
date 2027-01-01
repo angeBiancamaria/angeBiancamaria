@@ -10,6 +10,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Five more minutes..."
+    },
+    {
+      "id": "2027-01-01T06",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T07:35+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "I have been mostly nice this year."
     }
   ]
 }
