@@ -26,6 +26,14 @@
       "theme": "christmas",
       "variant": "normal",
       "quote": "I have been mostly nice this year."
+    },
+    {
+      "id": "2027-01-01T15",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T16:44+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "I have been mostly nice this year."
     }
   ]
 }

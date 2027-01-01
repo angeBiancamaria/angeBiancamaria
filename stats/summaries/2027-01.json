@@ -20,13 +20,13 @@
     "top_delays": []
   },
   "chaty": {
-    "observed_slots": 3,
+    "observed_slots": 4,
     "variants": {
-      "normal": 2,
+      "normal": 3,
       "sleepy": 1
     },
     "quotes": {
-      "I have been mostly nice this year.": 2,
+      "I have been mostly nice this year.": 3,
       "Five more minutes...": 1
     }
   },
