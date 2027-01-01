@@ -31,8 +31,9 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 2,
+    "observed_slots": 3,
     "repositories": {
+      "DnD-world": 1,
       "regothest": 1,
       "sigma-rpg": 1
     }
