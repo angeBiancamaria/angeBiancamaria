@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "module": "seasonal",
+  "month": "2027-01",
+  "events": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "theme": "christmas"
+    }
+  ]
+}

@@ -37,8 +37,10 @@
     }
   },
   "seasonal": {
-    "observed_days": 0,
-    "themes": {}
+    "observed_days": 1,
+    "themes": {
+      "christmas": 1
+    }
   },
   "developer": {
     "sampled_days": 1,
