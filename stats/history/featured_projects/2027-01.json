@@ -8,6 +8,12 @@
       "date": "2027-01-01",
       "observed_at": "2027-01-01T04:51+01:00",
       "repository": "sigma-rpg"
+    },
+    {
+      "id": "2027-01-01T12",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T13:59+01:00",
+      "repository": "regothest"
     }
   ]
 }

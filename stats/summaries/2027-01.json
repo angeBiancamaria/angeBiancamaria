@@ -31,8 +31,9 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 1,
+    "observed_slots": 2,
     "repositories": {
+      "regothest": 1,
       "sigma-rpg": 1
     }
   },
