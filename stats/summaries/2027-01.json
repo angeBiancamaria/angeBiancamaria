@@ -87,9 +87,27 @@
     "contributions_on_verified_days": null
   },
   "workflow_runs": {
-    "sampled_completed_runs": 0,
-    "average_elapsed_seconds": null,
-    "conclusions": {},
-    "by_workflow": {}
+    "sampled_completed_runs": 10,
+    "average_elapsed_seconds": 13.7,
+    "conclusions": {
+      "success": 10
+    },
+    "by_workflow": {
+      "Developer Cards": {
+        "success": 4
+      },
+      "Featured Project": {
+        "success": 2
+      },
+      "Generate contribution snake": {
+        "success": 1
+      },
+      "Random Quote": {
+        "success": 2
+      },
+      "Seasonal profile theme": {
+        "success": 1
+      }
+    }
   }
 }

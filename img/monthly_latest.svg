@@ -6,20 +6,20 @@
 <text x="28" y="33" font-size="14" fill="#ff737d" font-weight="700" text-anchor="start">MONTHLY SUMMARY</text>
 <text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">Latest report</text>
 <path d="M28 48 H792" stroke="#30363d"/>
-<text x="28" y="82" font-size="23" fill="#e6edf3" font-weight="700" text-anchor="start">November 2026</text>
+<text x="28" y="82" font-size="23" fill="#e6edf3" font-weight="700" text-anchor="start">December 2026</text>
 <rect x="28" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="40" y="130" font-size="23" fill="#ff737d" font-weight="700" text-anchor="start">28/30</text>
+<text x="40" y="130" font-size="23" fill="#ff737d" font-weight="700" text-anchor="start">29/31</text>
 <text x="40" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Days covered</text>
 <rect x="222" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="234" y="130" font-size="23" fill="#ff737d" font-weight="700" text-anchor="start">28</text>
+<text x="234" y="130" font-size="23" fill="#ff737d" font-weight="700" text-anchor="start">29</text>
 <text x="234" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Unique quotes</text>
 <rect x="416" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="428" y="130" font-size="23" fill="#ff737d" font-weight="700" text-anchor="start">93.3%</text>
+<text x="428" y="130" font-size="23" fill="#ff737d" font-weight="700" text-anchor="start">93.5%</text>
 <text x="428" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Consistency</text>
 <rect x="610" y="98" width="182" height="76" rx="8" fill="#161e29"/>
-<text x="622" y="130" font-size="23" fill="#d2995f" font-weight="700" text-anchor="start">12h 17m</text>
+<text x="622" y="130" font-size="23" fill="#d2995f" font-weight="700" text-anchor="start">15h 31m</text>
 <text x="622" y="154" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Worst delay</text>
-<text x="28" y="195" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">28 quotes published · 27 delay records</text>
+<text x="28" y="195" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">29 quotes published · 7 delay records</text>
 <path d="M28 208 H792" stroke="#30363d"/>
 <text x="28" y="230" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Open the card to view the complete report</text>
 <text x="792" y="230" font-size="11" fill="#ff737d" font-weight="400" text-anchor="end">Monthly archives ↗</text>

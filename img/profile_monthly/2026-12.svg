@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="2973" viewBox="0 0 820 2973" role="img" aria-labelledby="title desc">
+<title id="title">PROFILE MONTHLY REPORT</title><desc id="desc">PROFILE MONTHLY REPORT</desc>
+<rect x="1" y="1" width="818" height="2971" rx="17" fill="#0d1117" stroke="#ff737d"/>
+<rect x="12" y="12" width="796" height="2949" rx="12" fill="#172d2a" opacity=".23"/>
+<g font-family="Arial,sans-serif">
+<text x="28" y="33" font-size="14" fill="#ff737d" font-weight="700" text-anchor="start">PROFILE MONTHLY REPORT</text>
+<text x="792" y="33" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">December 2026</text>
+<path d="M28 48 H792" stroke="#30363d"/>
+<rect x="28" y="65" width="764" height="104" rx="8" fill="#161e29"/>
+<text x="42" y="88" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Developer activity</text>
+<rect x="42" y="101" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="52" y="126" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">126</text>
+<text x="52" y="145" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Contributions on verified days</text>
+<rect x="290" y="101" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="300" y="126" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">31/31</text>
+<text x="300" y="145" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Calendar days verified</text>
+<rect x="538" y="101" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="548" y="126" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">270</text>
+<text x="548" y="145" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Verified month-end streak</text>
+<rect x="28" y="181" width="764" height="132" rx="8" fill="#161e29"/>
+<text x="42" y="204" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Daily contributions</text>
+<rect x="43.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="43.0" y="273" width="19" height="3" rx="2" fill="#ff737d"/>
+<text x="43.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">1</text>
+<rect x="66.6" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="66.6" y="221" width="19" height="55" rx="2" fill="#ff737d"/>
+<rect x="90.2" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="90.2" y="263" width="19" height="13" rx="2" fill="#ff737d"/>
+<rect x="113.80000000000001" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="113.80000000000001" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="137.4" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="137.4" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="161.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="161.0" y="263" width="19" height="13" rx="2" fill="#ff737d"/>
+<text x="161.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">6</text>
+<rect x="184.60000000000002" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="184.60000000000002" y="260" width="19" height="16" rx="2" fill="#ff737d"/>
+<rect x="208.20000000000002" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="208.20000000000002" y="224" width="19" height="52" rx="2" fill="#ff737d"/>
+<rect x="231.8" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="231.8" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="255.4" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="255.4" y="224" width="19" height="52" rx="2" fill="#ff737d"/>
+<rect x="279.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="279.0" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<text x="279.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">11</text>
+<rect x="302.6" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="302.6" y="273" width="19" height="3" rx="2" fill="#ff737d"/>
+<rect x="326.20000000000005" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="326.20000000000005" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="349.8" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="349.8" y="273" width="19" height="3" rx="2" fill="#ff737d"/>
+<rect x="373.40000000000003" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="373.40000000000003" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="397.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="397.0" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<text x="397.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">16</text>
+<rect x="420.6" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="420.6" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="444.20000000000005" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="444.20000000000005" y="260" width="19" height="16" rx="2" fill="#ff737d"/>
+<rect x="467.8" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="467.8" y="263" width="19" height="13" rx="2" fill="#ff737d"/>
+<rect x="491.40000000000003" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="491.40000000000003" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="515.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="515.0" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<text x="515.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">21</text>
+<rect x="538.6" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="538.6" y="263" width="19" height="13" rx="2" fill="#ff737d"/>
+<rect x="562.2" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="562.2" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="585.8000000000001" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="585.8000000000001" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="609.4000000000001" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="609.4000000000001" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="633.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="633.0" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<text x="633.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">26</text>
+<rect x="656.6" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="656.6" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="680.2" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="680.2" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<rect x="703.8000000000001" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="703.8000000000001" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="727.4000000000001" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="727.4000000000001" y="266" width="19" height="10" rx="2" fill="#ff737d"/>
+<rect x="751.0" y="221" width="19" height="55" rx="2" fill="#263241"/>
+<rect x="751.0" y="270" width="19" height="6" rx="2" fill="#ff737d"/>
+<text x="751.0" y="291" font-size="9" fill="#aab6c5" font-weight="400" text-anchor="start">31</text>
+<text x="42" y="307" font-size="10" fill="#aab6c5" font-weight="400" text-anchor="start">Daily counts · gray tick = verified zero · dark column = unavailable</text>
+<rect x="28" y="325" width="764" height="104" rx="8" fill="#161e29"/>
+<text x="42" y="348" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Latest repository snapshot</text>
+<rect x="42" y="361" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="52" y="386" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">9</text>
+<text x="52" y="405" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Repositories</text>
+<rect x="290" y="361" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="300" y="386" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">1</text>
+<text x="300" y="405" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Stars</text>
+<rect x="538" y="361" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="548" y="386" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">210</text>
+<text x="548" y="405" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">XP</text>
+<rect x="28" y="441" width="764" height="104" rx="8" fill="#161e29"/>
+<text x="42" y="464" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Daily quotes</text>
+<rect x="42" y="477" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="52" y="502" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">29/31</text>
+<text x="52" y="521" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Publication days</text>
+<rect x="290" y="477" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="300" y="502" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">29</text>
+<text x="300" y="521" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Unique quotes</text>
+<rect x="538" y="477" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="548" y="502" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">15h 31m</text>
+<text x="548" y="521" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Worst recorded delay</text>
+<rect x="28" y="557" width="764" height="173" rx="8" fill="#161e29"/>
+<text x="42" y="580" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Most used quotes</text>
+<text x="42" y="597" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Counts in recorded history · ties are possible</text>
+<text x="42" y="616" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">A good developer knows the answer. A great developer knows where to look.</text>
+<text x="778" y="616" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">1</text>
+<rect x="42" y="627" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="627" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="656" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">Building features nobody knew they needed until yesterday.</text>
+<text x="778" y="656" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">1</text>
+<rect x="42" y="667" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="667" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="696" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">Building software that works, scales, and occasionally behaves as documented.</text>
+<text x="778" y="696" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">1</text>
+<rect x="42" y="707" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="707" width="736" height="5" rx="2" fill="#ff737d"/>
+<rect x="28" y="742" width="764" height="253" rx="8" fill="#161e29"/>
+<text x="42" y="765" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Top 5 recorded quote delays</text>
+<text x="42" y="782" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Minutes · publication target used at the time</text>
+<text x="42" y="801" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">2026-12-13 22:48</text>
+<text x="778" y="801" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">931</text>
+<rect x="42" y="812" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="812" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="841" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">2026-12-09 22:12</text>
+<text x="778" y="841" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">895</text>
+<rect x="42" y="852" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="852" width="708" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="881" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">2026-12-03 13:41</text>
+<text x="778" y="881" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">384</text>
+<rect x="42" y="892" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="892" width="304" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="921" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">2026-12-10 10:45</text>
+<text x="778" y="921" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">208</text>
+<rect x="42" y="932" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="932" width="164" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="961" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">2026-12-04 09:39</text>
+<text x="778" y="961" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">142</text>
+<rect x="42" y="972" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="972" width="112" height="5" rx="2" fill="#ff737d"/>
+<rect x="28" y="1007" width="764" height="213" rx="8" fill="#161e29"/>
+<text x="42" y="1030" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Chaty &amp; Cheapy</text>
+<text x="42" y="1047" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">125 observed hourly slots · not visitor views</text>
+<text x="42" y="1066" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">sleepy</text>
+<text x="778" y="1066" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">72</text>
+<rect x="42" y="1077" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1077" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1106" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">normal</text>
+<text x="778" y="1106" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">48</text>
+<rect x="42" y="1117" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1117" width="491" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1146" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">reader</text>
+<text x="778" y="1146" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">3</text>
+<rect x="42" y="1157" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1157" width="31" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1186" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">gamer</text>
+<text x="778" y="1186" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">2</text>
+<rect x="42" y="1197" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1197" width="20" height="5" rx="2" fill="#ff737d"/>
+<rect x="28" y="1232" width="764" height="154" rx="8" fill="#161e29"/>
+<text x="42" y="1255" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Chaty quotes</text>
+<text x="42" y="1272" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">I wrapped your bugs. You are welcome.</text>
+<text x="778" y="1272" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">17</text>
+<rect x="42" y="1283" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1283" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1312" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">Santa knows what you did.</text>
+<text x="778" y="1312" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">16</text>
+<rect x="42" y="1323" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1323" width="693" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1352" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">Wake me for the plot twist.</text>
+<text x="778" y="1352" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">15</text>
+<rect x="42" y="1363" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1363" width="649" height="5" rx="2" fill="#ff737d"/>
+<rect x="28" y="1398" width="764" height="373" rx="8" fill="#161e29"/>
+<text x="42" y="1421" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Featured projects</text>
+<text x="42" y="1438" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">83 observed hourly slots · top 8</text>
+<text x="42" y="1457" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">bde-aflokkat</text>
+<text x="778" y="1457" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">16</text>
+<rect x="42" y="1468" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1468" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1497" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">DnD-world</text>
+<text x="778" y="1497" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">15</text>
+<rect x="42" y="1508" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1508" width="690" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1537" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">Astranomical</text>
+<text x="778" y="1537" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">14</text>
+<rect x="42" y="1548" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1548" width="644" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1577" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">e2c-store</text>
+<text x="778" y="1577" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">12</text>
+<rect x="42" y="1588" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1588" width="552" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1617" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">herta-s-closet</text>
+<text x="778" y="1617" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">11</text>
+<rect x="42" y="1628" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1628" width="506" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1657" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">sigma-rpg</text>
+<text x="778" y="1657" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">8</text>
+<rect x="42" y="1668" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1668" width="368" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1697" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">really-good-theme-for-vscode</text>
+<text x="778" y="1697" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">4</text>
+<rect x="42" y="1708" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1708" width="184" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="1737" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">regothest</text>
+<text x="778" y="1737" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">3</text>
+<rect x="42" y="1748" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="1748" width="138" height="5" rx="2" fill="#ff737d"/>
+<rect x="28" y="1783" width="764" height="104" rx="8" fill="#161e29"/>
+<text x="42" y="1806" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Automation health</text>
+<rect x="42" y="1819" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="52" y="1844" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">403</text>
+<text x="52" y="1863" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Completed attempts sampled</text>
+<rect x="290" y="1819" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="300" y="1844" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">100.0%</text>
+<text x="300" y="1863" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Observed success rate</text>
+<rect x="538" y="1819" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="548" y="1844" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">15.2 s</text>
+<text x="548" y="1863" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Average elapsed time</text>
+<rect x="28" y="1899" width="764" height="483" rx="8" fill="#161e29"/>
+<text x="42" y="1922" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Workflow outcomes</text>
+<text x="42" y="1942" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Developer Cards</text>
+<text x="778" y="1942" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">137 attempts</text>
+<rect x="42" y="1949" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="1972" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">137 success · 0 failure · 0 other</text>
+<text x="42" y="1997" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Featured Project</text>
+<text x="778" y="1997" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">87 attempts</text>
+<rect x="42" y="2004" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2027" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">87 success · 0 failure · 0 other</text>
+<text x="42" y="2052" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Random Quote</text>
+<text x="778" y="2052" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">61 attempts</text>
+<rect x="42" y="2059" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2082" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">61 success · 0 failure · 0 other</text>
+<text x="42" y="2107" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Monthly Summary</text>
+<text x="778" y="2107" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">45 attempts</text>
+<rect x="42" y="2114" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2137" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">45 success · 0 failure · 0 other</text>
+<text x="42" y="2162" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Seasonal profile theme</text>
+<text x="778" y="2162" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">34 attempts</text>
+<rect x="42" y="2169" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2192" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">34 success · 0 failure · 0 other</text>
+<text x="42" y="2217" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Generate contribution snake</text>
+<text x="778" y="2217" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">30 attempts</text>
+<rect x="42" y="2224" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2247" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">30 success · 0 failure · 0 other</text>
+<text x="42" y="2272" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Profile tests</text>
+<text x="778" y="2272" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">8 attempts</text>
+<rect x="42" y="2279" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2302" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">8 success · 0 failure · 0 other</text>
+<text x="42" y="2327" font-size="12" fill="#e6edf3" font-weight="700" text-anchor="start">Daily Quote Update</text>
+<text x="778" y="2327" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="end">1 attempts</text>
+<rect x="42" y="2334" width="736.0" height="6" rx="0" fill="#61c69a"/>
+<text x="42" y="2357" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">1 success · 0 failure · 0 other</text>
+<rect x="28" y="2394" width="764" height="133" rx="8" fill="#161e29"/>
+<text x="42" y="2417" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Seasonal themes</text>
+<text x="42" y="2434" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">28 observed days</text>
+<text x="42" y="2453" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">christmas</text>
+<text x="778" y="2453" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">16</text>
+<rect x="42" y="2464" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="2464" width="736" height="5" rx="2" fill="#ff737d"/>
+<text x="42" y="2493" font-size="12" fill="#e6edf3" font-weight="400" text-anchor="start">winter</text>
+<text x="778" y="2493" font-size="12" fill="#ff737d" font-weight="700" text-anchor="end">12</text>
+<rect x="42" y="2504" width="736" height="5" rx="2" fill="#263241"/>
+<rect x="42" y="2504" width="552" height="5" rx="2" fill="#ff737d"/>
+<rect x="28" y="2539" width="764" height="104" rx="8" fill="#161e29"/>
+<text x="42" y="2562" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Engineering quality (latest measured commit)</text>
+<rect x="42" y="2575" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="52" y="2600" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">70/70</text>
+<text x="52" y="2619" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Tests passed</text>
+<rect x="290" y="2575" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="300" y="2600" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">92.9%</text>
+<text x="300" y="2619" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">In-process line coverage</text>
+<rect x="538" y="2575" width="239" height="58" rx="8" fill="#202b39"/>
+<text x="548" y="2600" font-size="20" fill="#e6edf3" font-weight="700" text-anchor="start">0</text>
+<text x="548" y="2619" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Selected Ruff findings</text>
+<rect x="28" y="2655" width="764" height="97" rx="8" fill="#161e29"/>
+<text x="42" y="2678" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Quality measurement scope</text>
+<text x="42" y="2697" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">2 measured commits · latest 292087f</text>
+<text x="42" y="2716" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Branch coverage: 80.2%</text>
+<text x="42" y="2735" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Python profile scripts only; no overall grade.</text>
+<rect x="28" y="2764" width="764" height="135" rx="8" fill="#161e29"/>
+<text x="42" y="2787" font-size="15" fill="#ff737d" font-weight="700" text-anchor="start">Previous month comparison</text>
+<text x="42" y="2806" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Quote publication days: 28/30 → 29/31</text>
+<text x="42" y="2825" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Contributions: 85 → 126</text>
+<text x="42" y="2844" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Chaty samples: N/A → 125</text>
+<text x="42" y="2863" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Featured projects samples: N/A → 83</text>
+<text x="42" y="2882" font-size="12" fill="#aab6c5" font-weight="400" text-anchor="start">Sample coverage may differ; sample counts are not growth rates.</text>
+<path d="M28 2933 H792" stroke="#30363d"/>
+<text x="28" y="2955" font-size="11" fill="#aab6c5" font-weight="400" text-anchor="start">Recorded observations only · N/A means unavailable</text>
+<text x="792" y="2955" font-size="11" fill="#ff737d" font-weight="400" text-anchor="end">Profile Observatory</text>
+</g></svg>

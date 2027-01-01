@@ -139,11 +139,12 @@
 
 *A monthly overview of the profile, based on recorded observations.*
 
-[![Latest profile report](./img/profile_monthly_latest.svg)](./img/profile_monthly/2026-11.svg)
+[![Latest profile report](./img/profile_monthly_latest.svg)](./img/profile_monthly/2026-12.svg)
 
 <details>
 <summary>Profile report archives</summary>
 
+- [December 2026](./img/profile_monthly/2026-12.svg)
 - [November 2026](./img/profile_monthly/2026-11.svg)
 
 </details>
@@ -151,6 +152,7 @@
 <details>
 <summary>Original quote report archives</summary>
 
+- [December 2026](./img/monthly/2026-12.svg)
 - [November 2026](./img/monthly/2026-11.svg)
 
 </details>
