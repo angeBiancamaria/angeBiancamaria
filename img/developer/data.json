@@ -3,8 +3,8 @@
   "public_repos": 9,
   "sampled_public_events": 31,
   "api_error_count": 0,
-  "variant": "normal",
-  "quote": "I have been mostly nice this year.",
+  "variant": "sleepy",
+  "quote": "Five more minutes...",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -13,6 +13,6 @@
     "UNSTOPPABLE"
   ],
   "local_date": "2027-01-01",
-  "data_last_checked_at": "2027-01-01T12:46:39.881654+00:00",
-  "generated_at": "2027-01-01T12:46:39.890685+00:00"
+  "data_last_checked_at": "2027-01-01T22:08:29.126010+00:00",
+  "generated_at": "2027-01-01T22:08:29.134496+00:00"
 }
