@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "module": "featured_projects",
+  "month": "2027-01",
+  "events": [
+    {
+      "id": "2027-01-01T03",
+      "date": "2027-01-01",
+      "observed_at": "2027-01-01T04:51+01:00",
+      "repository": "sigma-rpg"
+    }
+  ]
+}
