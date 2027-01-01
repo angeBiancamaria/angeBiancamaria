@@ -6,10 +6,11 @@
     "latest": null
   },
   "quotes": {
-    "published": 1,
-    "days": 1,
+    "published": 2,
+    "days": 2,
     "top": {
-      "Making software look easy since discovering Stack Overflow.": 1
+      "Making software look easy since discovering Stack Overflow.": 1,
+      "My code doesn't judge you. The linter does.": 1
     }
   },
   "quote_delays": {

@@ -10,6 +10,14 @@
       "timezone": "Europe/Paris",
       "source": "quotes_history.txt",
       "quote": "Making software look easy since discovering Stack Overflow."
+    },
+    {
+      "id": "legacy-ff76d17ac32d8a83fc818fb7-1",
+      "date": "2027-01-02",
+      "recorded_local": "2027-01-02T00:46",
+      "timezone": "Europe/Paris",
+      "source": "quotes_history.txt",
+      "quote": "My code doesn't judge you. The linter does."
     }
   ]
 }
