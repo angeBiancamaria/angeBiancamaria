@@ -42,6 +42,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Five more minutes..."
+    },
+    {
+      "id": "2027-01-02T03",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T04:19+01:00",
+      "theme": "christmas",
+      "variant": "sleepy",
+      "quote": "Even villains need weekends."
     }
   ]
 }

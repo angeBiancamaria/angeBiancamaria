@@ -21,14 +21,15 @@
     "top_delays": []
   },
   "chaty": {
-    "observed_slots": 5,
+    "observed_slots": 6,
     "variants": {
       "normal": 3,
-      "sleepy": 2
+      "sleepy": 3
     },
     "quotes": {
       "I have been mostly nice this year.": 3,
-      "Five more minutes...": 2
+      "Five more minutes...": 2,
+      "Even villains need weekends.": 1
     }
   },
   "featured_projects": {
