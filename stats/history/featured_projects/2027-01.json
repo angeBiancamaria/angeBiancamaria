@@ -26,6 +26,12 @@
       "date": "2027-01-02",
       "observed_at": "2027-01-02T03:03+01:00",
       "repository": "sigma-rpg"
+    },
+    {
+      "id": "2027-01-02T09",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T10:22+01:00",
+      "repository": "bde-aflokkat"
     }
   ]
 }

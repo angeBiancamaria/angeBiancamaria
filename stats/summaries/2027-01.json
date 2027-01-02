@@ -33,10 +33,11 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 4,
+    "observed_slots": 5,
     "repositories": {
       "sigma-rpg": 2,
       "DnD-world": 1,
+      "bde-aflokkat": 1,
       "regothest": 1
     }
   },
