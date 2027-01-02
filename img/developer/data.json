@@ -1,10 +1,10 @@
 {
   "theme": "christmas",
   "public_repos": 9,
-  "sampled_public_events": 31,
+  "sampled_public_events": 30,
   "api_error_count": 0,
-  "variant": "sleepy",
-  "quote": "Even villains need weekends.",
+  "variant": "normal",
+  "quote": "I wrapped your bugs. You are welcome.",
   "achievements": [
     "FIRST REPO",
     "FIRST STAR",
@@ -13,6 +13,6 @@
     "UNSTOPPABLE"
   ],
   "local_date": "2027-01-02",
-  "data_last_checked_at": "2027-01-01T22:08:29.126010+00:00",
-  "generated_at": "2027-01-02T03:19:13.150284+00:00"
+  "data_last_checked_at": "2027-01-02T11:18:26.040479+00:00",
+  "generated_at": "2027-01-02T11:18:26.054749+00:00"
 }

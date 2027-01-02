@@ -50,6 +50,14 @@
       "theme": "christmas",
       "variant": "sleepy",
       "quote": "Even villains need weekends."
+    },
+    {
+      "id": "2027-01-02T11",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T12:18+01:00",
+      "theme": "christmas",
+      "variant": "normal",
+      "quote": "I wrapped your bugs. You are welcome."
     }
   ]
 }
