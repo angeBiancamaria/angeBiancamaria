@@ -32,11 +32,11 @@
     }
   },
   "featured_projects": {
-    "observed_slots": 3,
+    "observed_slots": 4,
     "repositories": {
+      "sigma-rpg": 2,
       "DnD-world": 1,
-      "regothest": 1,
-      "sigma-rpg": 1
+      "regothest": 1
     }
   },
   "seasonal": {

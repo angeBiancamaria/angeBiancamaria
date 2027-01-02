@@ -20,6 +20,12 @@
       "date": "2027-01-01",
       "observed_at": "2027-01-01T21:55+01:00",
       "repository": "DnD-world"
+    },
+    {
+      "id": "2027-01-02T02",
+      "date": "2027-01-02",
+      "observed_at": "2027-01-02T03:03+01:00",
+      "repository": "sigma-rpg"
     }
   ]
 }
